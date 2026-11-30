@@ -1,0 +1,384 @@
+{
+ "date": "2026-11-30",
+ "carnet": {
+  "date_label": "Nov 30, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 297,49",
+    "variation": "+1,6 % (ven.)",
+    "plus_gros": "oui",
+    "commentaire": "Séance écourtée après Thanksgiving. +5,6 % sur la semaine, la meilleure depuis avril 2025 (AP). Nasdaq +2,3 % (+6,7 % sur la semaine), Dow +1,2 % à 50 774,94. Contrats à terme du S&P 500 +0,5 % ce matin selon Bloomberg."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 089,20",
+    "variation": "+1,24 % (ven.)",
+    "plus_gros": "non",
+    "commentaire": "+2,5 % sur la semaine (dpa-AFX). UniCredit et Santander gagnent un peu plus de 4 %, STMicro +3,9 %, ASML +2,6 % ; Sanofi −1,2 % ferme la marche. Contrats à terme +0,7 % ce matin selon Bloomberg."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,094",
+    "variation": "en baisse (ven.)",
+    "plus_gros": "non",
+    "commentaire": "1,0939 vendredi soir (The Weekend Spread, finanzen.net), 1,0940 selon AP. Environ 1,091 ce matin (1,0909 Bloomberg, 1,0915 AP, 1,0929 Saxo selon l'heure)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,93 %",
+    "variation": "+8 pb (ven.)",
+    "plus_gros": "non",
+    "commentaire": "Remontée alors que l'argent revient vers les actions (Bloomberg, The Weekend Spread ; Saxo dit « plus de 7 pb »). 4,94 % ce matin. Hausse de 25 pb de la Fed le 9 décembre entièrement anticipée ; Christopher Waller se dit ouvert à 50 pb (Saxo)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "95,44 $",
+    "variation": "−1,2 % (ven.)",
+    "plus_gros": "non",
+    "commentaire": "Première hausse hebdomadaire de novembre malgré le recul de vendredi. Ce matin, sources en désaccord : 95,13 $ (−0,3 %, Bloomberg) ou 91,48 $ (+0,7 %, AP). Le pétrole se dirige vers sa première baisse mensuelle depuis juin (Saxo)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé",
+    "variation": "forte baisse",
+    "plus_gros": "non",
+    "commentaire": "Clôture de vendredi non confirmée : 24,57 (The Weekend Spread) ou 23,81 (PC Thematic). Saxo parle d'une baisse de 21,2 % sur la semaine. Aucun chiffre retenu sur les slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Wall Street signe sa meilleure semaine depuis plus d'un an : le S&P 500 gagne 1,6 % vendredi à 7 297,49 points et 5,6 % sur la semaine, le Nasdaq 6,7 %.",
+    "contexte": "Retour des achats sur l'intelligence artificielle après des semaines de doute, semi-conducteurs en tête. Ce matin, les contrats sur le Nasdaq 100 montent encore (+0,8 % selon Bloomberg).",
+    "effet": "Les autocalls et Phoenix sur indices américains ou paniers tech s'éloignent de leurs barrières. La volatilité baisse : les coupons à l'émission restent élevés, c'est le moment de les figer.",
+    "source": "AP, Bloomberg (swissinfo), Saxo"
+   },
+   {
+    "titre": "L'Opep+ maintient ses objectifs de production au premier trimestre 2027 et repousse à juin 2027 la décision sur ses nouveaux quotas.",
+    "contexte": "L'Irak conteste une évaluation qui place sa capacité sous 5 millions de barils par jour. Rystad prévoit un marché excédentaire de 1,5 million de barils par jour en 2027.",
+    "effet": "Moins d'inflation et de taux à terme. Un autocall sur pétrolières se rapproche de sa barrière si le pétrole baisse ; la volatilité de l'énergie garde des coupons élevés.",
+    "source": "AFP (Connaissance des Énergies), Économie Matin, Bloomberg"
+   },
+   {
+    "titre": "Le taux américain à 10 ans remonte de 8 pb à 4,93 % vendredi ; une hausse de 25 pb de la Fed le 9 décembre est entièrement anticipée.",
+    "contexte": "Inflation PCE sous-jacente à 3,3 %, au plus haut depuis trois ans. Christopher Waller se dit ouvert à 50 pb.",
+    "effet": "Le capital protégé et les reverse convertibles en dollars restent attractifs ; pour un client en euros, couvrir le change.",
+    "source": "Bloomberg (swissinfo), Saxo, The Weekend Spread"
+   }
+  ],
+  "geopolitique": "La guerre entre les États-Unis et l'Iran entre dans son dixième mois ; le pétrole a oscillé entre 72 et 114 $ depuis février (AP). L'offre du Moyen-Orient est revenue près de son niveau d'avant-guerre (Saxo). Sept exportateurs de l'Opep+ s'inquiètent des attaques contre les infrastructures énergétiques. S&P a placé la note de la France sous perspective négative (Bloomberg, Saxo).",
+  "rendez_vous": "Aujourd'hui, inflation allemande provisoire de novembre (consensus 2,8 % sur un an), inflation italienne, PMI de Chicago, audition de Christine Lagarde au Parlement européen, discours du gouverneur de la Banque du Japon Kazuo Ueda. Dernière séance du mois. Demain : inflation de la zone euro (consensus 3,9 % après 4,0 %) et ISM manufacturier. Vendredi : rapport sur l'emploi américain. Fed le 9 décembre, BCE le 17 décembre.",
+  "heure_impact": "11 h (heure de Paris), inflation italienne. 14 h, inflation allemande : un chiffre au-dessus de 2,8 % relancerait les craintes d'une BCE plus dure avant l'inflation de la zone euro de demain. 15 h 45, PMI de Chicago (55,3 en octobre). Dans l'après-midi, Christine Lagarde devant le Parlement européen (15 h 30 ou 17 h 30 selon les sources). Wall Street doit confirmer son rebond sans la faible liquidité de vendredi.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Risk appetite is back. Asia is higher, led by chip stocks in Seoul and Tokyo, US and European futures are up, and oil is steady after OPEC+ delayed its 2027 quotas.",
+    "fr": "L'appétit pour le risque est de retour. L'Asie monte, portée par les semi-conducteurs à Séoul et à Tokyo, les contrats à terme américains et européens progressent, et le pétrole est stable après le report des quotas 2027 de l'Opep+."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "On Friday the S&P 500 gained 1.6 % to 7,297, ending its best week in more than a year, up 5.6 %. The Nasdaq rose 2.3 %. In Europe, the Euro Stoxx 50 added 1.2 % to 6,089, up 2.5 % on the week.",
+    "fr": "Vendredi, le S&P 500 a gagné 1,6 % à 7 297 points et termine sa meilleure semaine depuis plus d'un an, en hausse de 5,6 %. Le Nasdaq a pris 2,3 %. En Europe, l'Euro Stoxx 50 a gagné 1,2 % à 6 089 points, 2,5 % sur la semaine."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Investors are buying artificial intelligence again after weeks of doubt, with chipmakers leading. On oil, OPEC+ kept its first-quarter targets and pushed its new quotas to June, while the market expects a surplus next year.",
+    "fr": "Les investisseurs rachètent l'intelligence artificielle après des semaines de doute, avec les fabricants de puces en tête. Côté pétrole, l'Opep+ garde ses objectifs du premier trimestre et repousse ses nouveaux quotas à juin, alors que le marché attend un surplus l'an prochain."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Autocalls on US and tech underlyings move away from their barriers. Volatility is falling, so it is a good time to lock in coupons on new issues. With the US 10-year at 4.93 %, dollar capital protected notes stay attractive, with a currency hedge.",
+    "fr": "Les autocalls sur sous-jacents américains et tech s'éloignent de leurs barrières. La volatilité baisse : c'est le moment de figer les coupons des nouvelles émissions. Avec un taux américain à 10 ans à 4,93 %, le capital protégé en dollars reste attractif, avec une couverture de change."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "German inflation at 2 pm, Chicago PMI at 3.45 pm, and Christine Lagarde in the European Parliament this afternoon.",
+    "fr": "L'inflation allemande à 14 h, le PMI de Chicago à 15 h 45, et Christine Lagarde au Parlement européen cet après-midi."
+   }
+  ],
+  "a_verifier": "VIX : clôture de vendredi à 24,57 (The Weekend Spread) ou 23,81 (PC Thematic) : aucun chiffre sur les slides. Brent ce matin : 95,13 $ (Bloomberg) ou 91,48 $ (AP), écart inexpliqué : aucun chiffre sur les slides. Brent vendredi : règlement à 95,44 $ (aktiencheck, FinanceFeeds) ; la baisse de 1,2 % vient d'un titre de dépêche et du calcul depuis 96,57 $ (−1,17 %). EUR/USD : variation de vendredi (−0,29 %) d'une seule source : affichée « baisse » sur les slides. Asie : Kospi +3 % à +4,2 % et Nikkei +1,3 % ou +1,5 % selon l'heure ; Shanghai en hausse (AP) ou en baisse (Bloomberg) : aucun chiffre sur les slides. Contrats à terme (+0,5 % S&P 500, +0,7 % Euro Stoxx 50) d'une seule source (Bloomberg). PMI manufacturier chinois à 49,4 d'une seule source (aktiencheck). Retour de Jensen Huang à la tête de Nvidia : une seule source (Bloomberg). Heure de l'audition de Christine Lagarde : 15 h 30 ou 17 h 30 selon les sources. Consensus de l'inflation italienne : 5,6 % ou 5,7 % selon les sources.",
+  "sources": [
+   "AP (WRAL), clôtures américaines du 27 novembre : wral.com/news/ap/04dab-how-major-us-stock-indexes-fared-friday-11-27-2026/",
+   "dpa-AFX (finanzen.net), Europe à la clôture du 27 novembre : finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-erholung-fortgesetzt-deutliches-wochenplus-16090955",
+   "Bloomberg (swissinfo), Markets Wrap du 30 novembre : swissinfo.ch/eng/asian-stocks,-nasdaq-futures-rise-as-ai-rebounds:-markets-wrap/92458630",
+   "Saxo, Asia Market Quick Take du 30 novembre : home.saxo/en-mena/content/articles/macro/asia-market-quick-take-30-november-2026-30112026",
+   "AP (ClickOrlando), Asie du 30 novembre : clickorlando.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/",
+   "AFP (Connaissance des Énergies), Opep+ du 29 novembre : connaissancedesenergies.org/afp/petrole-lopep-gagne-du-temps-face-a-une-decision-qui-divise-en-interne-261129",
+   "Économie Matin, Opep+ : economiematin.fr/petrole-opep-report-quotas-excedent-mondial",
+   "The Weekend Spread, clôture du 27 novembre : theweekendspread.substack.com/p/the-close-friday-november-27-2026",
+   "aktiencheck, calendrier du 30 novembre : aktiencheck.de/artikel/boersentermine-heute-deutsche-inflation-chicago-pmi-und-cyber-monday-dieser",
+   "dpa-AFX (ariva), semaine à venir : ariva.de/news/wochenvorschau-termine-bis-11-dezember-2026-12224028"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "S&P 500 · vendredi",
+   "figure": "+1,6 %",
+   "title": "Wall Street repart",
+   "subtitle": "Meilleure semaine depuis plus d'un an."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "L'Asie monte",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Tokyo",
+        "dir": "up",
+        "value": "En hausse"
+       },
+       {
+        "label": "Séoul",
+        "dir": "up",
+        "value": "Forte hausse"
+       },
+       {
+        "label": "Futures",
+        "dir": "up",
+        "value": "En hausse"
+       },
+       {
+        "label": "Pétrole",
+        "dir": "flat",
+        "value": "Stable"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Dernière séance de novembre"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de vendredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 297",
+        "change": "+1,6 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 089",
+        "change": "+1,24 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,094",
+        "change": "baisse",
+        "dir": "down"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,93 %",
+        "change": "+8 pb",
+        "dir": "up"
+       },
+       {
+        "label": "Brent",
+        "level": "95,44 $",
+        "change": "−1,2 %",
+        "dir": "down"
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "baisse",
+        "dir": "down"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "VIX : clôture non confirmée"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Wall Street rebondit",
+    "title_size": 96,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+1,6 %",
+      "dir": "up",
+      "subtitle": "+5,6 % sur la semaine"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "points": [
+       {
+        "label": "Mercredi",
+        "value": 7182.78,
+        "display": "7 183",
+        "role": "before"
+       },
+       {
+        "label": "Vendredi",
+        "value": 7297.49,
+        "display": "7 297",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tout monte",
+    "title_size": 120,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 2.3
+       },
+       {
+        "label": "S&P 500",
+        "pct": 1.6
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 1.24,
+        "decimals": 2
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Nasdaq : +6,7 % sur la semaine"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street monte",
+    "title": "L'IA rebondit",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Doutes sur l'IA",
+       "Achats sur les puces",
+       "Meilleure semaine depuis 2025"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole recule",
+    "title": "L'Opep+ attend",
+    "title_size": 112,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "range",
+      "dir": "down",
+      "unit": "$",
+      "points": [
+       {
+        "label": "Jeudi",
+        "value": 96.57,
+        "display": "96,57 $",
+        "role": "before"
+       },
+       {
+        "label": "Vendredi",
+        "value": 95.44,
+        "display": "95,44 $",
+        "role": "main"
+       }
+      ],
+      "tick_decimals": 1
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Dimanche",
+      "text": "Quotas 2027 repoussés à juin"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Barrières soulagées",
+    "title_size": 96,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Rebond des actions",
+       "Barrières plus loin",
+       "Figer les coupons"
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Taux US à 4,93 % : capital protégé attractif"
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h",
+        "label": "Inflation allemande"
+       },
+       {
+        "time": "15 h 45",
+        "label": "PMI de Chicago"
+       },
+       {
+        "time": "Demain",
+        "label": "Inflation zone euro"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · Fed le 9 décembre"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Bloomberg, AFP, dpa-AFX, Saxo"
+  }
+ },
+ "post": {
+  "hook": "Wall Street signe sa meilleure semaine depuis plus d'un an : le S&P 500 gagne 1,6 % vendredi et 5,6 % sur la semaine, porté par le retour de l'IA. L'Opep+ repousse ses quotas 2027 et l'Asie monte ce matin.",
+  "jour_cloture": "vendredi",
+  "rendez_vous_court": "14 h : inflation allemande. 15 h 45 : PMI de Chicago. Après-midi : Christine Lagarde au Parlement européen. Demain 11 h : inflation de la zone euro.",
+  "hashtags": "#bourse #marchésfinanciers #wallstreet #finance #macro"
+ }
+}
