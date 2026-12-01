@@ -1,0 +1,13 @@
+TROIS TITRES ÉCONOMIQUES
+
+1. La tech repart : le Nasdaq gagne 1,45 % lundi, porté par Alphabet (+7,35 %) et les puces mémoire. Micron +6,7 %, Seagate +10,6 %, indice des semi-conducteurs +2,7 %. Le rebond ne rattrape pas novembre : S&P 500 −3,1 % et Nasdaq environ −3,8 % sur le mois.
+Effet pour un client ou un produit structuré : Les autocalls sur paniers tech « worst-of » s'éloignent un peu de leurs barrières, sans être tirés d'affaire. La volatilité reste élevée : les coupons à l'émission restent généreux.
+
+2. Le dollar au plus haut depuis 20 mois : le dollar index touche 104,59 lundi après +2,4 % en novembre, son meilleur mois depuis juillet 2025. Une hausse de 25 pb de la Fed le 9 décembre est entièrement anticipée ; les marchés donnent environ 8 % de chances à 50 pb (CME FedWatch). L'euro revient vers 1,089.
+Effet pour un client ou un produit structuré : Les reverse convertibles et le capital protégé en dollars rémunèrent bien, mais un client en euros doit couvrir le change ou choisir une version quanto.
+
+3. Pétrole : le brut américain signe sa pire baisse mensuelle depuis mars 2020 ; le Brent de février finit lundi à 90,44 $. L'Opep+ n'a pas fixé ses quotas 2027 et repousse la décision au 6 juin. Les attaques contre des pétroliers dans le détroit d'Ormuz limitent la baisse.
+Effet pour un client ou un produit structuré : Moins de pression sur l'inflation. Un autocall sur pétrolières se rapproche de sa barrière quand le brut baisse ; la volatilité de l'énergie garde des coupons élevés.
+
+GÉOPOLITIQUE
+Moyen-Orient : l'Iran signale de nouvelles explosions sur des pétroliers dans le détroit d'Ormuz ce week-end (dpa-AFX), et des sites énergétiques saoudiens ont été frappés ; les exportations de la région continuent malgré tout (Reuters). Les marchés de l'énergie restent sous tension. Aux États-Unis, Jensen Huang, le patron de Nvidia, est entendu à huis clos par des élus aujourd'hui puis par la commission bancaire du Sénat jeudi, sur ses liens présumés avec la Chine et les contrôles à l'exportation.

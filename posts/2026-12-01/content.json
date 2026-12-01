@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-01",
+ "carnet": {
+  "date_label": "Dec 1, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 344,73",
+    "variation": "+0,65 % (lun.)",
+    "plus_gros": "oui",
+    "commentaire": "Nasdaq +1,45 % à 24 479,21, Dow +0,10 % à 50 823,73. Le S&P 500 termine novembre en baisse de 3,1 %, son pire mois depuis mars (Reuters). Contrats à terme +0,1 à +0,2 % ce matin."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 092,09",
+    "variation": "+0,05 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "Clôture au plus bas du jour, −0,6 % sur novembre (dpa-AFX). Infineon +2,1 % et Siemens Energy +1,9 % en tête ; Rheinmetall −2,1 % et SAP −1,7 % en queue. Contrats à terme +0,5 % ce matin (Bloomberg)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,089",
+    "variation": "en baisse (lun.)",
+    "plus_gros": "non",
+    "commentaire": "1,0889 (Reuters) et 1,0892 (Bloomberg) ce matin, contre 1,094 vendredi. Clôture exacte de lundi non confirmée. Dollar index au plus haut depuis 20 mois lundi (104,59), +2,4 % en novembre."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "non confirmé",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Sources en désaccord sur lundi : 4,93 % (−1 pb) selon une source, hausse de près de 9 pb selon Reuters. Ce matin 4,97 % (Reuters) à 4,98 % (Bloomberg). Hausse de 25 pb de la Fed le 9 décembre entièrement anticipée."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,44 $",
+    "variation": "−0,40 $ (lun.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, devenu la référence après l'échéance du contrat de janvier (95,66 $). Ce matin 90,76 $ selon Reuters, près de 92 $ selon Bloomberg. Le brut américain signe sa plus forte baisse mensuelle depuis mars 2020."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé",
+    "variation": "en baisse",
+    "plus_gros": "non",
+    "commentaire": "21,96 (−7,8 %) selon une seule source, non recoupée. Aucun chiffre retenu sur les slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "La tech repart : le Nasdaq gagne 1,45 % lundi, porté par Alphabet (+7,35 %) et les puces mémoire.",
+    "contexte": "Micron +6,7 %, Seagate +10,6 %, indice des semi-conducteurs +2,7 %. Le rebond ne rattrape pas novembre : S&P 500 −3,1 % et Nasdaq environ −3,8 % sur le mois.",
+    "effet": "Les autocalls sur paniers tech « worst-of » s'éloignent un peu de leurs barrières, sans être tirés d'affaire. La volatilité reste élevée : les coupons à l'émission restent généreux.",
+    "source": "Reuters, Xinhua (KuCoin/TechFlow), Avalon Capital Research"
+   },
+   {
+    "titre": "Le dollar au plus haut depuis 20 mois : le dollar index touche 104,59 lundi après +2,4 % en novembre, son meilleur mois depuis juillet 2025.",
+    "contexte": "Une hausse de 25 pb de la Fed le 9 décembre est entièrement anticipée ; les marchés donnent environ 8 % de chances à 50 pb (CME FedWatch). L'euro revient vers 1,089.",
+    "effet": "Les reverse convertibles et le capital protégé en dollars rémunèrent bien, mais un client en euros doit couvrir le change ou choisir une version quanto.",
+    "source": "Reuters (Business Recorder), Bloomberg (swissinfo)"
+   },
+   {
+    "titre": "Pétrole : le brut américain signe sa pire baisse mensuelle depuis mars 2020 ; le Brent de février finit lundi à 90,44 $.",
+    "contexte": "L'Opep+ n'a pas fixé ses quotas 2027 et repousse la décision au 6 juin. Les attaques contre des pétroliers dans le détroit d'Ormuz limitent la baisse.",
+    "effet": "Moins de pression sur l'inflation. Un autocall sur pétrolières se rapproche de sa barrière quand le brut baisse ; la volatilité de l'énergie garde des coupons élevés.",
+    "source": "Reuters, Xinhua (KuCoin/TechFlow), dpa-AFX"
+   }
+  ],
+  "geopolitique": "Moyen-Orient : l'Iran signale de nouvelles explosions sur des pétroliers dans le détroit d'Ormuz ce week-end (dpa-AFX), et des sites énergétiques saoudiens ont été frappés ; les exportations de la région continuent malgré tout (Reuters). Les marchés de l'énergie restent sous tension. Aux États-Unis, Jensen Huang, le patron de Nvidia, est entendu à huis clos par des élus aujourd'hui puis par la commission bancaire du Sénat jeudi, sur ses liens présumés avec la Chine et les contrôles à l'exportation.",
+  "rendez_vous": "Aujourd'hui, inflation provisoire de la zone euro pour novembre (consensus 3,9 % après 4,0 %), ISM manufacturier et offres d'emploi JOLTS aux États-Unis, audition de Jensen Huang au Congrès. L'inflation allemande est sortie lundi à 2,8 % (2,7 % attendu, une seule source). Vendredi : rapport sur l'emploi américain. Fed le 9 décembre, BCE le 17 décembre (hausse de 25 pb à 2,75 % largement anticipée).",
+  "heure_impact": "11 h (heure de Paris), inflation de la zone euro : un chiffre au-dessus de 3,9 % conforterait une hausse de la BCE le 17 décembre et soutiendrait l'euro. 16 h, ISM manufacturier et JOLTS : des chiffres solides renforceraient l'idée d'une Fed plus dure, voire de 50 pb, et pousseraient encore le dollar et les taux. Toute la journée, l'audition de Jensen Huang peut faire bouger Nvidia et les semi-conducteurs.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "December starts on a mixed note. Seoul is up strongly on chip stocks, Hong Kong is lower, US futures are slightly higher and oil is edging up.",
+    "fr": "Décembre commence en ordre dispersé. Séoul monte fortement grâce aux semi-conducteurs, Hong Kong recule, les contrats à terme américains progressent légèrement et le pétrole remonte un peu."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the Nasdaq gained 1.45 % and the S&P 500 0.65 % to 7,345, led by Alphabet, up more than 7 %. But November was the worst month since March, with the S&P 500 down 3.1 %. And the dollar index hit a twenty-month high.",
+    "fr": "Hier, le Nasdaq a gagné 1,45 % et le S&P 500 0,65 % à 7 345 points, porté par Alphabet, en hausse de plus de 7 %. Mais novembre a été le pire mois depuis mars, avec un S&P 500 en baisse de 3,1 %. Et le dollar index a touché son plus haut depuis vingt mois."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Investors are buying artificial intelligence and memory chips again. The dollar is strong because a Fed hike on December 9 is fully priced, and some now talk about half a point.",
+    "fr": "Les investisseurs rachètent l'intelligence artificielle et les puces mémoire. Le dollar est fort parce qu'une hausse de la Fed le 9 décembre est entièrement anticipée, et certains parlent désormais d'un demi-point."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Tech basket autocalls get a little breathing room. Dollar reverse convertibles and capital protected notes pay well, but euro clients should hedge the currency.",
+    "fr": "Les autocalls sur paniers tech respirent un peu. Les reverse convertibles et le capital protégé en dollars rémunèrent bien, mais les clients en euros doivent couvrir le change."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "Euro zone inflation at 11 am, the ISM manufacturing index at 4 pm, and Jensen Huang before Congress.",
+    "fr": "L'inflation de la zone euro à 11 h, l'ISM manufacturier à 16 h, et Jensen Huang devant le Congrès."
+   }
+  ],
+  "a_verifier": "Taux US 10 ans : lundi à 4,93 % (−1 pb) selon une source, hausse de près de 9 pb selon Reuters ; ce matin 4,97 % ou 4,98 % : aucun chiffre sur les slides. VIX : 21,96 (−7,8 %) d'une seule source : aucun chiffre sur les slides. EUR/USD : clôture de lundi non confirmée, niveau de ce matin (1,089) affiché. Brent : changement de contrat (janvier échu à 95,66 $, février à 90,44 $) ; ce matin 90,76 $ (Reuters) ou près de 92 $ (Bloomberg). Nikkei ce matin : −0,2 % (Reuters) ou +0,65 % (autre source) : non affiché. Hang Seng −1,1 % ou −0,8 % selon l'heure. Inflation allemande à 2,8 % : une seule source (FinScans). Témoignage de Michelle Bowman aujourd'hui cité par une seule source alors que la Fed est en période de silence : non retenu. Contrats à terme européens +0,5 % : une seule source (Bloomberg). Dollar index : plus haut de 20 mois à 104,59 (Reuters) ou 104,52 (FinScans), +2,4 % en novembre d'une seule source : niveau non affiché sur les slides.",
+  "sources": [
+   "Reuters (Business Recorder), Asie du 1er décembre : brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+   "Bloomberg (swissinfo), Markets Wrap du 1er décembre : swissinfo.ch/eng/asian-stocks-rise-on-ai-trade,-bonds-hold-losses:-markets-wrap/92464882",
+   "TechFlow (KuCoin), clôture américaine du 30 novembre citant Reuters et Xinhua : kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge",
+   "Avalon Capital Research, Closing Bell du 30 novembre : avaloncapitalresearch.substack.com/p/closing-bell-nov-30-2026",
+   "dpa-AFX (ariva), Europe à la clôture du 30 novembre : ariva.de/news/roundup-aktien-europa-schluss-verhaltener-montag-besiegelt-12225226",
+   "finanzen.at, Euro Stoxx 50 du 30 novembre : finanzen.at/nachrichten/aktien/gewinne-in-europa-euro-stoxx-50-letztendlich-freundlich-1036809722",
+   "Admirals, semaine du 30 novembre et inflation de la zone euro : admiralmarkets.com/analytics/traders-blog/week-ahead-30-november-4-december-2026",
+   "FinScans, inflation allemande de novembre : finscans.com/news/2026/11/30/german-november-cpi-inflation-prints-at-28-exceeding-27"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Nasdaq · lundi",
+   "figure": "+1,45 %",
+   "title": "La tech repart",
+   "subtitle": "Le dollar au plus haut depuis 20 mois."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Asie partagée",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Séoul",
+        "dir": "up",
+        "value": "Forte hausse"
+       },
+       {
+        "label": "Hong Kong",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Futures US",
+        "dir": "up",
+        "value": "Légère hausse"
+       },
+       {
+        "label": "Pétrole",
+        "dir": "up",
+        "value": "En hausse"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Premier jour de décembre"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de lundi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 345",
+        "change": "+0,65 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 092",
+        "change": "+0,05 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,089",
+        "change": "baisse",
+        "dir": "down"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "90,44 $",
+        "change": "−0,40 $",
+        "dir": "down"
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "baisse",
+        "dir": "down"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "EUR/USD ce matin · n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "La tech repart",
+    "title_size": 104,
+    "gap": 56,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+1,45 %",
+      "dir": "up",
+      "subtitle": "Nasdaq, lundi"
+     },
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "En tête",
+        "label": "Alphabet",
+        "value": "+7,35 %",
+        "tone": "up"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Fin de mois",
+    "title_size": 120,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 1.45,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.65,
+        "decimals": 2
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.05,
+        "decimals": 2
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Novembre : S&P 500 −3,1 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi la tech monte",
+    "title": "Retour sur l'IA",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Novembre difficile",
+       "Achats sur les puces",
+       "Alphabet +7,35 %"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le dollar monte",
+    "title": "Dollar au sommet",
+    "title_size": 104,
+    "gap": 56,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "1,089",
+      "dir": "down",
+      "subtitle": "EUR/USD ce matin, contre 1,094 vendredi"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Fed le 9 décembre",
+      "text": "Hausse de 25 pb entièrement anticipée"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Couvrir le change",
+    "title_size": 96,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Fed plus dure",
+       "Dollar fort",
+       "Produits en dollars à couvrir"
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Paniers tech : un peu d'air sur les barrières"
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "11 h",
+        "label": "Inflation zone euro"
+       },
+       {
+        "time": "16 h",
+        "label": "ISM manufacturier"
+       },
+       {
+        "time": "Vendredi",
+        "label": "Emploi américain"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · Fed le 9 décembre"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, Bloomberg, Xinhua, dpa-AFX"
+  }
+ },
+ "post": {
+  "hook": "La tech repart : le Nasdaq gagne 1,45 % lundi, porté par Alphabet, mais novembre reste le pire mois depuis mars. Le dollar touche son plus haut depuis 20 mois avant la Fed.",
+  "jour_cloture": "lundi",
+  "rendez_vous_court": "11 h : inflation de la zone euro. 16 h : ISM manufacturier et JOLTS. Jensen Huang devant le Congrès. Vendredi : emploi américain.",
+  "hashtags": "#bourse #marchésfinanciers #dollar #finance #macro"
+ }
+}
