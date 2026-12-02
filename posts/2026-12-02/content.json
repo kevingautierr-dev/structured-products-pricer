@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-02",
+ "carnet": {
+  "date_label": "Dec 2, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 404,20",
+    "variation": "+0,81 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Troisième hausse d'affilée. Nasdaq +1,31 % à 24 800,05, Dow +0,22 % à 50 935,33 (AP, Motley Fool). Contrats à terme stables ce matin, Nasdaq 100 −0,3 % après les prévisions de Marvell (Bloomberg)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 137,36",
+    "variation": "+0,74 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Quatrième séance de hausse (dpa-AFX, Saxo). Pétrolières en tête (Stoxx 600 pétrole et gaz +2,2 %), Siemens Energy +3,9 % ; Airbus et SAP en queue. DAX +0,7 % à 25 558,80."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,086",
+    "variation": "en baisse",
+    "plus_gros": "non",
+    "commentaire": "1,0861 ce matin (Bloomberg), 1,0857 (−0,3 %) sur finanzen.at, contre 1,089 hier matin. Clôture exacte de mardi non confirmée. Le yen passe au-delà de 160 pour un dollar."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "non confirmé",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Sources en désaccord : retour au-dessus de 5 % selon CNBC et Yahoo Finance, jusqu'à 5,07 % (+11 pb) selon Bloomberg, mais 4,93 % en léger repli selon Motley Fool. Hausse de 25 pb de la Fed le 9 décembre entièrement anticipée."
+   },
+   {
+    "label": "Brent",
+    "niveau": "94,79 $",
+    "variation": "+4,81 % (mar.)",
+    "plus_gros": "oui",
+    "commentaire": "Contrat de février, +4,35 $ (Reuters repris par Nation Thailand, TokenPost, BigGo). WTI +4,87 % à 86,41 $. Mines contre trois pétroliers près d'Ormuz. Pas de cours confirmé ce matin."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé",
+    "variation": "en baisse",
+    "plus_gros": "non",
+    "commentaire": "« Juste au-dessus de 19 », en baisse de près de 3 points, plus bas depuis le 12 novembre, selon une seule source (Saxo). Aucun chiffre retenu sur les slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le Brent bondit de 4,81 % à 94,79 $ après des mines contre trois pétroliers près du détroit d'Ormuz.",
+    "contexte": "Selon les Gardiens de la révolution, trois pétroliers ont heurté des mines en quittant le détroit. Donald Trump dit ne plus voir la nécessité d'un accord avec Téhéran.",
+    "effet": "Le pétrole repart, l'inflation aussi. Un autocall sur des pétrolières (TotalEnergies, Eni) s'éloigne de sa barrière ; la volatilité de l'énergie garde des coupons élevés à l'émission.",
+    "source": "Reuters (Nation Thailand), TokenPost, BigGo Finance"
+   },
+   {
+    "titre": "L'inflation de la zone euro recule à 3,7 % en novembre, après 4,0 %, un peu plus bas qu'attendu.",
+    "contexte": "Inflation sous-jacente à 2,4 %, énergie à 18,1 %. Les économistes (VP Bank) restent convaincus d'une hausse de 25 pb de la BCE en décembre. L'Euro Stoxx 50 signe sa quatrième hausse d'affilée.",
+    "effet": "Les autocalls sur l'Euro Stoxx 50 s'éloignent de leurs barrières et se rapprochent de leurs niveaux de remboursement. Avec une BCE qui monte encore ses taux, le capital protégé en euros reste bien rémunéré.",
+    "source": "dpa-AFX (ariva), ad-hoc-news, Saxo"
+   },
+   {
+    "titre": "États-Unis : l'ISM manufacturier tient à 55,4 et les offres d'emploi JOLTS montent à 7,74 millions, plus haut depuis mai 2024.",
+    "contexte": "Ces chiffres confirment une hausse de 25 pb de la Fed le 9 décembre. Wall Street monte malgré tout, portée par les puces après l'idée, lancée par Donald Trump, d'une participation de l'État dans Nvidia. Après la clôture, Marvell recule de 5 %.",
+    "effet": "Les reverse convertibles et le capital protégé en dollars rémunèrent bien, avec un risque de change pour un client en euros. Les paniers tech « worst-of » respirent, mais les résultats décevants après la clôture rappellent leur fragilité.",
+    "source": "AP (The Library), Motley Fool, Saxo, Bloomberg (swissinfo)"
+   }
+  ],
+  "geopolitique": "Golfe : après les mines contre trois pétroliers près d'Ormuz, Mohammad Bagher Ghalibaf menace d'empêcher les autres pays du Golfe d'exporter si l'Iran ne le peut plus. La coalition menée par l'Arabie saoudite intercepte des drones et des missiles visant Riyad et l'est du pays. Aux États-Unis, Jensen Huang a nié devant des élus avoir transmis des informations sensibles à un espion chinois présumé.",
+  "rendez_vous": "À noter : Berkshire Hathaway a annoncé hier la mort de Warren Buffett, à 96 ans ; Greg Abel dirige le groupe. Aujourd'hui, emploi privé ADP et stocks de pétrole américains (EIA), résultats d'Inditex en Europe, de Salesforce et Snowflake aux États-Unis. Vendredi : rapport sur l'emploi américain (consensus Bloomberg +90 000 emplois, chômage à 4,1 %). Banque d'Australie le 8 décembre, Fed le 9, BCE le 17.",
+  "heure_impact": "14 h 15 (heure de Paris), emploi privé ADP : un chiffre solide pousserait encore les taux et le dollar avant la Fed. 15 h 30, stocks de pétrole EIA : à suivre avec le Brent proche de 95 $. Vers 22 h, après la clôture américaine, Salesforce et Snowflake : nouveau test pour les valeurs du logiciel et de l'IA, après la déception de Marvell.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is mostly higher this morning: Japanese and Korean futures are up more than one percent, Hong Kong is lower, and US futures are flat. The yen has weakened past 160 to the dollar.",
+    "fr": "L'Asie est plutôt en hausse ce matin : les contrats à terme japonais et coréens gagnent plus de 1 %, Hong Kong recule et les contrats à terme américains sont stables. Le yen a dépassé 160 pour un dollar."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday Brent jumped 4.8 % to 94.8 dollars. Equities rose anyway: the Nasdaq gained 1.3 %, the S&P 500 0.8 % to 7,404, and the Euro Stoxx 50 0.7 %, its fourth gain in a row.",
+    "fr": "Hier, le Brent a bondi de 4,8 % à 94,8 dollars. Les actions ont pourtant monté : le Nasdaq a gagné 1,3 %, le S&P 500 0,8 % à 7 404 points, et l'Euro Stoxx 50 0,7 %, sa quatrième hausse d'affilée."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Iran says three tankers hit mines near the Strait of Hormuz, and Tehran threatens other Gulf exports. In Europe, inflation fell to 3.7 %, below expectations, and chip stocks led Wall Street.",
+    "fr": "L'Iran affirme que trois pétroliers ont heurté des mines près du détroit d'Ormuz, et Téhéran menace les autres exportations du Golfe. En Europe, l'inflation est retombée à 3,7 %, sous les attentes, et les semi-conducteurs ont mené Wall Street."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Autocalls on European indices move further from their barriers. Energy volatility keeps coupons high on oil stocks, and dollar products still pay well if the currency is hedged.",
+    "fr": "Les autocalls sur indices européens s'éloignent de leurs barrières. La volatilité de l'énergie garde des coupons élevés sur les pétrolières, et les produits en dollars rémunèrent toujours bien si le change est couvert."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "ADP jobs at 2.15 pm, US oil inventories at 3.30 pm, and Salesforce results tonight.",
+    "fr": "L'emploi ADP à 14 h 15, les stocks de pétrole américains à 15 h 30 et les résultats de Salesforce ce soir."
+   }
+  ],
+  "a_verifier": "Taux US 10 ans : au-dessus de 5 % selon CNBC et Yahoo Finance, jusqu'à 5,07 % selon Bloomberg, mais 4,93 % selon Motley Fool : aucun chiffre sur les slides. VIX : « juste au-dessus de 19 » d'une seule source (Saxo) : aucun chiffre sur les slides. EUR/USD : clôture de mardi non confirmée, niveau de ce matin (1,086) affiché. Brent : pas de cours confirmé ce matin. Euro Stoxx 50 : une source donne +0,48 % sur une autre base, quatre sources donnent +0,74 %. Consensus de l'inflation de la zone euro (3,9 %) non recoupé ; « sous les attentes » confirmé. Contrats à terme européens ce matin : non trouvés. Titre de Mohammad Bagher Ghalibaf : président du Parlement selon une source, négociateur en chef selon d'autres. Heure de l'ADP (14 h 15) : horaire habituel, non vu dans les sources du jour. Réaction de l'action Berkshire : non trouvée. PIB australien du 3e trimestre (+0,3 %) : une seule source, non repris.",
+  "sources": [
+   "The Library (AP), clôture américaine du 1er décembre : thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/",
+   "Motley Fool, Stock Market Today du 1er décembre : fool.com/coverage/stock-market-today/2026/12/01/",
+   "dpa-AFX (ariva), Europe à la clôture du 1er décembre : ariva.de/news/roundup-aktien-europa-schluss-weitere-gewinne-im-schlepptau-12226767",
+   "ad-hoc-news, Euro Stoxx 50 du 1er décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-0-74-prozent-hoeher-zum-dezemberstart/70573239",
+   "Saxo, Asia Market Quick Take du 2 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take-2-december-2026-02122026",
+   "Bloomberg (swissinfo), Markets Wrap du 2 décembre : swissinfo.ch/eng/asian-stocks-set-to-climb-on-ai-rally,-yen-weakens:-markets-wrap/92471490",
+   "Nation Thailand (Reuters), pétrole du 1er décembre : nationthailand.com/news/world/40074157",
+   "TokenPost, Brent du 1er décembre : tokenpost.com/news/investing/66568",
+   "IC Markets, agenda du 2 décembre : icmarkets.com.au/blog/asia-fundamental-forecast-02-december-2026-ic-markets/",
+   "Business Wire, communiqué de Berkshire Hathaway : businesswire.com/news/home/20261201817704/en/",
+   "CNBC, taux à 10 ans du 1er décembre : cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Brent · mardi",
+   "figure": "+4,8 %",
+   "title": "Ormuz s'embrase",
+   "subtitle": "Trois pétroliers touchés par des mines."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Asie en hausse",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "up",
+        "value": "En hausse"
+       },
+       {
+        "label": "Corée",
+        "dir": "up",
+        "value": "Forte hausse"
+       },
+       {
+        "label": "Hong Kong",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Futures US",
+        "dir": "flat",
+        "value": "Stables"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Contrats à terme · le yen au-delà de 160 / $"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mardi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 404",
+        "change": "+0,81 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 137",
+        "change": "+0,74 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,086",
+        "change": "baisse",
+        "dir": "down"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "94,79 $",
+        "change": "+4,81 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "EUR/USD ce matin · n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Le pétrole flambe",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+4,8 %",
+      "dir": "up",
+      "subtitle": "Brent, mardi"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "$",
+      "points": [
+       {
+        "label": "Lundi",
+        "value": 90.44,
+        "display": "90,44 $",
+        "role": "before"
+       },
+       {
+        "label": "Mardi",
+        "value": 94.79,
+        "display": "94,79 $",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Ça continue",
+    "title_size": 120,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 1.31,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.81,
+        "decimals": 2
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.74,
+        "decimals": 2
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Euro Stoxx 50 : 4e hausse d'affilée"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole monte",
+    "title": "Mines à Ormuz",
+    "title_size": 112,
+    "gap": 56,
+    "block_gap": 48,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Trois pétroliers touchés",
+       "Menace sur le Golfe",
+       "Brent +4,8 %"
+      ]
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Trump",
+      "text": "Plus besoin d'accord avec Téhéran"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi l'Europe monte",
+    "title": "Inflation en repli",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Zone euro",
+        "label": "Octobre",
+        "value": "4,0 %"
+       },
+       {
+        "small": "Zone euro",
+        "label": "Novembre",
+        "value": "3,7 %",
+        "tone": "down"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "BCE le 17 décembre",
+      "text": "Hausse de 25 pb toujours attendue"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi la Fed va monter",
+    "title": "Emploi solide",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Offres d'emploi",
+        "label": "JOLTS, octobre",
+        "value": "7,74 M",
+        "tone": "up"
+       },
+       {
+        "small": "Industrie",
+        "label": "ISM, novembre",
+        "value": "55,4"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Fed le 9 décembre",
+      "text": "Hausse de 25 pb entièrement anticipée"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons énergie",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Pétrole plus cher",
+       "Volatilité de l'énergie",
+       "Coupons élevés"
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Indices européens : les barrières s'éloignent"
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h 15",
+        "label": "Emploi privé ADP"
+       },
+       {
+        "time": "15 h 30",
+        "label": "Stocks de pétrole US"
+       },
+       {
+        "time": "Soir",
+        "label": "Résultats de Salesforce"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · emploi US vendredi"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, AP, Bloomberg, dpa-AFX, Saxo"
+  }
+ },
+ "post": {
+  "hook": "Ormuz s'embrase : le Brent bondit de 4,8 % après des mines contre trois pétroliers. Les actions montent malgré tout, portées par les puces et une inflation européenne en repli.",
+  "jour_cloture": "mardi",
+  "rendez_vous_court": "14 h 15 : emploi privé ADP. 15 h 30 : stocks de pétrole américains. Ce soir : Salesforce et Snowflake. Vendredi : emploi américain.",
+  "hashtags": "#bourse #marchésfinanciers #pétrole #finance #macro"
+ }
+}
