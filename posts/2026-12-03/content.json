@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-03",
+ "carnet": {
+  "date_label": "Dec 3, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 401,26",
+    "variation": "−0,04 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Fin de trois séances de hausse. Dow +0,63 % à 51 257,32, septième hausse d'affilée ; Nasdaq −0,45 % à 24 689,01 (N Globe, Investrade, Saxo). Rotation vers la santé et les valeurs défensives, semi-conducteurs en baisse (indice SOX environ −2,6 %)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 210,59",
+    "variation": "+1,19 % (mer.)",
+    "plus_gros": "oui",
+    "commentaire": "Cinquième hausse d'affilée, plus haut depuis deux semaines (dpa-AFX, ad-hoc-news, Saxo). Argenx près de +17 %, Airbus environ +6 %, Inditex +1,8 %. CAC 40 +1,72 %, sa plus forte hausse depuis le 4 novembre (Saxo)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "environ 1,083-1,087",
+    "variation": "en baisse",
+    "plus_gros": "non",
+    "commentaire": "Clôture exacte non confirmée : relevés entre 1,0831 et 1,0867 selon l'heure (Investrade, Reuters repris par The Library). Baisse de 0,16 % à 0,2 % selon les sources. Dollar au plus haut depuis avril 2025, yen brièvement à 160,90 pour un dollar (Saxo)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,08 %",
+    "variation": "+2 pb (mer.)",
+    "plus_gros": "non",
+    "commentaire": "5,076 % (+2,2 pb) selon Investrade, 5,08 % selon N Globe. Saxo donne 5,048 % ce matin, en repli d'environ 1,8 pb. Hausse de la Fed attendue le 9 décembre."
+   },
+   {
+    "label": "Brent",
+    "niveau": "95,33 $",
+    "variation": "+0,57 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, +0,54 $ (Investrade, Saxo, Reuters repris par Nation Thailand). Troisième hausse d'affilée, plus de 5 % en deux séances. WTI à 86,99 $ (+0,67 %). Pas de cours confirmé ce matin."
+   },
+   {
+    "label": "VIX",
+    "niveau": "18,39",
+    "variation": "−4,52 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "18,39 (−4,52 %) selon ad-hoc-news (données Cboe), 18,38 (−4,57 %) selon N Globe. Plus bas niveau depuis la mi-novembre."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "L'Euro Stoxx 50 gagne 1,19 % à 6 210,59 points, cinquième hausse d'affilée et plus haut depuis deux semaines.",
+    "contexte": "La santé mène : Argenx bondit de près de 17 % après une étude positive. Airbus prend environ 6 % sur des livraisons jugées solides. Le CAC 40 signe sa plus forte hausse depuis le 4 novembre.",
+    "effet": "Les autocalls sur l'Euro Stoxx 50 s'éloignent de leurs barrières et se rapprochent d'un remboursement anticipé. À l'émission, une volatilité plus basse réduit un peu les coupons.",
+    "source": "dpa-AFX (ariva), ad-hoc-news, Saxo"
+   },
+   {
+    "titre": "Wall Street hésite : le Dow monte pour la septième fois d'affilée, le Nasdaq recule de 0,45 % avec les semi-conducteurs.",
+    "contexte": "Nvidia perd 2 à 3 % après avoir reconnu des détournements de puces vers la Chine ; Jensen Huang est entendu aujourd'hui au Sénat. Après la clôture, Salesforce chute d'environ 11 %. L'emploi privé ADP (76 000 contre 80 000 attendus) calme un peu les craintes de hausse de taux.",
+    "effet": "Les paniers tech « worst-of » restent le point faible : le sous-jacent le plus fragile décide du remboursement. Les clients exposés aux semi-conducteurs doivent surveiller leurs barrières.",
+    "source": "N Globe, Investrade, Saxo"
+   },
+   {
+    "titre": "Le dollar enchaîne une cinquième hausse et le taux américain à 10 ans reste au-dessus de 5 %.",
+    "contexte": "Le dollar est au plus haut depuis avril 2025. Le yen a touché 160,90 pour un dollar et Tokyo promet une « action décisive » si besoin. Une hausse de la Fed est attendue le 9 décembre.",
+    "effet": "Les reverse convertibles et le capital protégé en dollars rapportent bien, mais un client en euros porte le risque de change ; le couvrir coûte du rendement.",
+    "source": "Investrade, Saxo, The Library (Reuters)"
+   }
+  ],
+  "geopolitique": "Détroit d'Ormuz : les affrontements entre les États-Unis et l'Iran sont au plus fort depuis l'été selon Saxo. D'après Reuters, deux pétroliers ont pris feu après avoir heurté des mines. Le chef d'état-major iranien, Ali Abdollahi, menace de frapper des terminaux pétroliers de la région si les installations iraniennes sont attaquées.",
+  "rendez_vous": "Aujourd'hui aux États-Unis : inscriptions au chômage, ISM des services (précédent 54,5), commandes à l'industrie, et audition de Jensen Huang (Nvidia) devant la commission bancaire du Sénat sur le contrôle des exportations de puces. En Europe, indices PMI des services définitifs et prix à la production de la zone euro. Résultats de Kroger, Dollar General et des banques canadiennes avant l'ouverture, d'Ulta, Veeva et DocuSign après la clôture. Demain : rapport sur l'emploi américain (consensus d'environ 90 000 emplois, chômage à 4,1 %). Fed le 9 décembre.",
+  "heure_impact": "14 h 30 (heure de Paris), inscriptions au chômage : un chiffre bas confirmerait la hausse de la Fed. 16 h, ISM des services : un indice au-dessus de 54,5 pousserait encore les taux et le dollar. 16 h, audition de Jensen Huang au Sénat : test pour Nvidia et les semi-conducteurs, donc pour les paniers tech. Vers 22 h, après la clôture américaine, Ulta, Veeva et DocuSign.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is mixed this morning: Australia is up almost one percent, Korea is flat, and US futures point to a slightly lower open. The dollar stays strong and the yen is near 161.",
+    "fr": "L'Asie est partagée ce matin : l'Australie gagne près de 1 %, la Corée est stable, et les contrats à terme américains annoncent une ouverture en léger repli. Le dollar reste fort et le yen est proche de 161."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday Europe outperformed: the Euro Stoxx 50 gained 1.2 % to 6,211, its fifth gain in a row. Wall Street was split: the Dow rose for a seventh day, the S&P 500 was flat at 7,401 and the Nasdaq lost 0.45 %.",
+    "fr": "Hier, l'Europe a surperformé : l'Euro Stoxx 50 a gagné 1,2 % à 6 211 points, sa cinquième hausse d'affilée. Wall Street s'est divisé : le Dow a monté pour la septième fois, le S&P 500 est resté stable à 7 401 points et le Nasdaq a perdu 0,45 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "In Europe, health care led, with Argenx up almost 17 %, and Airbus gained about 6 %. In the US, money rotated out of chips: Nvidia fell after admitting some chips were diverted to China, and Salesforce dropped about 11 % after the close.",
+    "fr": "En Europe, la santé a mené, avec Argenx en hausse de près de 17 %, et Airbus a pris environ 6 %. Aux États-Unis, les investisseurs ont quitté les semi-conducteurs : Nvidia a reculé après avoir reconnu des détournements de puces vers la Chine, et Salesforce a chuté d'environ 11 % après la clôture."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Autocalls on European indices move closer to early redemption. Tech worst-of baskets remain the weak spot, and dollar products pay well but carry currency risk.",
+    "fr": "Les autocalls sur indices européens se rapprochent d'un remboursement anticipé. Les paniers tech « worst-of » restent le point faible, et les produits en dollars rémunèrent bien mais portent un risque de change."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "Jobless claims at 2.30 pm, ISM services and Jensen Huang before the Senate at 4 pm, then the US jobs report tomorrow.",
+    "fr": "Les inscriptions au chômage à 14 h 30, l'ISM des services et Jensen Huang au Sénat à 16 h, puis l'emploi américain demain."
+   }
+  ],
+  "a_verifier": "EUR/USD : clôture de mercredi non confirmée (relevés entre 1,0831 et 1,0867 selon l'heure), aucun niveau précis sur les slides. Taux US 10 ans : 5,076 % (Investrade) et 5,08 % (N Globe), mais le repli de 1,8 pb à 5,048 % donné par Saxo ce matin implique une clôture vers 5,066 % ; la hausse de 2,2 pb ne vient que d'Investrade. VIX : 18,39 (−4,52 %) ou 18,38 (−4,57 %) selon la source. Nvidia : −2,2 % (N Globe) ou −3 % (Saxo). Snowflake +7,6 % et Salesforce −11 % après la clôture : Saxo seul (N Globe confirme seulement la baisse de Salesforce). Australie et Corée : début de séance selon Saxo ; Nikkei et Hang Seng de ce matin non trouvés. Contrats à terme américains : « ouverture en repli » selon un résumé de Reuters publié hier soir, sans niveau. Contrats à terme européens et Brent ce matin : non trouvés. Heures : inscriptions au chômage à 14 h 30 d'une seule source ; ISM et audition de Jensen Huang à 16 h de deux sources (la liste des témoins n'était pas publiée selon l'une d'elles). Consensus de l'emploi de vendredi : 90 000 (Newsquawk) ou 92 000 (Saxo).",
+  "sources": [
+   "N Globe, clôture américaine du 2 décembre : nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02",
+   "Investrade, Market Review du 2 décembre : investrade.com/market-review-december-02-2026/",
+   "ad-hoc-news, Euro Stoxx 50 du 2 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-1-19-prozent-hoeher-bei-6-210-59-punkten/70586727",
+   "dpa-AFX (ariva), Europe à la clôture du 2 décembre : ariva.de/news/roundup-aktien-europa-schluss-gewinne-treiben-eurostoxx-auf-12228294",
+   "Saxo, Asia Market Quick Take du 3 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take-3-december-2026-03122026",
+   "ad-hoc-news, VIX du 2 décembre : ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-18-39-as-volatility-retreats-4-52-prozent/70590806",
+   "Nation Thailand (Reuters), pétrole du 2 décembre : nationthailand.com/news/world/40074201",
+   "The Library, Forex Day Open Briefing du 3 décembre : thelibraryestate.com/forex-day-open-briefing-dollar-extends-five-day-advance-as-yen-intervention-watch-continues-dec-3-2026/",
+   "Vanderbilt Report, semaine du 30 novembre : vanderbiltreport.com/week-ahead-november-30-december-6-2026/",
+   "Regards of Wall Street, semaine du 30 novembre : regardsofwallstreet.com/news/stock-market-week-ahead-november-30-2026"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Euro Stoxx 50 · mercredi",
+   "figure": "+1,2 %",
+   "title": "L'Europe accélère",
+   "subtitle": "Wall Street hésite, la tech recule."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Asie partagée",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Australie",
+        "dir": "up",
+        "value": "+0,9 %"
+       },
+       {
+        "label": "Corée",
+        "dir": "flat",
+        "value": "Stable"
+       },
+       {
+        "label": "Futures US",
+        "dir": "down",
+        "value": "En repli"
+       },
+       {
+        "label": "Yen",
+        "dir": "down",
+        "value": "Près de 161 / $"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Début de séance · dollar au plus haut depuis avril 2025"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mercredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 401",
+        "change": "−0,04 %",
+        "dir": "flat"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 211",
+        "change": "+1,19 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "baisse",
+        "dir": "down"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "> 5 %",
+        "change": "hausse",
+        "dir": "up"
+       },
+       {
+        "label": "Brent",
+        "level": "95,33 $",
+        "change": "+0,57 %",
+        "dir": "up"
+       },
+       {
+        "label": "VIX",
+        "level": "18,4",
+        "change": "−4,5 %",
+        "dir": "down"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "L'Europe accélère",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+1,19 %",
+      "dir": "up",
+      "subtitle": "Euro Stoxx 50, 5e hausse d'affilée"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "",
+      "points": [
+       {
+        "label": "Mardi",
+        "value": 6137.36,
+        "display": "6 137",
+        "role": "before"
+       },
+       {
+        "label": "Mercredi",
+        "value": 6210.59,
+        "display": "6 211",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Grand écart",
+    "title_size": 120,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 1.19,
+        "decimals": 2
+       },
+       {
+        "label": "Dow Jones",
+        "pct": 0.63,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": -0.04,
+        "decimals": 2
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -0.45,
+        "decimals": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi l'Europe monte",
+    "title": "Santé et Airbus",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Biotech",
+        "label": "Argenx",
+        "value": "+16,7 %",
+        "tone": "up"
+       },
+       {
+        "small": "Aéronautique",
+        "label": "Airbus",
+        "value": "+6,4 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Moteur",
+      "text": "Étude positive et livraisons solides"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi la tech recule",
+    "title": "Nvidia au Sénat",
+    "title_size": 104,
+    "gap": 56,
+    "block_gap": 48,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Puces détournées vers la Chine",
+       "Semi-conducteurs en baisse",
+       "Nasdaq −0,45 %"
+      ]
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Aujourd'hui",
+      "text": "Jensen Huang auditionné au Sénat"
+     }
+    ]
+   },
+   {
+    "kicker": "Emploi privé américain",
+    "title": "ADP déçoit",
+    "title_size": 120,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Emploi privé",
+        "label": "ADP, novembre",
+        "value": "76 000",
+        "tone": "down"
+       },
+       {
+        "small": "Attendu",
+        "label": "Consensus",
+        "value": "80 000"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Fed le 9 décembre",
+      "text": "Hausse de taux toujours attendue"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Autocalls Europe",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Indices européens en hausse",
+       "Barrières plus lointaines",
+       "Remboursement anticipé plus proche"
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Paniers tech : le point faible"
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h 30",
+        "label": "Chômage US"
+       },
+       {
+        "time": "16 h",
+        "label": "ISM des services"
+       },
+       {
+        "time": "16 h",
+        "label": "Jensen Huang au Sénat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · emploi US demain"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, dpa-AFX, Saxo, Investrade, N Globe"
+  }
+ },
+ "post": {
+  "hook": "L'Europe accélère : l'Euro Stoxx 50 gagne 1,2 % pour sa cinquième hausse d'affilée. Wall Street hésite, la tech recule avec Nvidia, et le dollar reste au plus haut depuis avril 2025.",
+  "jour_cloture": "mercredi",
+  "rendez_vous_court": "14 h 30 : inscriptions au chômage. 16 h : ISM des services et audition de Jensen Huang au Sénat. Ce soir : Ulta, Veeva, DocuSign. Demain : emploi américain.",
+  "hashtags": "#bourse #marchésfinanciers #eurostoxx #finance #macro"
+ }
+}
