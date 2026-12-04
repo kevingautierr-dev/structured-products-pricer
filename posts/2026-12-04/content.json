@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-04",
+ "carnet": {
+  "date_label": "Dec 4, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 405,98",
+    "variation": "+0,06 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Séance hachée, finie en légère hausse (Investrade, Vista Partners). Nasdaq +0,34 % à 24 773,02 grâce aux semi-conducteurs (indice SOX +3,9 % selon Investrade, AMD environ +7 %). Dow −0,20 % à 51 156,87, fin de sept hausses d'affilée. Contrats à terme sur le S&P 500 −0,1 % ce matin, Nasdaq stable (Reuters)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 221,01",
+    "variation": "+0,17 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Sixième hausse d'affilée selon ad-hoc-news (Reuters) : défense (+2,1 %) et technologie (+1,7 %) en tête, banques (−1,4 %) et assurances (−1,6 %) en retrait. Une seule source pour la clôture. Encore sous le record d'août (6 551,22)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,0815 (une source)",
+    "variation": "−0,0025 (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Niveau donné par Investrade seulement. Le dollar index a gagné 0,1 % ce matin à 105,11, au plus haut depuis mars 2025, et 1,1 % sur la semaine (Reuters)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "entre 5,06 % et 5,10 %",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Sources en désaccord : 5,06 % (−2 pb) pour Investrade, 5,08 % (stable) pour Vista Partners, 5,0987 % (+2 pb) et près de +17 pb sur la semaine pour Reuters. Le taux reste au-dessus de 5 %."
+   },
+   {
+    "label": "Brent",
+    "niveau": "92,94 $",
+    "variation": "−2,5 % (jeu.)",
+    "plus_gros": "oui",
+    "commentaire": "Contrat de février, −2,39 $ (Investrade, Nation Thailand, Rigzone). WTI −3 % à 84,36 $. Hausse des stocks américains (+3,3 millions de barils) et production américaine record (14,09 millions de barils par jour). Environ 93,13 $ ce matin (+0,2 %, Reuters)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "18,46",
+    "variation": "+0,4 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "+0,08 point selon Vista Partners, même niveau sur le relevé de Yahoo Finance. Le marché des options intègre déjà la hausse de taux de la Fed du 9 décembre (Cboe)."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le bitcoin s'effondre à environ 52 000 $, son plus bas depuis deux ans, sur la peur d'une faille du chiffrement.",
+    "contexte": "La NSA, appuyée par les grands groupes technologiques, a appelé à adopter plus vite un chiffrement résistant au quantique. Clôture à 52 021 $ (−12 %) selon Vista Partners, chute de 9 % selon Reuters. La cybersécurité (CrowdStrike, Palo Alto, Cloudflare) a bondi de plus de 10 %.",
+    "effet": "Les produits liés aux cryptomonnaies s'approchent de leurs barrières. La cybersécurité devient un thème porteur, avec des coupons soutenus par la volatilité du secteur.",
+    "source": "Investrade, Vista Partners, Reuters"
+   },
+   {
+    "titre": "Emploi américain très solide : 181 000 inscriptions au chômage, au plus bas depuis 1969, et un ISM des services à 55,8.",
+    "contexte": "Consensus vers 195 000 inscriptions et un ISM vers 54,6. Une hausse d'un quart de point de la Fed le 9 décembre est quasiment certaine (Reuters, Cboe).",
+    "effet": "Des taux américains au-dessus de 5 % rendent attractifs les produits à capital protégé et les reverse convertibles en dollars. Un client en euros porte le risque de change, et le couvrir coûte du rendement.",
+    "source": "Investrade, Vista Partners, Reuters"
+   },
+   {
+    "titre": "Le Brent recule de 2,5 % à 92,94 $, malgré de nouvelles attaques de pétroliers dans le détroit d'Ormuz.",
+    "contexte": "Stocks américains de brut +3,3 millions de barils et production américaine record. Prises de bénéfices après plus de 5 % de hausse en deux séances.",
+    "effet": "Un autocall sur des pétrolières (TotalEnergies, Eni) se rapproche de sa barrière. La volatilité du pétrole garde les coupons sur l'énergie élevés.",
+    "source": "Investrade, Nation Thailand (Reuters), Rigzone (Bloomberg)"
+   }
+  ],
+  "geopolitique": "Ormuz : selon Reuters, les Gardiens de la révolution affirment qu'un pétrolier a explosé jeudi sur une mine. Le chef d'état-major iranien, Ali Abdollahi, menace de frapper les installations énergétiques de la région si celles de l'Iran sont attaquées. Le blocus naval américain des ports iraniens continue. Aux États-Unis, Jensen Huang (Nvidia) a été interrogé au Sénat sur le détournement de puces vers la Chine.",
+  "rendez_vous": "Aujourd'hui : rapport sur l'emploi américain de novembre (consensus d'environ 90 000 emplois selon Reuters et Bloomberg, 88 000 selon Investrade ; chômage attendu à 4,1 %, salaires +0,3 % sur un mois). La semaine prochaine : réunion de la Fed les 8 et 9 décembre, avec une hausse d'un quart de point quasiment intégrée par le marché.",
+  "heure_impact": "14 h 30 (heure de Paris), emploi américain : un chiffre fort ou un chômage en baisse pousserait encore les taux et le dollar, et relancerait l'idée d'une hausse plus forte de la Fed (environ 10 % de probabilité pour un demi-point selon Reuters). Un chiffre faible soulagerait les taux et la tech. Mercredi 9 décembre au soir, décision de la Fed.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is higher this morning: the Nikkei is up 0.7 % to a one-month high and Korea gains 2.7 % on chipmakers. US futures are flat ahead of the jobs report, and Bitcoin is still falling.",
+    "fr": "L'Asie monte ce matin : le Nikkei gagne 0,7 % à un plus haut d'un mois et la Corée prend 2,7 % grâce aux semi-conducteurs. Les contrats à terme américains sont stables avant le rapport sur l'emploi, et le bitcoin continue de baisser."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday Bitcoin fell to about 52,000 dollars, its lowest in two years, while cybersecurity stocks jumped more than 10 %. Brent lost 2.5 % to 92.9 dollars. Equities held up: the S&P 500 was flat at 7,406, the Nasdaq gained 0.3 % and the Euro Stoxx 50 0.2 %.",
+    "fr": "Hier, le bitcoin est tombé vers 52 000 dollars, son plus bas depuis deux ans, tandis que les valeurs de cybersécurité bondissaient de plus de 10 %. Le Brent a perdu 2,5 % à 92,9 dollars. Les actions ont tenu : le S&P 500 est resté stable à 7 406 points, le Nasdaq a gagné 0,3 % et l'Euro Stoxx 50 0,2 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "The NSA, backed by the big tech firms, urged a faster move to quantum-proof encryption, which hit crypto. Oil fell on rising US stocks and record US output. And jobless claims dropped to their lowest since 1969.",
+    "fr": "La NSA, soutenue par les grands groupes technologiques, a appelé à passer plus vite à un chiffrement résistant au quantique, ce qui a frappé les cryptomonnaies. Le pétrole a reculé sur la hausse des stocks et la production record aux États-Unis. Et les inscriptions au chômage sont tombées au plus bas depuis 1969."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "A Fed hike next week is almost certain and US yields stay above 5 %, so dollar notes pay well but carry currency risk. Autocalls on oil majors move closer to their barriers.",
+    "fr": "Une hausse de la Fed la semaine prochaine est presque certaine et les taux américains restent au-dessus de 5 % : les produits en dollars rapportent bien mais portent un risque de change. Les autocalls sur les pétrolières se rapprochent de leurs barrières."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "The US jobs report at 2.30 pm, with about 90,000 jobs expected, then the Fed on Wednesday.",
+    "fr": "Le rapport sur l'emploi américain à 14 h 30, avec environ 90 000 emplois attendus, puis la Fed mercredi."
+   }
+  ],
+  "a_verifier": "Taux US 10 ans : 5,06 % (Investrade), 5,08 % (Vista Partners) ou 5,0987 % (Reuters), variation non confirmée ; seul « au-dessus de 5 % » figure sur les slides. EUR/USD : 1,0815 d'Investrade seulement, absent des slides. Euro Stoxx 50 : clôture d'une seule source (ad-hoc-news), cohérente avec la clôture de mercredi. VIX : 18,46 de Vista Partners, recoupé par un relevé Yahoo Finance non daté. Bitcoin : baisse de 12 % (Vista Partners) ou de 9 % (Reuters), seul le niveau d'environ 52 000 $ figure sur les slides. Consensus de l'emploi : 90 000 (Reuters, Bloomberg) ou 88 000 (Investrade). Consensus de l'ISM des services : 54,6 ou 54,7. Contrats à terme américains : −0,1 % selon Reuters, mais un relevé Yahoo non daté affiche −0,8 %. Clôtures du DAX et du CAC 40, Hang Seng, Shanghai et contrats à terme européens : non trouvés. Production américaine record de 14,09 millions de barils par jour : une seule source chiffrée (Nation Thailand).",
+  "sources": [
+   "Investrade, Market Review du 3 décembre : investrade.com/market-review-december-03-2026/",
+   "Vista Partners, Daily Market Summary du 3 décembre : vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/",
+   "ad-hoc-news, Euro Stoxx 50 du 3 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-at-6-221-01-up-0-17-prozent-on-tech-support/70617042",
+   "Reuters (The Star), Asie du 4 décembre : thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear",
+   "Nation Thailand (Reuters), pétrole et Ormuz : nationthailand.com/news/world/40074244",
+   "Rigzone (Bloomberg), pétrole du 3 décembre : rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/",
+   "Political.org, pétrole du 3 décembre : political.org/2026/12/03/oil-edges-higher-after-sharp-drop-as-hormuz-tanker-attacks-collide-with-supply-glut-fears/",
+   "Cboe, semaine du 30 novembre : cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Bitcoin · jeudi",
+   "figure": "52 000 $",
+   "title": "Peur quantique",
+   "subtitle": "Plus bas depuis deux ans."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "L'Asie monte",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "up",
+        "value": "+0,7 %"
+       },
+       {
+        "label": "Corée",
+        "dir": "up",
+        "value": "+2,7 %"
+       },
+       {
+        "label": "Futures S&P",
+        "dir": "flat",
+        "value": "−0,1 %"
+       },
+       {
+        "label": "Brent",
+        "dir": "flat",
+        "value": "+0,2 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Dollar au plus haut depuis mars 2025"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de jeudi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 406",
+        "change": "+0,06 %",
+        "dir": "flat"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 221",
+        "change": "+0,17 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "> 5 %",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "92,94 $",
+        "change": "−2,5 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "18,46",
+        "change": "+0,4 %",
+        "dir": "up"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Le pétrole recule",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−2,5 %",
+      "dir": "down",
+      "subtitle": "Brent, après deux séances de hausse"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "unit": "$",
+      "points": [
+       {
+        "label": "Mercredi",
+        "value": 95.33,
+        "display": "95,33 $",
+        "role": "before"
+       },
+       {
+        "label": "Jeudi",
+        "value": 92.94,
+        "display": "92,94 $",
+        "role": "main"
+       },
+       {
+        "label": "Ce matin",
+        "value": 93.13,
+        "display": "93,13 $",
+        "role": "now"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Le choc du jour",
+    "title": "Peur quantique",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "La NSA alerte sur le chiffrement",
+       "Bitcoin au plus bas depuis 2 ans",
+       "Cybersécurité : plus de 10 %"
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Aucune attaque démontrée à ce jour"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tech en tête",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 0.34,
+        "decimals": 2
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.17,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.06,
+        "decimals": 2
+       },
+       {
+        "label": "Dow Jones",
+        "pct": -0.2,
+        "decimals": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole baisse",
+    "title": "Trop d'offre",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Stocks US",
+        "label": "Sur une semaine",
+        "value": "+3,3 Mb"
+       },
+       {
+        "small": "Production US",
+        "label": "Plus haut historique",
+        "value": "Record"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Malgré",
+      "text": "Les attaques de pétroliers à Ormuz"
+     }
+    ]
+   },
+   {
+    "kicker": "Emploi américain",
+    "title": "Très solide",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Inscriptions au chômage",
+        "label": "Plus bas depuis 1969",
+        "value": "181 000",
+        "tone": "up"
+       },
+       {
+        "small": "ISM des services",
+        "label": "Novembre",
+        "value": "55,8",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Fed le 9 décembre",
+      "text": "Hausse de taux quasi certaine"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Le dollar paie",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Taux US au-dessus de 5 %",
+       "Coupons en dollars élevés",
+       "Risque de change en euros"
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Pétrolières : barrières plus proches"
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h 30",
+        "label": "Emploi US de novembre"
+       },
+       {
+        "time": "9 déc.",
+        "label": "Décision de la Fed"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, Bloomberg, Investrade, Vista Partners, ad-hoc-news"
+  }
+ },
+ "post": {
+  "hook": "Peur quantique : le bitcoin tombe à son plus bas depuis deux ans après une alerte de la NSA sur le chiffrement, la cybersécurité s'envole. Le Brent recule de 2,5 % et l'emploi américain tombe à 14 h 30.",
+  "jour_cloture": "jeudi",
+  "rendez_vous_court": "14 h 30 : rapport sur l'emploi américain de novembre (environ 90 000 emplois attendus, chômage à 4,1 %). Mercredi 9 décembre : décision de la Fed, hausse de taux quasiment intégrée.",
+  "hashtags": "#bourse #marchésfinanciers #bitcoin #finance #macro"
+ }
+}
