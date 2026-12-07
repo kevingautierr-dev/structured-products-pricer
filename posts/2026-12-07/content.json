@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-07",
+  "carnet": {
+    "date_label": "Dec 7, 2026",
+    "six": [
+      {"label": "S&P 500", "niveau": "7 297,07", "variation": "−1,47 % (ven.)", "plus_gros": "non", "commentaire": "Nasdaq −2,37 % à 24 186,78, Dow −0,77 % à 50 760,79 (AP, Portfolio Terminal). Semaine quasi stable. Contrats à terme −0,2 % ce matin, Nasdaq −0,5 % (Reuters)."},
+      {"label": "Euro Stoxx 50", "niveau": "6 208", "variation": "−0,21 % (ven.)", "plus_gros": "non", "commentaire": "Fin de six hausses d'affilée. DAX +0,37 %, CAC 40 −0,22 % (Newsquawk). Contrats à terme −0,4 % ce matin (Reuters)."},
+      {"label": "EUR/USD", "niveau": "environ 1,083", "variation": "non confirmée", "plus_gros": "non", "commentaire": "1,0834 (+0,16 %) selon une source, 1,0828 (+0,09 %) selon une autre. 1,0821 ce matin, près du plus bas de 19 mois (1,0789) selon Reuters."},
+      {"label": "Taux US 10 ans", "niveau": "5,02 %", "variation": "−5 pb (ven.)", "plus_gros": "non", "commentaire": "Repli après l'emploi décevant (Portfolio Terminal, Reuters). Stable à 5,016 % ce matin."},
+      {"label": "Brent", "niveau": "91,63 $", "variation": "−1,4 % (ven.)", "plus_gros": "non", "commentaire": "−1,31 $ (Nation Thailand, Trading Economics). WTI −1,43 % à 83,15 $. 91,95 $ ce matin (+0,3 %, Reuters)."},
+      {"label": "VIX", "niveau": "21,67", "variation": "+17,4 % (ven.)", "plus_gros": "oui", "commentaire": "+3,21 points, plus forte hausse de la séance (Portfolio Terminal, Yahoo Finance). La peur revient sur la tech."}
+    ],
+    "titres": [
+      {"titre": "La tech chute : Nasdaq −2,37 %, Nvidia en tête des baisses.", "contexte": "Nvidia va manquer l'échéance de son rapport trimestriel (mercredi 9 décembre), en raison d'une enquête interne et de faiblesses de contrôle interne. Le WSJ rapporte qu'OpenAI plafonne à environ 50 Md$ de revenu annualisé, près de 20 % sous son objectif.", "effet": "Les paniers tech « worst-of » perdent de la valeur : les clients sur autocalls ou Phoenix indexés à Nvidia, Broadcom ou AMD doivent surveiller leurs barrières. À l'émission, la volatilité plus chère améliore les coupons.", "source": "AP, Portfolio Terminal, Reuters, WSJ"},
+      {"titre": "L'emploi américain recule de 6 000 postes en novembre, très loin des attentes ; chômage à 4,0 %.", "contexte": "Octobre révisé à 144 000. Le marché garde pourtant une hausse d'un quart de point de la Fed mercredi, quasiment intégrée.", "effet": "Le taux à 10 ans reste au-dessus de 5 % : les produits à capital protégé et les reverse convertibles en dollars restent bien rémunérés, avec un risque de change pour un client en euros.", "source": "Eurasia Business News, Reuters"},
+      {"titre": "Le VIX bondit de 17,4 % à 21,67.", "contexte": "Plus forte hausse de la séance, portée par la chute des valeurs de l'IA. Bitcoin vers 46 000 $ ce matin.", "effet": "Une volatilité plus haute fait baisser la valeur des produits en portefeuille mais permet des coupons plus généreux sur les nouveaux autocalls.", "source": "Portfolio Terminal, Reuters"}
+    ],
+    "geopolitique": "Ormuz : les attaques de pétroliers continuent, mais les flux du Golfe sont revenus à environ 80 % de leur niveau d'avant-guerre selon Reuters, ce qui limite le pétrole. Les nouveaux contrôles américains sur les exportations de puces pèsent sur le crédit aux groupes de l'IA. Jensen Huang témoigne jeudi à huis clos devant la commission du renseignement de la Chambre.",
+    "rendez_vous": "Aujourd'hui : commandes à l'industrie allemande d'octobre, PIB de la zone euro du 3e trimestre (estimation finale, 0,4 % en deuxième estimation), crédit à la consommation américain, résultats de Toll Brothers. Les Bourses américaines passent à 23 h de cotation par jour. Cette semaine : banque centrale australienne mardi, Fed, Canada et Nouvelle-Zélande mercredi, inflation américaine et BNS jeudi.",
+    "heure_impact": "Ce matin, commandes allemandes et PIB européen (heures non confirmées) : impact limité. 21 h (heure de Paris), crédit à la consommation américain, puis Toll Brothers après la clôture. Le vrai test est mercredi à 20 h : décision de la Fed, hausse d'un quart de point attendue, et conférence de Kevin Warsh à 20 h 30. Jeudi 14 h 30, inflation américaine de novembre.",
+    "pitch": [
+      {"etape": "The market this morning (15 s)", "en": "Markets are cautious this morning. Japan is down 0.3 % and Korea 1.4 %, US futures lose 0.2 % and European futures 0.4 %. Oil is slightly higher.", "fr": "Les marchés sont prudents ce matin. Le Japon recule de 0,3 % et la Corée de 1,4 %, les contrats à terme américains perdent 0,2 % et les européens 0,4 %. Le pétrole monte légèrement."},
+      {"etape": "The two key moves (30 s)", "en": "On Friday the VIX jumped 17 % to 21.7 as AI stocks fell: the Nasdaq lost 2.4 % and the S&P 500 1.5 % to 7,297. US jobs fell by 6,000 in November, and the 10-year yield eased 5 basis points to 5.02 %.", "fr": "Vendredi, le VIX a bondi de 17 % à 21,7 avec la chute des valeurs de l'IA : le Nasdaq a perdu 2,4 % et le S&P 500 1,5 % à 7 297 points. L'emploi américain a reculé de 6 000 postes en novembre, et le taux à 10 ans a cédé 5 points de base à 5,02 %."},
+      {"etape": "Why (20 s)", "en": "Nvidia will miss the deadline for its quarterly report because of an internal investigation, and OpenAI's revenue is said to be stalling. Investors are questioning the return on AI spending.", "fr": "Nvidia va manquer l'échéance de son rapport trimestriel à cause d'une enquête interne, et le revenu d'OpenAI marquerait le pas. Les investisseurs doutent du rendement des dépenses dans l'IA."},
+      {"etape": "What it changes (15 s)", "en": "Higher volatility means better coupons on new autocalls. Clients in tech baskets should watch their barriers, and US yields above 5 % keep dollar notes attractive.", "fr": "Une volatilité plus haute donne de meilleurs coupons sur les nouveaux autocalls. Les clients sur des paniers tech doivent surveiller leurs barrières, et des taux américains au-dessus de 5 % gardent les produits en dollars attractifs."},
+      {"etape": "What we watch today (10 s)", "en": "A quiet Monday, then the Fed on Wednesday at 8 pm, expected to hike, and US inflation on Thursday.", "fr": "Un lundi calme, puis la Fed mercredi à 20 h, qui devrait relever ses taux, et l'inflation américaine jeudi."}
+    ],
+    "a_verifier": "EUR/USD : 1,0834 (+0,16 %, Kelly Abbott) ou 1,0828 (+0,09 %, Trading Economics), variation absente des slides. Euro Stoxx 50 : clôture d'une seule source (Newsquawk), cohérente avec la clôture de jeudi (6 221,01). Nvidia : −7,81 % à la clôture selon Portfolio Terminal, « plus de 11 % » selon Reuters ; aucun pourcentage sur les slides. Consensus de l'emploi : 85 000, 86 000 ou 90 000 selon les sources, absent des slides. OpenAI : chiffres du WSJ repris par deux sources secondaires. Heures des commandes allemandes et du PIB européen non trouvées. Hang Seng, Shanghai et clôture du VIX par une seconde source indépendante : non trouvés.",
+    "sources": [
+      "Yahoo Finance (AP), clôtures américaines du 4 décembre : finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+      "Portfolio Terminal, clôture du 4 décembre : portfolio-terminal.com/markets/stock-market-close/december-4-2026",
+      "Kelly Abbott, Financial Frontier du 4 décembre : kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-04",
+      "Eurasia Business News, emploi et OpenAI : eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
+      "Newsquawk, clôtures européennes du 4 décembre : newsquawk.com (European closes, 4 Dec 2026)",
+      "Business Recorder (Reuters), Asie du 7 décembre : brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia",
+      "Nation Thailand, pétrole du 4 décembre : nationthailand.com/news/world/40074290",
+      "Trading Economics et Heygotrade, semaine du 7 décembre : tradingeconomics.com/articles/12042026175734.htm ; heygotrade.com/en/news/weekly-economic-outlook-2026-12-07"
+    ]
+  },
+  "slides": {
+    "cover": {"kicker": "VIX · vendredi", "figure": "+17,4 %", "title": "Doute sur l'IA", "subtitle": "La volatilité se réveille."},
+    "pages": [
+      {"kicker": "Ce matin", "title": "Prudence", "title_size": 120, "gap": 72, "blocks": [
+        {"type": "rows", "rows": [
+          {"label": "Japon", "dir": "down", "value": "−0,3 %"},
+          {"label": "Corée", "dir": "down", "value": "−1,4 %"},
+          {"label": "Futures S&P", "dir": "down", "value": "−0,2 %"},
+          {"label": "Futures Europe", "dir": "down", "value": "−0,4 %"}]},
+        {"type": "note", "text": "Fed mercredi · hausse attendue"}]},
+      {"kicker": "Clôtures de vendredi", "title": "Les 6 chiffres", "gap": 52, "blocks": [
+        {"type": "table6", "rows": [
+          {"label": "S&P 500", "level": "7 297", "change": "−1,47 %", "dir": "down"},
+          {"label": "Euro Stoxx 50", "level": "6 208", "change": "−0,21 %", "dir": "down"},
+          {"label": "EUR/USD", "level": "1,083", "change": "n. c.", "dir": "flat"},
+          {"label": "Taux US 10 ans", "level": "5,02 %", "change": "−5 pb", "dir": "down"},
+          {"label": "Brent", "level": "91,63 $", "change": "−1,4 %", "dir": "down"},
+          {"label": "VIX", "level": "21,67", "change": "+17,4 %", "dir": "up", "highlight": true}]},
+        {"type": "note", "text": "n. c. : non confirmé"}]},
+      {"kicker": "Le mouvement du jour", "title": "La peur revient", "title_size": 100, "gap": 48, "blocks": [
+        {"type": "figure", "value": "+17,4 %", "dir": "up", "subtitle": "VIX, l'indice de la peur"},
+        {"type": "range", "dir": "up", "points": [
+          {"label": "Jeudi", "value": 18.46, "display": "18,46", "role": "before"},
+          {"label": "Vendredi", "value": 21.67, "display": "21,67", "role": "main"}]}]},
+      {"kicker": "Les actions", "title": "La tech plonge", "title_size": 104, "gap": 64, "blocks": [
+        {"type": "bars", "bars": [
+          {"label": "Euro Stoxx 50", "pct": -0.21, "decimals": 2},
+          {"label": "Dow Jones", "pct": -0.77, "decimals": 2},
+          {"label": "S&P 500", "pct": -1.47, "decimals": 2},
+          {"label": "Nasdaq", "pct": -2.37, "decimals": 2}]}]},
+      {"kicker": "Pourquoi la tech baisse", "title": "Nvidia inquiète", "title_size": 104, "gap": 64, "blocks": [
+        {"type": "steps", "steps": ["Enquête interne", "Rapport trimestriel en retard", "Contrôle interne en cause"]},
+        {"type": "note", "text": "Échéance mercredi 9 décembre"}]},
+      {"kicker": "Pourquoi la tech baisse", "title": "OpenAI cale", "title_size": 112, "gap": 64, "blocks": [
+        {"type": "metrics", "metrics": [
+          {"small": "Revenu annualisé", "label": "Fin novembre", "value": "50 Md$"},
+          {"small": "Écart", "label": "Sous l'objectif", "value": "≈ 20 %", "tone": "down"}]},
+        {"type": "box", "style": "dark", "label": "Question", "text": "L'IA va-t-elle rapporter ?"}]},
+      {"kicker": "Emploi américain", "title": "Coup de froid", "title_size": 112, "gap": 64, "blocks": [
+        {"type": "metrics", "metrics": [
+          {"small": "Emplois", "label": "Novembre", "value": "−6 000", "tone": "down"},
+          {"small": "Chômage", "label": "Novembre", "value": "4,0 %"}]},
+        {"type": "box", "style": "alert", "label": "Pourtant", "text": "La Fed devrait monter ses taux mercredi"}]},
+      {"kicker": "Ce que ça change", "title": "Coupons en hausse", "title_size": 104, "gap": 64, "blocks": [
+        {"type": "steps", "steps": ["Volatilité plus chère", "Autocalls mieux rémunérés", "Barrières tech à surveiller"]}]},
+      {"kicker": "Cette semaine", "title": "À surveiller", "title_size": 104, "gap": 72, "blocks": [
+        {"type": "agenda", "rows": [
+          {"time": "21 h", "label": "Crédit conso US"},
+          {"time": "Mer. 20 h", "label": "Décision de la Fed"},
+          {"time": "Jeu. 14 h 30", "label": "Inflation US"}]},
+        {"type": "note", "text": "Heures de Paris"}]}
+    ],
+    "outro": {"sources": "Reuters, AP, WSJ, Newsquawk, Portfolio Terminal"}
+  },
+  "post": {
+    "hook": "Doute sur l'IA : le VIX bondit de 17,4 % et le Nasdaq perd 2,4 % vendredi, plombé par Nvidia. L'emploi américain recule, mais la Fed devrait monter ses taux mercredi.",
+    "jour_cloture": "vendredi",
+    "rendez_vous_court": "21 h : crédit à la consommation américain, puis Toll Brothers. Mercredi 20 h : décision de la Fed. Jeudi 14 h 30 : inflation américaine.",
+    "hashtags": "#bourse #marchésfinanciers #nvidia #finance #macro"
+  }
+}

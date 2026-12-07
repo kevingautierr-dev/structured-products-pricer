@@ -1,0 +1,13 @@
+TROIS TITRES ÉCONOMIQUES
+
+1. La tech chute : Nasdaq −2,37 %, Nvidia en tête des baisses. Nvidia va manquer l'échéance de son rapport trimestriel (mercredi 9 décembre), en raison d'une enquête interne et de faiblesses de contrôle interne. Le WSJ rapporte qu'OpenAI plafonne à environ 50 Md$ de revenu annualisé, près de 20 % sous son objectif.
+Effet pour un client ou un produit structuré : Les paniers tech « worst-of » perdent de la valeur : les clients sur autocalls ou Phoenix indexés à Nvidia, Broadcom ou AMD doivent surveiller leurs barrières. À l'émission, la volatilité plus chère améliore les coupons.
+
+2. L'emploi américain recule de 6 000 postes en novembre, très loin des attentes ; chômage à 4,0 %. Octobre révisé à 144 000. Le marché garde pourtant une hausse d'un quart de point de la Fed mercredi, quasiment intégrée.
+Effet pour un client ou un produit structuré : Le taux à 10 ans reste au-dessus de 5 % : les produits à capital protégé et les reverse convertibles en dollars restent bien rémunérés, avec un risque de change pour un client en euros.
+
+3. Le VIX bondit de 17,4 % à 21,67. Plus forte hausse de la séance, portée par la chute des valeurs de l'IA. Bitcoin vers 46 000 $ ce matin.
+Effet pour un client ou un produit structuré : Une volatilité plus haute fait baisser la valeur des produits en portefeuille mais permet des coupons plus généreux sur les nouveaux autocalls.
+
+GÉOPOLITIQUE
+Ormuz : les attaques de pétroliers continuent, mais les flux du Golfe sont revenus à environ 80 % de leur niveau d'avant-guerre selon Reuters, ce qui limite le pétrole. Les nouveaux contrôles américains sur les exportations de puces pèsent sur le crédit aux groupes de l'IA. Jensen Huang témoigne jeudi à huis clos devant la commission du renseignement de la Chambre.
