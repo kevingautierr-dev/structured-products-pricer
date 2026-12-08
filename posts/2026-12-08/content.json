@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-08",
+  "carnet": {
+    "date_label": "Dec 8, 2026",
+    "six": [
+      {
+        "label": "S&P 500",
+        "niveau": "7 222,54",
+        "variation": "−1,02 % (lun.)",
+        "plus_gros": "non",
+        "commentaire": "Nasdaq −1,49 % à 23 826,04, Dow −0,67 % à 50 420,61, Russell 2000 −1,8 % (Vista Partners, The Library, Saxo). Premier jour de cotation 23 h sur 24 au Nasdaq et au NYSE Arca. Ce matin, contrats à terme S&P +0,2 % et Nasdaq 100 +0,5 % (Reuters)."
+      },
+      {
+        "label": "Euro Stoxx 50",
+        "niveau": "6 188,39",
+        "variation": "−0,21 % (lun.)",
+        "plus_gros": "non",
+        "commentaire": "DAX −0,5 %, CAC 40 stable, FTSE 100 à un record de clôture (Finexus, Saxo). Vestas −18,5 %. Contrats à terme Euro Stoxx 50 +0,7 % ce matin (Reuters)."
+      },
+      {
+        "label": "EUR/USD",
+        "niveau": "1,0863 ce matin",
+        "variation": "non confirmée",
+        "plus_gros": "non",
+        "commentaire": "1,0863 (−0,07 %) ce matin selon Reuters ; Saxo donne +0,41 % lundi sans niveau. Clôture de lundi non trouvée."
+      },
+      {
+        "label": "Taux US 10 ans",
+        "niveau": "5,00 %",
+        "variation": "−2 pb (lun., calculé)",
+        "plus_gros": "non",
+        "commentaire": "5,00 % selon Vista Partners, contre 5,02 % vendredi. 4,988 % ce matin selon Reuters ; Saxo évoque « près de 5,03 % »."
+      },
+      {
+        "label": "Brent",
+        "niveau": "89,63 $ ce matin",
+        "variation": "−1,9 % (lun., Saxo)",
+        "plus_gros": "non",
+        "commentaire": "Troisième baisse d'affilée (Saxo). 89,63 $ ce matin (−0,3 %, Reuters). Clôture de lundi non confirmée. WTI 81,26 $ ce matin."
+      },
+      {
+        "label": "VIX",
+        "niveau": "23,29",
+        "variation": "+7,5 % (lun.)",
+        "plus_gros": "oui",
+        "commentaire": "Deuxième hausse forte d'affilée après +17,4 % vendredi (Vista Partners ; Investing.com affiche 23,26, +7,3 %). La nervosité sur la tech s'installe avant la Fed."
+      }
+    ],
+    "titres": [
+      {
+        "titre": "Tesla chute de 10,4 % et les semi-conducteurs de près de 4 % : la tech recule encore.",
+        "contexte": "Tesla et SpaceX ont abandonné leurs discussions de fusion, faute d'accord sur la valorisation. Nvidia perd 5,7 % après avoir retardé son rapport trimestriel ; Micron recule de 6,7 à 8 % selon les sources après une dégradation de Bernstein.",
+        "effet": "Les paniers tech « worst-of » se rapprochent de leurs barrières : les clients sur autocalls ou Phoenix indexés à Tesla, Nvidia ou Micron doivent les surveiller. À l'émission, la volatilité plus chère améliore les coupons.",
+        "source": "The Library, Vista Partners, Saxo, Reuters"
+      },
+      {
+        "titre": "La Fed ouvre sa réunion aujourd'hui : une hausse d'un quart de point est attendue mercredi, de 3,75-4,00 % à 4,00-4,25 %.",
+        "contexte": "Hausse quasiment intégrée : Kalshi lui donne 97 % de chances. Christopher Waller a évoqué un demi-point ; Donald Trump réclame une forte baisse.",
+        "effet": "Avec un taux à 10 ans autour de 5 %, les produits à capital protégé et les reverse convertibles en dollars restent bien rémunérés, avec un risque de change pour un client en euros.",
+        "source": "Vista Partners, The Library, Reuters, Saxo"
+      },
+      {
+        "titre": "Les commandes à l'industrie allemande reculent de 3,1 % en octobre.",
+        "contexte": "Recul inattendu selon Destatis. Le DAX perd 0,5 %, l'Euro Stoxx 50 seulement 0,2 %.",
+        "effet": "L'Europe résiste mieux que Wall Street : pour un Athena ou un autocall sur l'Euro Stoxx 50, le sous-jacent reste loin des barrières. L'industrie allemande reste le point faible des paniers européens.",
+        "source": "Destatis via Edge et Finexus, Saxo"
+      }
+    ],
+    "geopolitique": "Ormuz : l'Iran affirme que quatre pétroliers ont heurté des mines et pris feu dans le détroit (Reuters) ; Saxo signale des frappes près de Fujairah. Le pétrole baisse pourtant : les flux du Golfe sont revenus à environ 80 % de leur niveau d'avant-guerre et l'AIE anticipe un excédent en 2027. Donald Trump prévient qu'une fermeture de l'administration couperait les financements à l'Ukraine.",
+    "rendez_vous": "Aujourd'hui : ouverture de la réunion de la Fed, balance commerciale américaine d'octobre (déficit attendu à 119,3 Md$ contre 105 Md$), adjudication de 39 Md$ de titres à 10 ans, résultats de Lululemon, Synopsys et AutoZone. La banque centrale australienne a maintenu cette nuit son taux à 4,85 %, à l'unanimité. Mercredi : décision de la Fed, banques centrales du Canada et de Nouvelle-Zélande (hausses attendues), Christine Lagarde à Londres, résultats de Broadcom et Adobe. Jeudi : inflation américaine de novembre et audition à huis clos de Jensen Huang.",
+    "heure_impact": "Aujourd'hui, balance commerciale américaine (heure non confirmée, habituellement 14 h 30, heure de Paris) : impact limité. Le vrai test est mercredi à 20 h : décision de la Fed, puis conférence de Kevin Warsh ; un ton plus dur ferait monter le dollar et les taux. Mercredi 10 h 10, Christine Lagarde (FT, Londres). Jeudi 14 h 30, inflation américaine de novembre.",
+    "pitch": [
+      {
+        "etape": "The market this morning (15 s)",
+        "en": "A small relief this morning. Asia is mostly higher, Nasdaq futures gain half a percent and Euro Stoxx futures 0.7 %. The Australian central bank held rates at 4.85 %.",
+        "fr": "Un petit répit ce matin. L'Asie monte dans l'ensemble, les contrats à terme sur le Nasdaq gagnent un demi-point et ceux sur l'Euro Stoxx 0,7 %. La banque centrale australienne a maintenu son taux à 4,85 %."
+      },
+      {
+        "etape": "The two key moves (30 s)",
+        "en": "Yesterday Tesla lost 10.4 % and chip stocks almost 4 %. The S&P 500 fell 1 % to 7,223 and the Nasdaq 1.5 %, while the VIX rose 7.5 % to 23.3. Europe held up better, with the Euro Stoxx 50 down only 0.2 %.",
+        "fr": "Hier, Tesla a perdu 10,4 % et les semi-conducteurs près de 4 %. Le S&P 500 a cédé 1 % à 7 223 points et le Nasdaq 1,5 %, tandis que le VIX montait de 7,5 % à 23,3. L'Europe a mieux résisté, l'Euro Stoxx 50 ne perdant que 0,2 %."
+      },
+      {
+        "etape": "Why (20 s)",
+        "en": "Tesla and SpaceX ended their merger talks. Nvidia is still hit by its delayed quarterly report, and Micron was downgraded. Investors are cutting tech risk before the Fed.",
+        "fr": "Tesla et SpaceX ont mis fin à leurs discussions de fusion. Nvidia reste pénalisé par le retard de son rapport trimestriel, et Micron a été dégradé. Les investisseurs réduisent leur risque sur la tech avant la Fed."
+      },
+      {
+        "etape": "What it changes (15 s)",
+        "en": "Higher volatility means better coupons on new autocalls. Clients in tech baskets should watch their barriers, and US yields around 5 % keep dollar notes attractive.",
+        "fr": "Une volatilité plus haute donne de meilleurs coupons sur les nouveaux autocalls. Les clients sur des paniers tech doivent surveiller leurs barrières, et des taux américains autour de 5 % gardent les produits en dollars attractifs."
+      },
+      {
+        "etape": "What we watch today (10 s)",
+        "en": "The Fed meeting starts today, with a hike expected tomorrow at 8 pm, then US inflation on Thursday.",
+        "fr": "La réunion de la Fed commence aujourd'hui, avec une hausse attendue demain à 20 h, puis l'inflation américaine jeudi."
+      }
+    ],
+    "a_verifier": "Brent : clôture de lundi non trouvée (−1,9 % selon Saxo seul ; 89,63 $ ce matin selon Reuters) ; le niveau des slides est celui de ce matin, variation absente. EUR/USD : clôture de lundi non trouvée, 1,0863 ce matin (Reuters), Saxo donne +0,41 % lundi ; variation absente des slides. Taux à 10 ans : 5,00 % (Vista Partners), variation de −2 pb calculée par rapport à vendredi ; 4,988 % ce matin (Reuters), « près de 5,03 % » selon Saxo. VIX : une seule clôture (Vista Partners), cohérente avec Investing.com. Nikkei ce matin : +0,5 % (Investing.com) ou +0,2 % (Reuters) ; Kospi : +1,4 %, +0,8 % ou −2,1 % à l'ouverture selon les sources, absents des slides. Contrats à terme S&P : +0,18 % (Reuters) ou +0,37 % (Investing.com). Heure de la balance commerciale américaine non confirmée. Micron : −6,73 % (The Library) ou « environ −8 % » (Vista Partners) ; indice SOX (−3,96 %) et cours de Tesla (368,12 $) d'une seule source : absents des slides.",
+    "sources": [
+      "Vista Partners, résumé de marché du 7 décembre : vistapglobal.com (Daily Market Summary for Monday, December 7, 2026)",
+      "The Library, clôture américaine du 7 décembre : thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/",
+      "Saxo, Asia Market Quick Take du 8 décembre : home.saxo/en-hk/content/articles/macro/asia-market-quick-take-08-december-2026-08122026",
+      "MarketScreener (Reuters), Asie du 8 décembre : marketscreener.com/news/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall-ce7851d3de80fe2d",
+      "Investing.com, Asie et RBA du 8 décembre : ca.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-jitters-persist-investors-await-rba-decision-5000578",
+      "Finexus, clôtures européennes du 7 décembre : api.finexus.net/api/news/earnings/134469/html",
+      "Edge Consultancy, Europe et commandes allemandes du 7 décembre : edgeconsultancykw.com/europe-market-wrap-7-december-2026/"
+    ]
+  },
+  "slides": {
+    "cover": {
+      "kicker": "Tesla · lundi",
+      "figure": "−10,4 %",
+      "title": "La tech flanche",
+      "subtitle": "Avant la Fed de mercredi."
+    },
+    "pages": [
+      {
+        "kicker": "Ce matin",
+        "title": "Répit",
+        "title_size": 120,
+        "gap": 72,
+        "blocks": [
+          {
+            "type": "rows",
+            "rows": [
+              {
+                "label": "Asie",
+                "dir": "up",
+                "value": "En hausse"
+              },
+              {
+                "label": "Futures Nasdaq",
+                "dir": "up",
+                "value": "+0,5 %"
+              },
+              {
+                "label": "Futures Europe",
+                "dir": "up",
+                "value": "+0,7 %"
+              },
+              {
+                "label": "Australie",
+                "dir": "flat",
+                "value": "Taux inchangé"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Fed : réunion ouverte aujourd'hui"
+          }
+        ]
+      },
+      {
+        "kicker": "Clôtures de lundi",
+        "title": "Les 6 chiffres",
+        "gap": 52,
+        "blocks": [
+          {
+            "type": "table6",
+            "rows": [
+              {
+                "label": "S&P 500",
+                "level": "7 223",
+                "change": "−1,02 %",
+                "dir": "down"
+              },
+              {
+                "label": "Euro Stoxx 50",
+                "level": "6 188",
+                "change": "−0,21 %",
+                "dir": "down"
+              },
+              {
+                "label": "EUR/USD",
+                "level": "1,086*",
+                "change": "n. c.",
+                "dir": "flat"
+              },
+              {
+                "label": "Taux US 10 ans",
+                "level": "5,00 %",
+                "change": "−2 pb",
+                "dir": "down"
+              },
+              {
+                "label": "Brent",
+                "level": "89,6 $*",
+                "change": "n. c.",
+                "dir": "flat"
+              },
+              {
+                "label": "VIX",
+                "level": "23,29",
+                "change": "+7,5 %",
+                "dir": "up",
+                "highlight": true
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text": "* ce matin · n. c. : non confirmé"
+          }
+        ]
+      },
+      {
+        "kicker": "Le mouvement du jour",
+        "title": "Tesla décroche",
+        "title_size": 100,
+        "gap": 64,
+        "blocks": [
+          {
+            "type": "figure",
+            "value": "−10,4 %",
+            "dir": "down",
+            "subtitle": "Lundi, à Wall Street"
+          },
+          {
+            "type": "box",
+            "style": "dark",
+            "label": "Cause",
+            "text": "Fusion avec SpaceX abandonnée"
+          }
+        ]
+      },
+      {
+        "kicker": "Les actions",
+        "title": "La tech recule",
+        "title_size": 104,
+        "gap": 64,
+        "blocks": [
+          {
+            "type": "bars",
+            "bars": [
+              {
+                "label": "Euro Stoxx 50",
+                "pct": -0.21,
+                "decimals": 2
+              },
+              {
+                "label": "Dow Jones",
+                "pct": -0.67,
+                "decimals": 2
+              },
+              {
+                "label": "S&P 500",
+                "pct": -1.02,
+                "decimals": 2
+              },
+              {
+                "label": "Nasdaq",
+                "pct": -1.49,
+                "decimals": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kicker": "Pourquoi la tech baisse",
+        "title": "Nvidia inquiète",
+        "title_size": 104,
+        "gap": 64,
+        "blocks": [
+          {
+            "type": "figure",
+            "value": "−5,7 %",
+            "dir": "down",
+            "subtitle": "Nvidia, lundi"
+          },
+          {
+            "type": "box",
+            "style": "alert",
+            "label": "Cause",
+            "text": "Rapport trimestriel retardé"
+          }
+        ]
+      },
+      {
+        "kicker": "Le baromètre",
+        "title": "La peur monte",
+        "title_size": 104,
+        "gap": 48,
+        "blocks": [
+          {
+            "type": "figure",
+            "value": "+7,5 %",
+            "dir": "up",
+            "subtitle": "VIX, l'indice de la peur"
+          },
+          {
+            "type": "range",
+            "dir": "up",
+            "points": [
+              {
+                "label": "Vendredi",
+                "value": 21.67,
+                "display": "21,67",
+                "role": "before"
+              },
+              {
+                "label": "Lundi",
+                "value": 23.29,
+                "display": "23,29",
+                "role": "main"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kicker": "Fed mercredi",
+        "title": "Hausse attendue",
+        "title_size": 104,
+        "gap": 64,
+        "blocks": [
+          {
+            "type": "metrics",
+            "metrics": [
+              {
+                "small": "Taux directeur",
+                "label": "Aujourd'hui",
+                "value": "3,75-4 %"
+              },
+              {
+                "small": "Taux directeur",
+                "label": "Attendu",
+                "value": "4-4,25 %",
+                "tone": "up"
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "style": "blue",
+            "label": "Kalshi",
+            "text": "97 % de chances d'une hausse"
+          }
+        ]
+      },
+      {
+        "kicker": "Ce que ça change",
+        "title": "Coupons en hausse",
+        "title_size": 104,
+        "gap": 64,
+        "blocks": [
+          {
+            "type": "steps",
+            "steps": [
+              "Tech plus volatile",
+              "Autocalls mieux rémunérés",
+              "Barrières tech à surveiller"
+            ]
+          }
+        ]
+      },
+      {
+        "kicker": "Cette semaine",
+        "title": "À surveiller",
+        "title_size": 104,
+        "gap": 72,
+        "blocks": [
+          {
+            "type": "agenda",
+            "rows": [
+              {
+                "time": "Mar.",
+                "label": "Ouverture de la Fed"
+              },
+              {
+                "time": "Mer. 20 h",
+                "label": "Décision de la Fed"
+              },
+              {
+                "time": "Jeu. 14 h 30",
+                "label": "Inflation US"
+              }
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Heures de Paris"
+          }
+        ]
+      }
+    ],
+    "outro": {
+      "sources": "Reuters, Saxo, Vista Partners, Finexus, The Library"
+    }
+  },
+  "post": {
+    "hook": "La tech flanche avant la Fed : Tesla perd 10,4 % après l'abandon de la fusion avec SpaceX, les puces reculent et le VIX monte à 23,3. L'Europe résiste mieux.",
+    "jour_cloture": "lundi",
+    "rendez_vous_court": "Aujourd'hui : ouverture de la réunion de la Fed. Mercredi 20 h : décision de la Fed, hausse d'un quart de point attendue. Jeudi 14 h 30 : inflation américaine.",
+    "hashtags": "#bourse #marchésfinanciers #tesla #finance #macro"
+  }
+}
