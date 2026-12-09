@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-09",
+ "carnet": {
+  "date_label": "Dec 9, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 257,08",
+    "variation": "+0,48 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Nasdaq +0,84 % à 24 026,11, Dow +0,63 % à 50 738,80 (CEO Economy, Vista Partners, Saxo). Rebond mené par Microsoft. Ce matin, contrats à terme S&P −0,3 % à −0,6 % et Nasdaq 100 −0,5 % à −1,1 % selon l'heure (Bloomberg, Reuters, Investing.com)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 173,87",
+    "variation": "−0,23 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "DAX −0,18 %, CAC 40 −0,43 %, FTSE 100 −0,23 % après un record en séance (Finexus, ad-hoc-news). Production industrielle allemande −2,8 % en octobre. Contrats à terme Euro Stoxx 50 ce matin : +0,2 % (Reuters) ou −0,2 % (Bloomberg)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,0865 ce matin",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "1,0865 (Bloomberg) et 1,0862 (Reuters) ce matin, près d'un plus bas de 19 mois. Saxo donne −0,06 % mardi sans niveau. Clôture de mardi non trouvée."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,01 %",
+    "variation": "stable (mar.)",
+    "plus_gros": "non",
+    "commentaire": "5,01 % inchangé (CEO Economy, Motley Fool ; Bloomberg ce matin). Vista Partners donne 5,00 %. Adjudication de 39 Md$ à 10 ans servie à 4,977 % (Saxo). Taux à 2 ans 4,83 % (+4 pb)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,75 $",
+    "variation": "+1,0 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Première hausse après trois baisses (Reuters, Bloomberg). Drone houthi sur un site gazier saoudien et sanctions américaines sur le pétrole iranien. Entre 90,5 et 91 $ ce matin selon l'heure et la source. WTI 82,29 $."
+   },
+   {
+    "label": "VIX",
+    "niveau": "21,83",
+    "variation": "−6,15 % (mar.)",
+    "plus_gros": "oui",
+    "commentaire": "Sources en désaccord : 21,83 (−6,15 %) selon CEO Economy, 21,73 (−6,58 %) selon Vista Partners. Dans les deux cas, plus forte variation des six chiffres. Hors des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "La Fed devrait relever ses taux ce soir d'un quart de point, de 3,75-4,00 % à 4,00-4,25 %.",
+    "contexte": "Hausse quasi certaine selon les marchés (environ 95 %, Vista Partners) ; 72 % de chances d'une autre hausse en janvier (Saxo). Le message de Kevin Warsh sur 2027 compte plus que la décision. La Nouvelle-Zélande a relevé son taux à 3 %, le Canada devrait passer à 2,75 %.",
+    "effet": "Avec un taux à 10 ans à 5 %, les produits à capital protégé et les reverse convertibles en dollars restent très bien rémunérés, avec un risque de change pour un client en euros. Un ton plus dur pèserait sur les sous-jacents actions des autocalls.",
+    "source": "Vista Partners, Saxo, Reuters, Bloomberg, Investing.com"
+   },
+   {
+    "titre": "Microsoft gagne 4 % et entraîne un rebond de la tech : Nasdaq +0,84 %, S&P 500 +0,48 %.",
+    "contexte": "Microsoft a proposé au Congrès un cadre de sécurité de l'IA ; IBM +6,8 %, Cisco +5,8 %. Nvidia recule pour la cinquième séance et doit publier aujourd'hui son rapport trimestriel retardé. Ce matin, l'Asie perd environ 1 % et les contrats à terme sur le Nasdaq rechutent.",
+    "effet": "Le rebond soulage les paniers tech « worst-of », mais reste fragile : un client sur un autocall ou un Phoenix indexé à Nvidia doit surveiller sa barrière. Le VIX redescend vers 22, ce qui réduit un peu les coupons à l'émission.",
+    "source": "CEO Economy, Motley Fool, Vista Partners, Reuters"
+   },
+   {
+    "titre": "La production industrielle allemande chute de 2,8 % en octobre, contre −0,1 % attendu.",
+    "contexte": "L'automobile recule de 12,3 % (Destatis via Finexus et Vista Partners). Le DAX ne perd que 0,18 %. Le PIB français s'est contracté de 0,2 % au troisième trimestre (Finexus).",
+    "effet": "Pour un Athena ou un autocall sur l'Euro Stoxx 50, le sous-jacent reste stable et loin des barrières. Les paniers exposés aux constructeurs automobiles allemands restent le point faible.",
+    "source": "Finexus, Vista Partners, Saxo"
+   }
+  ],
+  "geopolitique": "Golfe : un drone des Houthis, soutenus par l'Iran, a touché mardi un site gazier à Khamis Mushait, en Arabie saoudite, selon la coalition menée par Riyad. Washington a sanctionné un réseau maritime transportant du pétrole iranien. Le Brent regagne 1 %, mais les flux du Golfe restent au-dessus de 80 % de leur niveau d'avant-guerre.",
+  "rendez_vous": "Aujourd'hui : décision de la Fed (hausse de 25 pb attendue) puis conférence de Kevin Warsh ; Banque du Canada (hausse attendue à 2,75 %, plus de 95 % de chances selon LSEG) ; rapport trimestriel retardé de Nvidia ; stocks de pétrole américains (EIA) ; résultats de Broadcom, Adobe, Chewy et Campbell's. La Nouvelle-Zélande a relevé cette nuit son taux de 25 pb à 3 %. Jeudi : inflation américaine de novembre et audition de Jensen Huang au Congrès. Vendredi : PIB de la zone euro.",
+  "heure_impact": "Heure de la Banque du Canada non confirmée (habituellement 15 h 45, heure de Paris) : une hausse est intégrée. Stocks EIA, habituellement 16 h 30 : l'API annonce une hausse de 2,2 millions de barils. Le vrai test est à 20 h (heure de Paris) : décision de la Fed, puis conférence de Kevin Warsh à 20 h 30 ; un ton dur sur 2027 ferait monter le dollar et les taux. Vers 22 h, après la clôture, Broadcom et Adobe : nouveau test pour l'IA. Jeudi 14 h 30 : inflation américaine.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Caution before the Fed. Asia is down about 1 %, Nasdaq futures are lower again, and New Zealand raised rates overnight to 3 %.",
+    "fr": "Prudence avant la Fed. L'Asie recule d'environ 1 %, les contrats à terme sur le Nasdaq repartent à la baisse, et la Nouvelle-Zélande a relevé cette nuit son taux à 3 %."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday tech bounced back: Microsoft gained 4 %, the Nasdaq 0.8 % and the S&P 500 0.5 % to 7,257, while volatility eased. Europe slipped, with the Euro Stoxx 50 down 0.2 %, and Brent rose 1 % to 90.75 dollars.",
+    "fr": "Hier, la tech a rebondi : Microsoft a gagné 4 %, le Nasdaq 0,8 % et le S&P 500 0,5 % à 7 257 points, pendant que la volatilité reculait. L'Europe a légèrement baissé, l'Euro Stoxx 50 cédant 0,2 %, et le Brent a pris 1 % à 90,75 dollars."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Microsoft proposed an AI safety framework to Congress, which reassured investors on big tech. In Germany, industrial production fell 2.8 % in October. Oil rose after a Houthi drone hit a Saudi gas site.",
+    "fr": "Microsoft a proposé au Congrès un cadre de sécurité pour l'IA, ce qui a rassuré sur les grandes valeurs tech. En Allemagne, la production industrielle a chuté de 2,8 % en octobre. Le pétrole a monté après la frappe d'un drone houthi sur un site gazier saoudien."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "A Fed hike with a 10-year yield at 5 % keeps capital-protected notes and dollar reverse convertibles attractive. Clients in tech baskets should still watch their barriers, especially on Nvidia.",
+    "fr": "Une hausse de la Fed avec un taux à 10 ans à 5 % garde les produits à capital protégé et les reverse convertibles en dollars attractifs. Les clients sur des paniers tech doivent toujours surveiller leurs barrières, surtout sur Nvidia."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "The Fed decision at 8 pm Paris time, Warsh's press conference, then Broadcom and Adobe after the close.",
+    "fr": "La décision de la Fed à 20 h, heure de Paris, la conférence de Kevin Warsh, puis Broadcom et Adobe après la clôture."
+   }
+  ],
+  "a_verifier": "VIX : 21,83 (−6,15 %, CEO Economy) ou 21,73 (−6,58 %, Vista Partners), absent des slides. EUR/USD : clôture de mardi non trouvée, 1,0865 ce matin (Bloomberg) ou 1,0862 (Reuters) ; variation absente des slides. Taux à 10 ans : 5,01 % (CEO Economy, Motley Fool, Bloomberg) contre 5,00 % (Vista Partners) et « près de 5,03 % » (Saxo). Brent ce matin : 91 $ (+0,14 %), 90,8 $ (+0,1 %) ou 90,5 $ (−0,3 %) selon l'heure, absent des slides. Microsoft : +3,99 % (CEO Economy, Motley Fool) mais +3,2 % selon Saxo. Contrats à terme Euro Stoxx 50 : +0,2 % (Reuters) ou −0,2 % (Bloomberg), absents des slides. Heures de la Banque du Canada (15 h 45) et des stocks EIA (16 h 30) non confirmées par une source du jour ; heure de la Fed (20 h) habituelle, non citée par les sources lues.",
+  "sources": [
+   "CEO Economy, clôture américaine du 8 décembre : ceoeconomy.com/article/nyse-market-close-2026-12-08",
+   "Vista Partners, résumé de marché du 8 décembre : vistapglobal.com (Daily Market Summary for Tuesday, December 8, 2026)",
+   "Motley Fool, Stock Market Today du 8 décembre : fool.com/coverage/stock-market-today/2026/12/08/",
+   "Ad-hoc-news, clôture de l'Euro Stoxx 50 du 8 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-lower-at-6-173-87-as-fed-caution-builds/70658262",
+   "Finexus, clôtures européennes du 8 décembre : api.finexus.net/api/news/earnings/135106/html",
+   "Saxo, Asia Market Quick Take du 9 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026",
+   "AOL (Reuters), Asie du 9 décembre : aol.com/articles/asian-shares-dip-tech-losses-022647000.html",
+   "Swissinfo (Bloomberg), Markets Wrap du 9 décembre : swissinfo.ch/eng/asian-stocks,-treasury-futures-dip-in-runup-to-fed:-markets-wrap/92509541",
+   "Investing.com, Asie et RBNZ du 9 décembre : uk.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5026272",
+   "Wisevoter (Reuters), pétrole du 9 décembre : wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas",
+   "BNN Bloomberg (Presse canadienne), Banque du Canada : bnnbloomberg.ca/business/economics/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Microsoft · mardi",
+   "figure": "+4 %",
+   "title": "Jour de Fed",
+   "subtitle": "La tech rebondit avant la décision."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Prudence",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Asie",
+        "dir": "down",
+        "value": "Environ −1 %"
+       },
+       {
+        "label": "Futures Nasdaq",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Nouvelle-Zélande",
+        "dir": "up",
+        "value": "Taux à 3 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Décision de la Fed ce soir"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mardi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 257",
+        "change": "+0,48 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 174",
+        "change": "−0,23 %",
+        "dir": "down"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,086*",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,01 %",
+        "change": "stable",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "90,75 $",
+        "change": "+1,0 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "* ce matin · n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Microsoft bondit",
+    "title_size": 100,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+4 %",
+      "dir": "up",
+      "subtitle": "Mardi, à Wall Street"
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Pourquoi",
+      "text": "Un cadre de sécurité de l'IA proposé au Congrès"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "La tech rebondit",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 0.84,
+        "decimals": 2
+       },
+       {
+        "label": "Dow Jones",
+        "pct": 0.63,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.48,
+        "decimals": 2
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": -0.23,
+        "decimals": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi l'Europe recule",
+    "title": "L'Allemagne cale",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−2,8 %",
+      "dir": "down",
+      "subtitle": "Production industrielle, octobre"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Attendu",
+      "text": "−0,1 % seulement"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole monte",
+    "title": "Drone houthi",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+1,0 %",
+      "dir": "up",
+      "subtitle": "Brent, à 90,75 $"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Cible",
+      "text": "Un site gazier en Arabie saoudite"
+     }
+    ]
+   },
+   {
+    "kicker": "Fed ce soir",
+    "title": "Hausse attendue",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Taux directeur",
+        "label": "Aujourd'hui",
+        "value": "3,75-4 %"
+       },
+       {
+        "small": "Taux directeur",
+        "label": "Attendu",
+        "value": "4-4,25 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Enjeu",
+      "text": "Le message de Kevin Warsh pour 2027"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Le dollar paie",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Fed qui monte",
+       "Taux US à 5 %",
+       "Produits en dollars attractifs"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "Journée",
+        "label": "Rapport de Nvidia"
+       },
+       {
+        "time": "20 h",
+        "label": "Décision de la Fed"
+       },
+       {
+        "time": "22 h",
+        "label": "Broadcom et Adobe"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, Bloomberg, Saxo, Vista Partners, Finexus"
+  }
+ },
+ "post": {
+  "hook": "Jour de Fed : Microsoft gagne 4 % et la tech rebondit avant une hausse de taux attendue ce soir. L'Europe recule, plombée par l'industrie allemande, et le Brent remonte à 90,75 $.",
+  "jour_cloture": "mardi",
+  "rendez_vous_court": "Dans la journée : rapport trimestriel de Nvidia. 20 h : décision de la Fed, hausse d'un quart de point attendue, puis conférence de Kevin Warsh. Vers 22 h : Broadcom et Adobe. Jeudi 14 h 30 : inflation américaine.",
+  "hashtags": "#bourse #marchésfinanciers #fed #finance #macro"
+ }
+}

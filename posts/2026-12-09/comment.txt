@@ -1,0 +1,13 @@
+TROIS TITRES ÉCONOMIQUES
+
+1. La Fed devrait relever ses taux ce soir d'un quart de point, de 3,75-4,00 % à 4,00-4,25 %. Hausse quasi certaine selon les marchés (environ 95 %, Vista Partners) ; 72 % de chances d'une autre hausse en janvier (Saxo). Le message de Kevin Warsh sur 2027 compte plus que la décision. La Nouvelle-Zélande a relevé son taux à 3 %, le Canada devrait passer à 2,75 %.
+Effet pour un client ou un produit structuré : Avec un taux à 10 ans à 5 %, les produits à capital protégé et les reverse convertibles en dollars restent très bien rémunérés, avec un risque de change pour un client en euros. Un ton plus dur pèserait sur les sous-jacents actions des autocalls.
+
+2. Microsoft gagne 4 % et entraîne un rebond de la tech : Nasdaq +0,84 %, S&P 500 +0,48 %. Microsoft a proposé au Congrès un cadre de sécurité de l'IA ; IBM +6,8 %, Cisco +5,8 %. Nvidia recule pour la cinquième séance et doit publier aujourd'hui son rapport trimestriel retardé. Ce matin, l'Asie perd environ 1 % et les contrats à terme sur le Nasdaq rechutent.
+Effet pour un client ou un produit structuré : Le rebond soulage les paniers tech « worst-of », mais reste fragile : un client sur un autocall ou un Phoenix indexé à Nvidia doit surveiller sa barrière. Le VIX redescend vers 22, ce qui réduit un peu les coupons à l'émission.
+
+3. La production industrielle allemande chute de 2,8 % en octobre, contre −0,1 % attendu. L'automobile recule de 12,3 % (Destatis via Finexus et Vista Partners). Le DAX ne perd que 0,18 %. Le PIB français s'est contracté de 0,2 % au troisième trimestre (Finexus).
+Effet pour un client ou un produit structuré : Pour un Athena ou un autocall sur l'Euro Stoxx 50, le sous-jacent reste stable et loin des barrières. Les paniers exposés aux constructeurs automobiles allemands restent le point faible.
+
+GÉOPOLITIQUE
+Golfe : un drone des Houthis, soutenus par l'Iran, a touché mardi un site gazier à Khamis Mushait, en Arabie saoudite, selon la coalition menée par Riyad. Washington a sanctionné un réseau maritime transportant du pétrole iranien. Le Brent regagne 1 %, mais les flux du Golfe restent au-dessus de 80 % de leur niveau d'avant-guerre.
