@@ -6,7 +6,7 @@ Euro Stoxx 50 : 6 173,87 (−0,23 % (mar.))
 EUR/USD : 1,0865 ce matin (non confirmée)
 Taux US 10 ans : 5,01 % (stable (mar.))
 Brent : 90,75 $ (+1,0 % (mar.))
-VIX : 21,83 (−6,15 % (mar.))
+VIX : 21,83 ou 21,73 (−6,15 % ou −6,58 % (mar.))
 
 LE PITCH EN 90 SECONDES
 Le marché ce matin : Prudence avant la Fed. L'Asie recule d'environ 1 %, les contrats à terme sur le Nasdaq repartent à la baisse, et la Nouvelle-Zélande a relevé cette nuit son taux à 3 %.
