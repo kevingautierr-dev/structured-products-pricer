@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-10",
+ "carnet": {
+  "date_label": "Dec 10, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 258,07",
+    "variation": "+0,01 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Nasdaq +0,16 % à 24 063,38, Dow −0,01 % à 50 735,17 (Vista Partners, HDFC Sky, Saxo). Le Dow a perdu jusqu'à 0,9 % après les projections de la Fed avant de revenir à l'équilibre. Ce matin, contrats à terme S&P 500 −0,1 % (Reuters, début de séance asiatique) puis −0,6 % (Reuters Morning Bid)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 210,30",
+    "variation": "+0,59 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Défense en tête (+2,7 % pour le secteur), banques +1,5 %. Stoxx 600 +0,4 % à 656,02 (Reuters). Melrose +22 % sur une offre de rachat de 8,79 Md£ d'Advent et Bain, Nexans −21 %. Contrats à terme européens −0,3 % et DAX −0,5 % ce matin (Reuters)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,0880 ce matin",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "1,0880 contre 1,0893 la veille selon AP. Saxo indique que l'euro a rebondi depuis un plus bas de 20 mois. Clôture de mercredi non trouvée ; dollar index +0,1 % à 104,70 ce matin (Reuters)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,937 %",
+    "variation": "−6,7 pb (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Repassé sous 5 % après la Fed (Vista Partners). 4,9392 % ce matin, +0,4 pb (Reuters Morning Bid). Le Trésor donne 4,92 % en taux par, Saxo « autour de 4,97 % ». Taux à 2 ans 4,78 % à 4,80 %."
+   },
+   {
+    "label": "Brent",
+    "niveau": "89,70 $",
+    "variation": "−1,16 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Plus bas depuis plus de deux semaines (Nation Thailand, Reuters via Business Recorder). Stocks américains de brut +2,4 millions de barils contre +1,3 attendu. 89,77 $ ce matin à 5 h 15, heure de Paris (+0,08 %). WTI 82,01 $ (−0,34 %)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "20,57",
+    "variation": "−5,78 % (mer.)",
+    "plus_gros": "oui, si confirmé",
+    "commentaire": "Une seule source (Vista Partners) ; un écran Yahoo non daté affiche 20,73. Hors des slides. Parmi les chiffres confirmés, le plus gros mouvement est celui du Brent."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "La Fed relève ses taux d'un quart de point, à 4,00-4,25 %, à l'unanimité, et prévoit au moins deux hausses de plus en 2027.",
+    "contexte": "Deuxième hausse de l'année. Kevin Warsh juge l'inflation trop élevée mais pas en train de s'aggraver. Les contrats à terme donnent 74,6 % de chances d'une hausse fin janvier (CME FedWatch).",
+    "effet": "Des taux américains durablement hauts rendent plus généreux les produits à capital garanti et les reverse convertibles en dollars, avec un risque de change pour un client en euros.",
+    "source": "Vista Partners, Reuters (Yahoo Finance), Saxo, AP"
+   },
+   {
+    "titre": "Micron s'envole de 11,13 % après avoir porté son programme de rachat d'actions à plus de 35 Md$ ; les semi-conducteurs (SOXX) gagnent plus de 3 %.",
+    "contexte": "La restriction de rachat liée au CHIPS Act a expiré. Microsoft recule de 3,98 %. Après la clôture, Broadcom monte sur une prévision de chiffre d'affaires supérieure aux attentes.",
+    "effet": "Forte dispersion dans la tech : dans un panier « worst-of », c'est l'action la plus faible qui compte, pas l'indice. À l'émission, cette dispersion permet des coupons plus élevés.",
+    "source": "Vista Partners, Saxo, Reuters"
+   },
+   {
+    "titre": "Le Brent perd 1,16 % à 89,70 $, au plus bas depuis plus de deux semaines.",
+    "contexte": "Stocks américains de brut +2,4 millions de barils, contre +1,3 million attendu. Le marché anticipe un excédent d'offre en 2027 et le dollar s'est renforcé après la Fed.",
+    "effet": "Bonne nouvelle pour l'inflation et les taux. Sur un autocall adossé à des pétrolières, le sous-jacent s'éloigne du niveau de rappel ; la volatilité de l'énergie soutient les coupons.",
+    "source": "Nation Thailand, Reuters (Business Recorder), HDFC Sky"
+   }
+  ],
+  "geopolitique": "Golfe : la prime de risque sur le pétrole se dégonfle, les récentes attaques iraniennes ayant largement épargné les infrastructures pétrolières (Reuters). Les attaques houthies contre l'Arabie saoudite restent un plancher pour les cours. Aux États-Unis, le financement de l'État expire après minuit vendredi : la Chambre a voté un texte, pas le Sénat.",
+  "rendez_vous": "Aujourd'hui : décision de la Banque nationale suisse ; inflation allemande définitive de novembre ; inflation américaine de novembre (consensus : −0,1 % sur un mois, 3,7 % sur un an, sous-jacente 2,9 % sur un an) ; inscriptions au chômage ; résultats de Ciena avant l'ouverture et de Costco après la clôture ; audition à huis clos de Jensen Huang devant la commission du renseignement de la Chambre, sans compte rendu prévu. Vendredi : date limite du financement de l'État américain. La BCE devrait relever ses taux d'un quart de point la semaine prochaine.",
+  "heure_impact": "9 h 30 (heure de Paris), Banque nationale suisse : communiqué, puis conférence de presse à 10 h. 14 h 30, inflation américaine : un chiffre sous-jacent au-dessus de 0,3 % sur un mois renforcerait le scénario d'une hausse de la Fed dès janvier, ferait monter le dollar et les taux longs. Vendredi minuit (heure de Washington) : sans accord au Sénat, risque de fermeture partielle de l'État fédéral.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is rallying after the Fed, with Korea up more than 2 %, but US and European futures are slipping ahead of US inflation this afternoon. Oil is stable near 90 dollars.",
+    "fr": "L'Asie rebondit après la Fed, la Corée gagne plus de 2 %, mais les contrats à terme américains et européens reculent avant l'inflation américaine de cet après-midi. Le pétrole est stable près de 90 dollars."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the Fed raised rates by a quarter point to 4 to 4.25 %, unanimously, and signalled at least two more hikes in 2027. Wall Street barely moved: the S&P 500 closed flat at 7,258 after a dip, while the Euro Stoxx 50 gained 0.6 % and Brent fell 1.2 % to 89.70 dollars.",
+    "fr": "Hier, la Fed a relevé ses taux d'un quart de point, à 4-4,25 %, à l'unanimité, et annoncé au moins deux hausses de plus en 2027. Wall Street a à peine bougé : le S&P 500 a fini stable à 7 258 points après un creux, l'Euro Stoxx 50 a gagné 0,6 % et le Brent a perdu 1,2 % à 89,70 dollars."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "The hike was expected, and Kevin Warsh said inflation is too high but not getting worse. Chips held the market up, with Micron up 11 % on a bigger buyback. Oil fell on a larger-than-expected build in US crude stocks.",
+    "fr": "La hausse était attendue, et Kevin Warsh a jugé l'inflation trop élevée mais pas en train de s'aggraver. Les semi-conducteurs ont soutenu le marché, avec Micron en hausse de 11 % sur un rachat d'actions plus important. Le pétrole a reculé sur une hausse des stocks américains plus forte que prévu."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "US rates staying high for longer make dollar capital-protected notes and reverse convertibles more attractive, with currency risk for euro clients. On tech baskets, watch the weakest stock, not the index.",
+    "fr": "Des taux américains durablement hauts rendent plus attractifs les produits à capital garanti et les reverse convertibles en dollars, avec un risque de change pour les clients en euros. Sur les paniers tech, il faut regarder la valeur la plus faible, pas l'indice."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "The Swiss National Bank at 9:30, US inflation at 2:30 pm, and the US funding deadline on Friday.",
+    "fr": "La Banque nationale suisse à 9 h 30, l'inflation américaine à 14 h 30, et la date limite du financement de l'État américain vendredi."
+   }
+  ],
+  "a_verifier": "VIX : 20,57 (−5,78 %) selon une seule source (Vista Partners), un écran non daté affiche 20,73 ; absent des slides. EUR/USD : clôture de mercredi non trouvée, 1,0880 ce matin selon AP seulement ; absent des slides. Euro Stoxx 50 : 6 210,30 (+0,59 %) d'une seule source (ad-hoc-news), cohérent avec la clôture de mardi et le Stoxx 600 +0,4 % (Reuters). Taux à 10 ans : 4,937 % (Vista Partners) contre 4,92 % (Trésor, taux par) et « autour de 4,97 % » (Saxo). Contrats à terme S&P 500 : −0,1 % puis −0,6 % selon l'heure. Broadcom après la clôture : +2,1 % (Reuters) ou +3,2 % (Saxo) ; Nvidia après la clôture : −0,5 % (Reuters) ou environ +3 % (Saxo) ; hors slides. Heure des inscriptions au chômage et de l'inflation allemande non confirmées.",
+  "sources": [
+   "Vista Partners, clôture américaine du 9 décembre : vistapglobal.com (S&P 500, Dow and Nasdaq Close Little Changed as the Fed Signals More Hikes, December 9, 2026)",
+   "HDFC Sky, Global Markets Today du 10 décembre : hdfcsky.com/news/global-markets-today-december-10-2026-asian-markets-rise-after-fed-hike-india-may-open-lower-as-investors-rotate",
+   "Saxo, Asia Market Quick Take du 10 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026",
+   "Reuters (Yahoo Finance), Asie du 10 décembre : finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html",
+   "Reuters Morning Bid du 10 décembre : wimz.com/2026/12/10/morning-bid-nvidia-to-jensen-huang-bah-humbug/",
+   "AP (ClickOrlando), Asie du 10 décembre : clickorlando.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/",
+   "Ad-hoc-news, clôture de l'Euro Stoxx 50 du 9 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-0-59-prozent-higher-as-defense-stocks-lead/70661429",
+   "Reuters (Business Recorder), Europe du 9 décembre : brecorder.com/news/40452933/european-shares-end-higher-on-defence-boost-ahead-of-fed-decision",
+   "Nation Thailand, Brent du 9 décembre : nationthailand.com/news/world/40074465",
+   "Reuters (Business Recorder), pétrole du 10 décembre : brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure",
+   "MLQ, agenda du 10 décembre : mlq.ai/news/what-to-watch-thursday-dec-10-us-cpi-huangs-hearing-snb-ciena/",
+   "Admiral Markets et Wisevoter, consensus de l'inflation américaine : admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Fed · mercredi",
+   "figure": "+25 pb",
+   "title": "La Fed monte",
+   "subtitle": "Wall Street ne bronche pas."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Contrastes",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Corée",
+        "dir": "up",
+        "value": "+2,2 %"
+       },
+       {
+        "label": "Europe",
+        "dir": "down",
+        "value": "−0,3 %"
+       },
+       {
+        "label": "Pétrole",
+        "dir": "flat",
+        "value": "Stable"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Contrats à terme · inflation US à 14 h 30"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mercredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 258",
+        "change": "+0,01 %",
+        "dir": "flat"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 210",
+        "change": "+0,59 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,94 %",
+        "change": "−7 pb",
+        "dir": "down"
+       },
+       {
+        "label": "Brent",
+        "level": "89,70 $",
+        "change": "−1,16 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "La Fed monte",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Taux directeur",
+        "label": "Avant",
+        "value": "3,75-4 %"
+       },
+       {
+        "small": "Taux directeur",
+        "label": "Après",
+        "value": "4-4,25 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "En 2027",
+      "text": "Au moins deux hausses de plus"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Wall Street stable",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.59,
+        "decimals": 2
+       },
+       {
+        "label": "Nasdaq",
+        "pct": 0.16,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.01,
+        "decimals": 2
+       },
+       {
+        "label": "Dow Jones",
+        "pct": -0.01,
+        "decimals": 2
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Le Dow a perdu jusqu'à 0,9 % en séance"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street tient",
+    "title": "Micron s'envole",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+11,1 %",
+      "dir": "up",
+      "subtitle": "Mercredi, à Wall Street"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Pourquoi",
+      "text": "Rachat d'actions porté à plus de 35 Md$"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole baisse",
+    "title": "Stocks en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−1,16 %",
+      "dir": "down",
+      "subtitle": "Brent, à 89,70 $"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Brut US",
+      "text": "+2,4 millions de barils, contre +1,3 attendu"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Le dollar paie",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Fed plus dure en 2027",
+       "Taux US durablement hauts",
+       "Produits en dollars attractifs"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "9 h 30",
+        "label": "Banque nationale suisse"
+       },
+       {
+        "time": "14 h 30",
+        "label": "Inflation américaine"
+       },
+       {
+        "time": "Ven.",
+        "label": "Financement de l'État US"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, AP, Saxo, Vista Partners, ad-hoc-news"
+  }
+ },
+ "post": {
+  "hook": "La Fed relève ses taux à 4-4,25 % et prévoit deux hausses de plus en 2027 : Wall Street ne bronche pas. Micron s'envole de 11 %, le Brent recule à 89,70 $.",
+  "jour_cloture": "mercredi",
+  "rendez_vous_court": "9 h 30 : Banque nationale suisse. 14 h 30 : inflation américaine de novembre (3,7 % sur un an attendu). Vendredi : date limite du financement de l'État américain.",
+  "hashtags": "#bourse #marchésfinanciers #fed #finance #macro"
+ }
+}
