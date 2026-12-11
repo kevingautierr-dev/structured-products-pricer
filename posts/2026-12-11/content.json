@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-11",
+ "carnet": {
+  "date_label": "Dec 11, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 046,57",
+    "variation": "−2,91 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Nasdaq −3,03 % à 23 334,34, Dow −3,13 % à 49 148,59 (−1 586,58 points) (AP via Yahoo Finance, Portfolio Terminal, CEO Economy, Saxo). 474 valeurs du S&P 500 sur 503 en baisse (Saxo). Sur la semaine : S&P 500 −3,43 %. Contrats à terme S&P 500 −0,16 % ce matin (IC Markets)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 120,96",
+    "variation": "−1,44 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Tech et chimie en queue : SAP −3,43 %, Air Liquide −3,29 %, Adidas −3,00 % ; Rheinmetall +3,09 % (ad-hoc-news). Stoxx 600 −1,3 % à 647,81, DAX −1,4 % à 25 605,05 (Saxo). Contrats à terme européens de ce matin non trouvés."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "environ 1,077 ce matin",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Selon Saxo, l'euro est passé de 1,0881 à environ 1,0766 en fin de séance new-yorkaise jeudi ; 1,0775 vers 2 h selon Rio Times. Clôture officielle non trouvée. Dollar en forte hausse après l'inflation américaine (dollar index +1,05 % à 105,75, Portfolio Terminal)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,93 %",
+    "variation": "quasi stable (−0,8 pb ou +1 pb selon les sources)",
+    "plus_gros": "non",
+    "commentaire": "4,929 % à la clôture (Yahoo Finance, Portfolio Terminal, −0,8 pb) ; CEO Economy donne +1 pb, Saxo 4,915 %. Monté jusqu'à 4,99 % en séance avant de reculer, les obligations jouant leur rôle de refuge (Saxo). Taux à 2 ans environ 4,76-4,78 %."
+   },
+   {
+    "label": "Brent",
+    "niveau": "non confirmé (environ 88,2 $ ce matin)",
+    "variation": "environ −2 % ce matin",
+    "plus_gros": "non",
+    "commentaire": "Clôture de jeudi non trouvée. Ce matin : 88,14 $ (−2,27 %, IC Markets), 88,3 $ (−2 %, HDFC Sky), « vers 88 $ » (investingLive). WTI vers 80 $ (79,86 $, −2,57 %, IC Markets). Le marché anticipe un excédent d'offre en 2027 et le dollar se renforce."
+   },
+   {
+    "label": "VIX",
+    "niveau": "26,23",
+    "variation": "+26,5 % (jeu.)",
+    "plus_gros": "oui",
+    "commentaire": "+5,50 points (AP via Yahoo Finance, CEO Economy, Stock Market Watch) ; Portfolio Terminal donne 26,34. Proche de 40 en séance selon une seule source (Stock Market Watch), hors des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Wall Street plonge : S&P 500 −2,91 %, Nasdaq −3,03 %, Dow −3,13 %, après la pause d'un data center de 45 Md$ faute de financement.",
+    "contexte": "Nscale, soutenu par Nvidia, suspend en Virginie-Occidentale un projet destiné à Anthropic. Nvidia −5,46 %, semi-conducteurs −4,69 %.",
+    "effet": "Les paniers tech « worst-of » se rapprochent de leurs barrières : c'est l'action la plus faible qui compte. À l'émission, la volatilité plus chère améliore les coupons des autocalls et Phoenix.",
+    "source": "AP (Yahoo Finance), CEO Economy, Portfolio Terminal, HDFC Sky, Saxo"
+   },
+   {
+    "titre": "L'inflation américaine de novembre est conforme : −0,1 % sur un mois et 3,7 % sur un an ; sous-jacente +0,2 % et 2,9 %, au plus haut depuis cinq mois.",
+    "contexte": "L'essence baisse (−8,6 %), les loyers montent (+0,4 %). Au lendemain de la hausse de la Fed, qui en prévoit au moins deux de plus en 2027, le dollar s'envole.",
+    "effet": "Des taux américains durablement hauts soutiennent les produits à capital garanti et les reverse convertibles en dollars, avec un risque de change pour un client en euros.",
+    "source": "Saxo, Rio Times (BLS), IC Markets"
+   },
+   {
+    "titre": "L'Euro Stoxx 50 recule de 1,44 % à 6 120,96 points, entraîné par la tech et la chimie.",
+    "contexte": "SAP −3,43 %, Air Liquide −3,29 % ; Rheinmetall +3,09 %. Stoxx 600 −1,3 %, DAX −1,4 %.",
+    "effet": "Sur un autocall sur l'Euro Stoxx 50, un indice plus bas réduit les chances de remboursement anticipé à la prochaine observation.",
+    "source": "ad-hoc-news, Saxo"
+   }
+  ],
+  "geopolitique": "Israël : Benyamin Netanyahou renversé jeudi par la Knesset (58 voix contre 50) au profit d'une coalition menée par Gadi Eisenkot (Saxo, investingLive). États-Unis : les démocrates du Sénat bloquent le financement provisoire de l'État, sur fond de désaccord sur l'Iran, à l'approche de la date limite. Chine : Donald Trump prolonge la trêve commerciale avant une rencontre avec Xi Jinping (Saxo).",
+  "rendez_vous": "Aujourd'hui : PIB britannique d'octobre et production industrielle ; inflation suédoise ; interventions de Christopher Waller et Lisa Cook (Fed) ce soir ; date limite du financement de l'État américain à minuit, heure de Washington. Semaine prochaine : résultats d'Oracle lundi, prix à la production américains mardi, ventes au détail mercredi, Banque d'Angleterre et résultats de Micron jeudi, Banque du Japon vendredi ; la BCE devrait relever ses taux d'un quart de point. Costco a publié jeudi soir un bénéfice par action de 5,66 $ (4,96 $ attendus selon Saxo).",
+  "heure_impact": "8 h (heure de Paris), PIB britannique : un chiffre faible pèserait sur la livre avant la Banque d'Angleterre. Vers 20 h, Waller puis Cook (Fed) : un discours ferme prolongerait la hausse du dollar et la pression sur les actions. À 6 h samedi (minuit à Washington), date limite du financement : sans vote du Sénat, fermeture partielle de l'État fédéral, et des statistiques américaines potentiellement retardées.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is following Wall Street lower: Korea is down more than 4 % and Japan about 3 %. US futures are slightly negative and Brent is down about 2 % near 88 dollars.",
+    "fr": "L'Asie suit Wall Street à la baisse : la Corée perd plus de 4 % et le Japon environ 3 %. Les contrats à terme américains sont légèrement négatifs et le Brent recule d'environ 2 %, vers 88 dollars."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the S&P 500 fell 2.9 % to 7,047, the Nasdaq 3 % and the Dow 3.1 %, with almost every stock in the red. Fear jumped: the VIX rose 26 % to 26.2. In Europe, the Euro Stoxx 50 lost 1.4 % to 6,121.",
+    "fr": "Hier, le S&P 500 a perdu 2,9 % à 7 047 points, le Nasdaq 3 % et le Dow 3,1 %, avec presque toutes les valeurs en baisse. La peur a bondi : le VIX a pris 26 % à 26,2. En Europe, l'Euro Stoxx 50 a cédé 1,4 % à 6 121 points."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "First, doubts on AI financing: Nscale paused a 45-billion-dollar data center for lack of funding, and Nvidia fell 5.5 %. Second, US core inflation at 2.9 %, a five-month high, the day after the Fed hiked and signalled more.",
+    "fr": "D'abord, des doutes sur le financement de l'IA : Nscale a suspendu un data center de 45 milliards de dollars faute de financement, et Nvidia a chuté de 5,5 %. Ensuite, une inflation sous-jacente américaine à 2,9 %, au plus haut depuis cinq mois, au lendemain d'une hausse de la Fed qui en annonce d'autres."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Clients in tech worst-of baskets should check their barriers. For new autocalls and Phoenix notes, higher volatility means better coupons.",
+    "fr": "Les clients exposés à des paniers tech « worst-of » doivent vérifier leurs barrières. Pour les nouveaux autocalls et Phoenix, une volatilité plus élevée signifie de meilleurs coupons."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "UK GDP at 8 am, Fed speakers Waller and Cook tonight, and the US government funding deadline at midnight Washington time.",
+    "fr": "Le PIB britannique à 8 h, Waller et Cook de la Fed ce soir, et la date limite du financement de l'État américain à minuit, heure de Washington."
+   }
+  ],
+  "a_verifier": "Brent : clôture de jeudi non trouvée (environ 88,1-88,4 $ ce matin, −2 % à −2,3 %) ; absent des slides. EUR/USD : clôture non trouvée, environ 1,077 selon Saxo et Rio Times ; absent des slides. Taux à 10 ans : 4,929 % (−0,8 pb, Yahoo, Portfolio Terminal) contre +1 pb (CEO Economy) et 4,915 % (Saxo) ; affiché « stable ». VIX : 26,23 (trois sources) contre 26,34 (Portfolio Terminal). Euro Stoxx 50 : une seule source (ad-hoc-news), cohérente avec Stoxx 600 −1,3 % (Saxo). Kospi : de −4,04 % à −4,5 % selon l'heure et la source. Heures de Waller et Cook (20 h et 20 h 15) d'une seule source (Macro Bullseye) ; « ce soir » sur les slides. Netanyahou renversé : deux sources (Saxo, investingLive), à recouper. Prévision de Costco (4,96 $) d'une seule source.",
+  "sources": [
+   "AP (Yahoo Finance), clôtures américaines du 10 décembre : finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+   "Portfolio Terminal, clôture du 10 décembre : portfolio-terminal.com/markets/stock-market-close/december-10-2026",
+   "CEO Economy, clôture du NYSE du 10 décembre : ceoeconomy.com/article/nyse-market-close-2026-12-10",
+   "CEO Economy, pause du data center de Nscale : ceoeconomy.com/article/nscales-45-billion-data-center-pause-for-anthropic-sends-dow-plunging",
+   "Stock Market Watch, digest du 10 décembre : stockmarketwatch.com/digest/2026-12-10",
+   "Saxo, Asia Market Quick Take du 11 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
+   "HDFC Sky, Global Markets Today du 11 décembre : hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher",
+   "investingLive, Asie-Pacifique du 11 décembre : investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "IC Markets, marchés du 11 décembre : icmarkets.com.au/blog/global-markets-slide-as-wall-street-suffers-sharp-losses-11th-december-2026-ic-markets/",
+   "Ad-hoc-news, clôture de l'Euro Stoxx 50 du 10 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-44-prozent-lower-as-fed-tech-weigh/70663995",
+   "Rio Times, briefing du 11 décembre : riotimesonline.com/global-economy-briefing-december-11-2026",
+   "Macro Bullseye, agenda du 11 décembre : macrobullseye.com/calendar/2026/12/11/",
+   "Markets Unpacked, agenda de la semaine : marketsunpacked.com/2026/12/economic-calendar-december-7-11-2026-fed-cpi.html"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "S&P 500 · jeudi",
+   "figure": "−2,91 %",
+   "title": "L'IA fait peur",
+   "subtitle": "Wall Street plonge, l'Asie suit."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Contagion",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Corée",
+        "dir": "down",
+        "value": "−4,1 %"
+       },
+       {
+        "label": "Japon",
+        "dir": "down",
+        "value": "−3,1 %"
+       },
+       {
+        "label": "Pétrole",
+        "dir": "down",
+        "value": "−2 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Début de séance asiatique · Brent vers 88 $"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de jeudi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 047",
+        "change": "−2,91 %",
+        "dir": "down"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 121",
+        "change": "−1,44 %",
+        "dir": "down"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,93 %",
+        "change": "Stable",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "VIX",
+        "level": "26,23",
+        "change": "+26,5 %",
+        "dir": "up",
+        "highlight": true
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "La peur bondit",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+26,5 %",
+      "dir": "up",
+      "subtitle": "VIX, à 26,23"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Lecture",
+      "text": "Les investisseurs achètent de la protection"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tout recule",
+    "title_size": 104,
+    "gap": 40,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": -1.44,
+        "decimals": 2
+       },
+       {
+        "label": "S&P 500",
+        "pct": -2.91,
+        "decimals": 2
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -3.03,
+        "decimals": 2
+       },
+       {
+        "label": "Dow Jones",
+        "pct": -3.13,
+        "decimals": 2
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "474 valeurs du S&P 500 sur 503 en baisse"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street chute",
+    "title": "L'IA doute",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "Nscale",
+        "sub": "Soutenu par Nvidia"
+       },
+       {
+        "label": "45 Md$",
+        "sub": "Data center",
+        "highlight": true
+       },
+       {
+        "label": "Anthropic",
+        "sub": "Client"
+       }
+      ],
+      "line": "Projet suspendu, faute de financement"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Nvidia",
+      "text": "−5,46 % jeudi"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi la Fed inquiète",
+    "title": "Inflation tenace",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Inflation US",
+        "label": "Sur un an",
+        "value": "3,7 %"
+       },
+       {
+        "small": "Sous-jacente",
+        "label": "Plus haut en 5 mois",
+        "value": "2,9 %"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Fed",
+      "text": "Au moins deux hausses de plus en 2027"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Peur sur les marchés",
+       "Volatilité plus chère",
+       "Autocalls mieux rémunérés"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "8 h",
+        "label": "PIB britannique"
+       },
+       {
+        "time": "Soir",
+        "label": "Fed : Waller et Cook"
+       },
+       {
+        "time": "Nuit",
+        "label": "Financement de l'État US"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Saxo, CEO Economy, IC Markets, ad-hoc-news"
+  }
+ },
+ "post": {
+  "hook": "Wall Street plonge : le S&P 500 perd 2,91 % et le VIX bondit de 26,5 %, entre doutes sur le financement de l'IA et inflation tenace. L'Asie suit ce matin.",
+  "jour_cloture": "jeudi",
+  "rendez_vous_court": "8 h : PIB britannique. Ce soir : Waller et Cook (Fed). Minuit à Washington : date limite du financement de l'État américain.",
+  "hashtags": "#bourse #marchésfinanciers #intelligenceartificielle #finance #macro"
+ }
+}
