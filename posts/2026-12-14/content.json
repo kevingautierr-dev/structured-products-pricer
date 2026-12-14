@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-14",
+ "carnet": {
+  "date_label": "Dec 14, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 066,17",
+    "variation": "+0,3 % (ven.)",
+    "plus_gros": "non",
+    "commentaire": "Rebond après −2,91 % jeudi. Nasdaq +1,1 % à 23 587,96, Dow −0,3 % à 48 993,88 (AP via La Nación, Saxo). Sur la semaine : S&P 500 −3,2 %, Dow −3,5 %, Nasdaq −2,5 %. Contrats à terme S&P 500 +0,4 % à +0,5 % ce matin (Saxo, AP)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "non confirmé (6 075 selon Saxo)",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Sources en désaccord : Saxo donne 6 075 (soit environ −0,7 % sur la veille à 6 120,96), investingLive donne −0,11 %. Sur la semaine, plus de −2 % (investingLive), DAX −2,50 %. Banques et énergie en queue vendredi. Contrats à terme européens de ce matin non trouvés."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "environ 1,078 ce matin",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "1,0780 ce matin contre 1,0782 (AP). Clôture officielle de vendredi non trouvée. Le dollar a légèrement reculé vendredi mais signe sa septième hausse hebdomadaire d'affilée (Saxo). USD/JPY vers 161,4."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,90 %",
+    "variation": "en baisse (environ −3 pb, non confirmé)",
+    "plus_gros": "non",
+    "commentaire": "4,903 % selon Saxo, 4,90 % en début de séance selon TheStreet ; AP indique que les taux « ont reculé ». Comparé aux 4,929 % de jeudi (Yahoo), cela fait environ −3 pb, calcul sur deux sources différentes. Taux à 2 ans 4,77 % (Saxo)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "environ 84,8 $ (non confirmé)",
+    "variation": "environ −6 % (ven.)",
+    "plus_gros": "oui",
+    "commentaire": "Plus bas depuis août, soit quatre mois (Reuters, AP). Saxo donne environ 84,77 $ et −6 % ; Reuters donnait 84,87 $ (−5,9 %) en cours de séance. AP donne 83,62 $ ce matin (+0,7 %), ce qui ne colle pas avec 84,8 $ (contrat différent ?). WTI vers 77,3 $ vendredi, 77,76 $ ce matin (AP)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Clôture de vendredi non trouvée. À la mi-séance, environ 23,4 (−11 %) selon TheStreet, après environ 26 jeudi. Absent des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le Brent chute d'environ 6 % vendredi, au plus bas depuis août.",
+    "contexte": "La Chambre des représentants a voté une résolution pour encadrer la guerre avec l'Iran, Benyamin Netanyahou a été renversé, et l'AIE anticipe un excédent de pétrole en 2027.",
+    "effet": "Bonne nouvelle pour l'inflation et donc pour les taux. Pour un client sur un autocall adossé à des pétrolières, la baisse rapproche le sous-jacent de sa barrière. La volatilité du pétrole reste élevée, donc les coupons sur l'énergie aussi.",
+    "source": "Reuters (Virginia Business), AP, Saxo"
+   },
+   {
+    "titre": "La tech rebondit : Nasdaq +1,1 %, Broadcom +8,7 %, Micron +6,6 %, mais le S&P 500 perd 3,2 % sur la semaine.",
+    "contexte": "Rebond après la chute de jeudi liée aux doutes sur le financement de l'IA. Les compagnies aériennes profitent du pétrole (United Airlines +10,8 %). Oracle publie ce soir.",
+    "effet": "Les paniers tech « worst-of » respirent un peu, mais c'est l'action la plus faible qui compte : les barrières restent à surveiller. À l'émission, une volatilité encore élevée permet des coupons plus généreux sur les autocalls et Phoenix.",
+    "source": "AP (La Nación), Saxo, Finviz"
+   },
+   {
+    "titre": "Semaine des banques centrales : la BCE devrait relever son taux de dépôt de 2,50 % à 2,75 % jeudi.",
+    "contexte": "Les 73 économistes sondés par Reuters l'attendent. La Banque d'Angleterre pourrait passer à 4,25 % jeudi et la Banque du Japon de 1,25 % à 1,50 % vendredi, après la Fed à 4,00-4,25 %.",
+    "effet": "Des taux en euros plus hauts améliorent les conditions des produits à capital garanti et des reverse convertibles en euros, sans risque de change pour un client européen.",
+    "source": "Thrive in Markets (sondage Reuters), Reuters Take Five, Saxo"
+   }
+  ],
+  "geopolitique": "Iran : la guerre continue, mais la Chambre des représentants a voté jeudi une résolution pour y mettre fin sans aval du Congrès ; Saxo signale des mines visant des pétroliers près d'Ormuz. Israël : la Knesset a approuvé un gouvernement minoritaire de Gadi Eisenkot après la chute de Benyamin Netanyahou. États-Unis : Donald Trump a signé un financement provisoire jusqu'au 19 mars, la fermeture de l'État est évitée (Saxo). G20 en Floride lundi et mardi.",
+  "rendez_vous": "Aujourd'hui : rapport mensuel de l'OPEP, inflation canadienne, résultats d'Oracle après la clôture américaine. Cette nuit, l'enquête Tankan a montré une confiance des grands industriels japonais en hausse à 27, contre 24 (Saxo). Semaine : prix à la production américains mardi, inflation britannique et ventes au détail américaines mercredi, Banque d'Angleterre, BCE et résultats de Micron et Nike jeudi, Banque du Japon et échéance trimestrielle des options vendredi.",
+  "heure_impact": "11 h (heure de Paris), rapport de l'OPEP : une demande revue en baisse prolongerait la chute du pétrole. 14 h 30, inflation canadienne. Vers 22 h 05, après la clôture américaine, Oracle : de bons chiffres rassureraient sur le financement de l'IA, des chiffres décevants relanceraient la pression sur la tech. Jeudi 14 h 15, BCE.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Markets are calmer this morning. Japan and Korea are up about 2 %, US futures gain about half a percent, and Brent edges up after a sharp fall on Friday.",
+    "fr": "Les marchés sont plus calmes ce matin. Le Japon et la Corée gagnent environ 2 %, les contrats à terme américains prennent environ un demi-point, et le Brent remonte légèrement après sa forte baisse de vendredi."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "On Friday Brent fell about 6 %, to its lowest level since August. Tech bounced back: the Nasdaq gained 1.1 % and the S&P 500 0.3 % to 7,066, but the S&P 500 still lost 3.2 % over the week.",
+    "fr": "Vendredi, le Brent a perdu environ 6 %, à son plus bas depuis août. La tech a rebondi : le Nasdaq a gagné 1,1 % et le S&P 500 0,3 % à 7 066 points, mais le S&P 500 a tout de même perdu 3,2 % sur la semaine."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Oil fell on signs of de-escalation with Iran: a House vote to limit the war and a new government in Israel. The IEA also sees a surplus in 2027. Chipmakers led the rebound, with Broadcom up 8.7 %.",
+    "fr": "Le pétrole a baissé sur des signes de désescalade avec l'Iran : un vote de la Chambre pour encadrer la guerre et un nouveau gouvernement en Israël. L'AIE prévoit aussi un excédent en 2027. Les fabricants de puces ont mené le rebond, avec Broadcom en hausse de 8,7 %."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Lower oil eases inflation, but autocalls on energy stocks get closer to their barriers. With the ECB expected to hike on Thursday, capital protected notes in euros become more attractive.",
+    "fr": "Un pétrole plus bas apaise l'inflation, mais les autocalls sur des valeurs pétrolières se rapprochent de leurs barrières. Avec une hausse de la BCE attendue jeudi, les produits à capital garanti en euros deviennent plus attractifs."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "The OPEC report at 11 am, then Oracle results tonight, the first big test of the week for AI.",
+    "fr": "Le rapport de l'OPEP à 11 h, puis les résultats d'Oracle ce soir, premier grand test de la semaine pour l'IA."
+   }
+  ],
+  "a_verifier": "Euro Stoxx 50 : 6 075 selon Saxo (environ −0,7 %) contre −0,11 % selon investingLive ; absent des slides. VIX : clôture de vendredi non trouvée (environ 23,4 à la mi-séance, −11 %, TheStreet) ; absent des slides. Brent : environ −6 % confirmé par trois sources, mais niveau de clôture incertain (84,77 $ Saxo, 84,87 $ en séance Reuters, 83,62 $ ce matin AP) ; seul « −6 % » figure sur les slides. EUR/USD : clôture non trouvée, environ 1,078 (AP) ; absent des slides. Taux à 10 ans : 4,90 % (Saxo, TheStreet), variation calculée sur deux sources ; affiché « en baisse ». Loi de financement jusqu'au 19 mars et gouvernement Eisenkot : une seule source (Saxo). Tankan à 27 : Saxo seul pour le chiffre. Heure d'Oracle (22 h 05) : une seule source.",
+  "sources": [
+   "AP (La Nación), clôtures américaines du 11 décembre : lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+   "Finviz, clôture du 11 décembre : finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong",
+   "TheStreet, mi-séance du 11 décembre : pro.thestreet.com/stock-market-today/stocks-rebound-broadly-at-midday-with-as-nine-of-11-sectors-higher",
+   "Reuters (Virginia Business), pétrole du 11 décembre : virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/",
+   "investingLive, clôture européenne du 11 décembre : investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines",
+   "Saxo, Asia Market Quick Take du 14 décembre : home.saxo/en-hk/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+   "AP (WSLS), Asie du 14 décembre : wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
+   "The Edge, Asie du 14 décembre : edgeconsultancykw.com/asia-market-wrap-14-december-2026/",
+   "Thrive in Markets, agenda de la semaine : thriveinmarkets.com/calendar/2026-12-14/",
+   "Reuters Take Five (Devdiscourse) : devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Brent · vendredi",
+   "figure": "−6 %",
+   "title": "Le pétrole plonge",
+   "subtitle": "La tech rebondit, l'Asie aussi."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Rebond",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "up",
+        "value": "+2,1 %"
+       },
+       {
+        "label": "Corée",
+        "dir": "up",
+        "value": "+1,9 %"
+       },
+       {
+        "label": "Futures US",
+        "dir": "up",
+        "value": "+0,5 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Séance asiatique · Brent +0,7 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de vendredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 066",
+        "change": "+0,3 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,90 %",
+        "change": "Baisse",
+        "dir": "down"
+       },
+       {
+        "label": "Brent",
+        "level": "n. c.",
+        "change": "−6 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Le pétrole décroche",
+    "title_size": 100,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−6 %",
+      "dir": "down",
+      "subtitle": "Brent, au plus bas depuis août"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Lecture",
+      "text": "Le marché parie sur une désescalade"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "La tech repart",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 1.1
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.3
+       },
+       {
+        "label": "Dow Jones",
+        "pct": -0.3
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "S&P 500 : −3,2 % sur la semaine"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole baisse",
+    "title": "Détente",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "Congrès",
+        "sub": "Vote sur l'Iran"
+       },
+       {
+        "label": "Iran",
+        "highlight": true
+       },
+       {
+        "label": "Israël",
+        "sub": "Nouveau gouvernement"
+       }
+      ],
+      "line": "Moins de risque sur l'offre"
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "AIE",
+      "text": "Un excédent de pétrole attendu en 2027"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi la tech rebondit",
+    "title": "Les puces",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Broadcom",
+        "label": "Vendredi",
+        "value": "+8,7 %",
+        "tone": "up"
+       },
+       {
+        "small": "Micron",
+        "label": "Vendredi",
+        "value": "+6,6 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Ce soir",
+      "text": "Oracle, nouveau test pour l'IA"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Taux en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "BCE attendue à 2,75 %",
+       "Taux en euros plus hauts",
+       "Capital garanti plus attractif"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "11 h",
+        "label": "Rapport de l'OPEP"
+       },
+       {
+        "time": "14 h 30",
+        "label": "Inflation canadienne"
+       },
+       {
+        "time": "Soir",
+        "label": "Résultats d'Oracle"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · BCE jeudi"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, Saxo, investingLive, Finviz"
+  }
+ },
+ "post": {
+  "hook": "Le Brent a perdu environ 6 % vendredi, au plus bas depuis août, sur des signes de désescalade avec l'Iran. La tech rebondit et l'Asie suit ce matin, avant une semaine chargée en banques centrales.",
+  "jour_cloture": "vendredi",
+  "rendez_vous_court": "11 h : rapport de l'OPEP. 14 h 30 : inflation canadienne. Ce soir : résultats d'Oracle. Jeudi : BCE et Banque d'Angleterre.",
+  "hashtags": "#bourse #marchésfinanciers #pétrole #finance #macro"
+ }
+}
