@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-15",
+ "carnet": {
+  "date_label": "Dec 15, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "6 984,58",
+    "variation": "−1,2 % (lun.)",
+    "plus_gros": "oui",
+    "commentaire": "Repasse sous 7 000 après avoir effacé un gain matinal de près de 1 %. Nasdaq −1,2 % à 23 308,75, Dow −1,0 % à 48 499,55 (AP, Saxo, Meta Trading Club). Contrats à terme S&P 500 et Nasdaq 100 en hausse d'environ 0,3 à 0,4 % ce matin (Saxo)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "non confirmé (6 089 selon Trading Economics)",
+    "variation": "non confirmée (+0,2 % selon Trading Economics)",
+    "plus_gros": "non",
+    "commentaire": "Une seule source pour l'Euro Stoxx 50. Europe partagée selon Saxo : Stoxx 600 −0,2 %, DAX +0,2 % à 25 358,32, CAC 40 −0,2 % à 8 216,08. Contrats à terme européens de ce matin non trouvés."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (1,0743 en séance)",
+    "variation": "en baisse",
+    "plus_gros": "non",
+    "commentaire": "Newsquawk signale un plus bas de l'année à 1,0743 en séance lundi, dollar index au plus haut de l'année à 105,90. Clôture non trouvée."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "environ 4,85 %",
+    "variation": "en baisse (−2 à −5 pb selon les sources)",
+    "plus_gros": "non",
+    "commentaire": "4,845 % selon Saxo (−4 à −5 pb), environ 4,86 % (−2 pb) selon Yahoo et Meta Trading Club. Taux à 2 ans 4,715 % (Saxo). Alberto Musalem (Fed de Saint-Louis) juge d'autres hausses nécessaires."
+   },
+   {
+    "label": "Brent",
+    "niveau": "84,78 $",
+    "variation": "+0,01 $ (lun.), stable",
+    "plus_gros": "non",
+    "commentaire": "Stable malgré les pétroliers touchés par des mines près d'Ormuz (Saxo, Nation Thailand). 84,61 $ ce matin (−0,2 %, Reuters). L'OPEP réduit sa prévision de demande 2026 à +0,12 mb/j (contre +0,18)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé (environ 24,6)",
+    "variation": "en hausse (environ +6 %, non confirmé)",
+    "plus_gros": "non",
+    "commentaire": "24,61 (+5,85 %) sur un écran Yahoo non horodaté, environ 24,7 (+6 %) selon Meta Trading Club, chiffre donné comme approximatif. Absent des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Wall Street efface ses gains : le S&P 500 perd 1,2 % à 6 984,58 et repasse sous 7 000.",
+    "contexte": "Banques et tech mènent la baisse (JPMorgan −2,9 %, Nvidia −3,1 %, Meta −4,1 %). Alberto Musalem (Fed de Saint-Louis) juge d'autres hausses de taux nécessaires.",
+    "effet": "Une Fed plus dure et une volatilité en hausse rendent les coupons des nouveaux autocalls et Phoenix plus généreux. Pour les clients déjà investis sur des paniers bancaires ou tech, la distance aux barrières se réduit et doit être suivie.",
+    "source": "AP (Yahoo), Saxo, Meta Trading Club, StockTitan"
+   },
+   {
+    "titre": "Oracle bat les attentes : chiffre d'affaires de 22,1 Md$ (+38 %), contre 21,3 Md$ attendus, et cloud d'infrastructure en hausse de 146 %.",
+    "contexte": "BPA ajusté de 2,04 $ contre 1,89 $ attendu. Carnet de commandes à 638 Md$, investissements de 90 à 95 Md$ prévus sur l'exercice. L'action monte de 3 à 6 % après la clôture selon les sources.",
+    "effet": "Un soulagement pour les valeurs liées à l'IA après une semaine difficile. Sur un sous-jacent tech, la volatilité reste élevée : coupons attractifs à l'émission, mais risque de barrière réel sur les paniers « worst-of ».",
+    "source": "Saxo, FinanceFeeds, Benzinga, Meta Trading Club"
+   },
+   {
+    "titre": "La Chine ralentit : ventes au détail +0,5 % sur un an en novembre (0,8 % attendu), production industrielle +4,6 % (4,9 % attendu).",
+    "contexte": "L'investissement en capital fixe recule de 8,9 % sur onze mois (−8,3 % attendu), l'investissement immobilier de 22,1 %.",
+    "effet": "Une demande chinoise faible pèse sur le luxe, les matières premières et le pétrole. Les produits sur des valeurs européennes exposées à la Chine (luxe, automobile) gardent des coupons élevés, mais avec un sous-jacent fragile.",
+    "source": "AFP (Free Malaysia Today), ActionForex, FXNX"
+   }
+  ],
+  "geopolitique": "Iran : la marine iranienne indique que des pétroliers ont pris feu après avoir heurté des mines à l'est d'Ormuz (quatre selon Newsquawk, cinq selon Reuters). Donald Trump dit que les États-Unis pourraient passer à l'offensive pour « en finir ». Le Brent reste stable, le marché retenant l'excédent de pétrole attendu en 2027. Réunions du G20 en Floride aujourd'hui.",
+  "rendez_vous": "Aujourd'hui : chômage britannique (4,6 % attendu), indice ZEW allemand (31,2 attendu, contre 35,6), production industrielle de la zone euro, prix à la production américains de novembre, interventions de Michelle Bowman et John Williams (Fed). Semaine : inflation britannique et ventes au détail américaines mercredi, Banque d'Angleterre, BCE et résultats de Micron et Nike jeudi, Banque du Japon vendredi.",
+  "heure_impact": "8 h (heure de Paris), chômage britannique : un marché du travail plus faible pourrait tempérer la Banque d'Angleterre avant jeudi. 11 h, ZEW allemand et production industrielle de la zone euro. 14 h 30, prix à la production américains (−0,2 % sur un mois attendu, 0,2 % hors alimentation et énergie) : un chiffre plus chaud relancerait l'idée de nouvelles hausses de la Fed et pèserait sur les actions. 13 h et 16 h, Michelle Bowman ; 19 h 15, John Williams.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Markets are mixed this morning. Japan and Korea are lower, Chinese data disappointed, but US futures are slightly higher after strong Oracle results.",
+    "fr": "Les marchés sont partagés ce matin. Le Japon et la Corée reculent, les chiffres chinois déçoivent, mais les contrats à terme américains montent légèrement après de bons résultats d'Oracle."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the S&P 500 lost 1.2 % to 6,985, back below 7,000, after erasing a morning gain of almost 1 %. The Nasdaq also fell 1.2 %. After the close, Oracle beat expectations, with cloud infrastructure revenue up 146 %, and the stock rose.",
+    "fr": "Hier, le S&P 500 a perdu 1,2 % à 6 985 points et repasse sous 7 000, après avoir effacé un gain matinal de près de 1 %. Le Nasdaq a aussi cédé 1,2 %. Après la clôture, Oracle a battu les attentes, avec un cloud d'infrastructure en hausse de 146 %, et l'action est montée."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Banks and tech led the fall. A Fed official said more rate hikes are needed, and investors worry that high rates will slow the economy. In China, retail sales grew only 0.5 %.",
+    "fr": "Les banques et la tech ont mené la baisse. Un responsable de la Fed a jugé de nouvelles hausses de taux nécessaires, et les investisseurs craignent que des taux élevés freinent l'économie. En Chine, les ventes au détail n'ont progressé que de 0,5 %."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Higher volatility makes coupons on new autocalls more generous. Clients on bank or tech baskets should watch their barriers.",
+    "fr": "Une volatilité plus forte rend les coupons des nouveaux autocalls plus généreux. Les clients sur des paniers bancaires ou tech doivent surveiller leurs barrières."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "The German ZEW at 11 am, US producer prices at 2:30 pm, and Fed speakers this evening.",
+    "fr": "Le ZEW allemand à 11 h, les prix à la production américains à 14 h 30, et les interventions de la Fed ce soir."
+   }
+  ],
+  "a_verifier": "Euro Stoxx 50 : 6 089 (+0,2 %) selon Trading Economics seul ; absent des slides. VIX : environ 24,6 à 24,7 (+6 %), deux chiffres approximatifs ; absent des slides. EUR/USD : clôture non trouvée (plus bas de 1,0743 en séance, Newsquawk seul) ; absent des slides. Taux à 10 ans : 4,845 % (Saxo) ou environ 4,86 % ; variation de −2 à −5 pb selon les sources, affichée « en baisse ». Asie ce matin : sources en désaccord (Kospi −2,84 % selon Business Upturn, −0,5 % selon Saxo ; Nikkei −0,86 % ou contrats à terme −1,2 %) ; seule la direction figure sur les slides. Oracle : hausse après la clôture de 3 à 6 % selon l'heure et la source ; pas de chiffre sur les slides.",
+  "sources": [
+   "AP (Yahoo Finance), clôtures américaines du 14 décembre : finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
+   "Saxo, Asia Market Quick Take du 15 décembre : home.saxo/en-mena/content/articles/macro/asia-market-quick-take-15-december-2026-15122026",
+   "Meta Trading Club, clôture du 14 décembre : metatradingclub.com/close-recap-dec-14-2026-oracle-earnings-stocks-fade/",
+   "StockTitan, séance du 14 décembre : stocktitan.net/articles/stock-market-today-live-december-14-2026",
+   "FinanceFeeds, résultats d'Oracle : financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/",
+   "Benzinga, résultats d'Oracle : benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80",
+   "Nation Thailand, pétrole du 14 décembre : nationthailand.com/news/world/40074640",
+   "Reuters (WTBX), pétrole du 15 décembre : wtbx.com/2026/12/14/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/",
+   "Invezz, rapport de l'OPEP : invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/",
+   "Newsquawk (StockNow), clôture européenne du 14 décembre : stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026",
+   "Trading Economics, Euro Stoxx 50 : tradingeconomics.com/euro-area/stock-market",
+   "Business Upturn, Asie du 15 décembre : businessupturn.com/asia/east-asia/east-asia-markets-roundup-seoul-and-taipei-lead-losses-as-china-bucks-regional-trend/",
+   "AFP (Free Malaysia Today), chiffres chinois : freemalaysiatoday.com/category/business/2026/12/15/china-retail-industrial-figures-miss-forecasts-in-november",
+   "ActionForex, chiffres chinois : actionforex.com/live-comments/664170-china-industrial-output-slows-to-4-6-retail-sales-and-investment-miss-expectations/",
+   "FXNX, agenda du 15 décembre : fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment",
+   "Investing.com, agenda américain du 15 décembre : ph.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-2752501"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "S&P 500 · lundi",
+   "figure": "−1,2 %",
+   "title": "Sous 7 000",
+   "subtitle": "Wall Street cale, Oracle rassure."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Prudence",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Corée",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Futures US",
+        "dir": "up",
+        "value": "En hausse"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Chine : ventes au détail +0,5 % seulement"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de lundi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "6 985",
+        "change": "−1,2 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,85 %",
+        "change": "Baisse",
+        "dir": "down"
+       },
+       {
+        "label": "Brent",
+        "level": "84,78 $",
+        "change": "Stable",
+        "dir": "flat"
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Sous 7 000",
+    "title_size": 112,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−1,2 %",
+      "dir": "down",
+      "subtitle": "S&P 500, gain du matin effacé"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "unit": "pts",
+      "points": [
+       {
+        "label": "Vendredi",
+        "value": 7066.17,
+        "display": "7 066",
+        "role": "before"
+       },
+       {
+        "label": "Lundi",
+        "value": 6984.58,
+        "display": "6 985",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tout recule",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Dow Jones",
+        "pct": -1.0
+       },
+       {
+        "label": "S&P 500",
+        "pct": -1.2
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -1.2
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Europe partagée : DAX +0,2 %, CAC −0,2 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street recule",
+    "title": "La Fed inquiète",
+    "title_size": 104,
+    "gap": 72,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "Fed",
+        "sub": "Plus de hausses ?",
+        "highlight": true
+       },
+       {
+        "label": "Banques"
+       },
+       {
+        "label": "Tech"
+       }
+      ],
+      "line": "Des taux hauts freinent l'économie"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "JPMorgan",
+      "text": "−2,9 % lundi"
+     }
+    ]
+   },
+   {
+    "kicker": "Après la clôture",
+    "title": "Oracle rassure",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Chiffre d'affaires",
+        "label": "Trimestre",
+        "value": "+38 %",
+        "tone": "up"
+       },
+       {
+        "small": "Cloud",
+        "label": "Infrastructure",
+        "value": "+146 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Bourse",
+      "text": "L'action monte après la clôture"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Fed plus dure",
+       "Volatilité plus chère",
+       "Autocalls mieux rémunérés"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "11 h",
+        "label": "Moral allemand (ZEW)"
+       },
+       {
+        "time": "14 h 30",
+        "label": "Prix à la production US"
+       },
+       {
+        "time": "19 h 15",
+        "label": "John Williams (Fed)"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · BCE jeudi"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, Saxo, AFP, Benzinga"
+  }
+ },
+ "post": {
+  "hook": "Le S&P 500 repasse sous 7 000 après une séance qui a mal tourné : −1,2 % lundi, banques et tech en tête. Oracle rassure après la clôture, la Chine déçoit ce matin.",
+  "jour_cloture": "lundi",
+  "rendez_vous_court": "11 h : ZEW allemand. 14 h 30 : prix à la production américains. 19 h 15 : John Williams (Fed). Jeudi : BCE et Banque d'Angleterre.",
+  "hashtags": "#bourse #marchésfinanciers #wallstreet #finance #macro"
+ }
+}
