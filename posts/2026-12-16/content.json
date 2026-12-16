@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-16",
+ "carnet": {
+  "date_label": "Dec 16, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "6 893,46",
+    "variation": "−1,3 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "−91,12 points. Dow −1,6 % à 47 713,51 (−786 points), Nasdaq −0,9 % à 23 106,43 : le Dow et le Nasdaq repassent en baisse sur l'année (AP, ATFX). Contrats à terme S&P 500 −0,2 % et Nasdaq 100 −0,4 % ce matin (IC Markets)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 008,30",
+    "variation": "−1,1 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "−66,85 points (dpa-AFX, Dow Jones, ad-hoc-news). DAX −0,9 % à 25 142, CAC 40 −1,1 % à 8 124. ZEW allemand plus mauvais que prévu ; Heidelberg Materials −7,1 %, Rheinmetall environ +4 %. Contrats à terme européens de ce matin non trouvés."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (environ 1,075)",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Nouveau plus bas en 21 mois en séance (1,0734 selon FinScans), puis clôture à 1,0754 selon Dow Jones. 1,0747 ce matin selon AP. Dollar près de son plus haut en 21 mois."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,84 %",
+    "variation": "−2 pb (mar.)",
+    "plus_gros": "non",
+    "commentaire": "4,839 % (AP, Vista), 4,838 % (WSJ via Eurasia Business News). Taux à 2 ans 4,69 %. Environ 4,85 % ce matin (IC Markets)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "83,17 $",
+    "variation": "−1,9 % (mar.)",
+    "plus_gros": "oui",
+    "commentaire": "−1,61 $, plus bas depuis le 6 août (Reuters, The Nation). WTI −1,9 % à 76,08 $. L'excédent attendu en 2027 l'emporte sur les incidents près d'Ormuz. Prix de ce matin divergent selon les sources (82,19 $ ou 84,01 $)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé (24,9 à 25,3)",
+    "variation": "en hausse (+1,1 % à +2,9 % selon les sources)",
+    "plus_gros": "non",
+    "commentaire": "25,32 (+2,89 %) selon AP (Yahoo), 24,88 (+1,10 %) selon Vista. Absent des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Wall Street rechute : le S&P 500 perd 1,3 % à 6 893,46, le Dow 786 points ; le Dow et le Nasdaq effacent leurs gains de 2026.",
+    "contexte": "L'indice de base des prix à la production monte de 0,4 % en novembre, le double des 0,2 % attendus. John Williams (Fed de New York) juge un nouveau resserrement probable l'an prochain. Nvidia −3,6 %, Oracle +9,9 % après ses résultats.",
+    "effet": "Une volatilité plus haute améliore les coupons des nouveaux autocalls et Phoenix sur indices américains. Les clients sur des paniers tech voient la distance aux barrières se réduire. Les reverse convertibles en dollars profitent de taux élevés, avec un risque de change pour un client en euros.",
+    "source": "AP (Yahoo), Vista Partners, Eurasia Business News, ATFX"
+   },
+   {
+    "titre": "Le Brent tombe à 83,17 $ (−1,9 %), son plus bas depuis le 6 août.",
+    "contexte": "Les craintes sur la croissance et l'excédent d'offre attendu en 2027 l'emportent sur les incidents autour d'Ormuz.",
+    "effet": "Bonne nouvelle pour l'inflation. Sur un autocall adossé à des pétrolières, la baisse rapproche le sous-jacent de sa barrière ; la volatilité du pétrole garde des coupons élevés à l'émission.",
+    "source": "Reuters (Yahoo), The Nation, The Private Banker"
+   },
+   {
+    "titre": "L'Europe recule aussi : l'Euro Stoxx 50 perd 1,1 % à 6 008,30 après un ZEW allemand plus mauvais que prévu.",
+    "contexte": "Les attentes des investisseurs allemands se dégradent nettement. La BCE et la Banque d'Angleterre devraient relever leurs taux de 25 pb jeudi.",
+    "effet": "Des taux européens en hausse rendent plus attractifs les produits à capital protégé en euros. Les autocalls sur l'Euro Stoxx 50 émis près des plus hauts perdent de la marge de sécurité.",
+    "source": "dpa-AFX (finanzen.at), Dow Jones, ad-hoc-news, TIOmarkets, investingLive"
+   }
+  ],
+  "geopolitique": "Le conflit entre les États-Unis et l'Iran continue : un drone a frappé lundi un pétrolier près du port irakien de Bassora, et un projectile a touché dimanche un méthanier sortant du Golfe par Ormuz (Reuters). L'Iran dit prendre des mesures contre le blocus américain. Le pétrole ignore pour l'instant ces incidents. La trêve commerciale entre Washington et Pékin n'est pas prolongée au-delà du 10 janvier.",
+  "rendez_vous": "Aujourd'hui : inflation britannique de novembre (3,7 % attendu, contre 3,6 %), indices PMI flash de décembre en Allemagne, en zone euro, au Royaume-Uni et aux États-Unis, ventes au détail américaines de novembre (0,0 % attendu, contre +0,2 %), production industrielle américaine et stocks de pétrole EIA. Jeudi : Banque d'Angleterre (hausse de 25 pb à 4,25 % attendue), BCE (hausse de 25 pb attendue), résultats de Micron et Nike. Vendredi : Banque du Japon (hausse à 1,50 % attendue).",
+  "heure_impact": "8 h (heure de Paris), inflation britannique : un chiffre au-dessus de 3,7 % conforterait la hausse de la Banque d'Angleterre jeudi. 9 h 30 et 10 h, PMI flash allemand et de la zone euro : un nouveau signe de faiblesse après le ZEW pèserait sur l'Euro Stoxx 50. 14 h 30, ventes au détail américaines : des ventes solides renforceraient l'idée d'une hausse de la Fed en janvier et pèseraient sur les actions ; des ventes faibles raviveraient la crainte d'un ralentissement. 15 h 45, PMI flash américains ; 16 h 30, stocks de pétrole EIA.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Markets are cautious this morning. Hong Kong and Australia are lower, US futures are slightly down, and investors wait for US retail sales.",
+    "fr": "Les marchés sont prudents ce matin. Hong Kong et l'Australie reculent, les contrats à terme américains sont en légère baisse, et les investisseurs attendent les ventes au détail américaines."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the S&P 500 lost 1.3 % to 6,893 and the Dow 786 points: the Dow and the Nasdaq are now down for the year. In Europe, the Euro Stoxx 50 fell 1.1 % to 6,008, and Brent dropped 1.9 % to 83.17 dollars, its lowest since early August.",
+    "fr": "Hier, le S&P 500 a perdu 1,3 % à 6 893 points et le Dow 786 points : le Dow et le Nasdaq sont désormais en baisse sur l'année. En Europe, l'Euro Stoxx 50 a cédé 1,1 % à 6 008 points, et le Brent a perdu 1,9 % à 83,17 dollars, son plus bas depuis début août."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Core producer prices rose 0.4 %, double the forecast, and a Fed official said more tightening is likely next year. In Germany, the ZEW survey was weaker than expected. Oil fell on fears of a supply surplus in 2027.",
+    "fr": "Les prix à la production de base ont progressé de 0,4 %, le double des prévisions, et un responsable de la Fed a jugé un nouveau resserrement probable l'an prochain. En Allemagne, l'enquête ZEW a déçu. Le pétrole a reculé sur la crainte d'un excédent d'offre en 2027."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Higher volatility and higher rates make coupons on new autocalls more generous. Clients on tech or oil underlyings should watch their barriers.",
+    "fr": "Une volatilité et des taux plus élevés rendent les coupons des nouveaux autocalls plus généreux. Les clients sur des sous-jacents tech ou pétroliers doivent surveiller leurs barrières."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "UK inflation at 8 am, flash PMIs this morning, and US retail sales at 2:30 pm, before the ECB and the Bank of England tomorrow.",
+    "fr": "L'inflation britannique à 8 h, les PMI flash ce matin, et les ventes au détail américaines à 14 h 30, avant la BCE et la Banque d'Angleterre demain."
+   }
+  ],
+  "a_verifier": "EUR/USD : clôture à 1,0754 selon Dow Jones seul, 1,0747 ce matin selon AP ; absent des slides. VIX : 25,32 (+2,9 %) selon AP ou 24,88 (+1,1 %) selon Vista ; absent des slides. Euro Stoxx 50 : 6 008,30 (−1,1 %) dans trois sources, mais 6 038,04 (−0,61 %) dans un article anglais d'ad-hoc-news. Asie ce matin : sources en désaccord sur le Nikkei (−1,3 % selon AP, +0,1 % ou −2 % selon IC Markets) et la Corée ; seules les directions concordantes (Hong Kong, Australie) figurent sur les slides. Brent ce matin : 82,19 $ (AP) ou 84,01 $ (IC Markets) ; pas de chiffre sur les slides. Glissement annuel des prix à la production américains non confirmé. Consensus des PMI flash non trouvé.",
+  "sources": [
+   "AP (Yahoo Finance), clôtures américaines du 15 décembre : finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+   "Vista Partners, séance du 15 décembre : vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/",
+   "Eurasia Business News, séance du 15 décembre : eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+   "ATFX, points du marché du 16 décembre : atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight",
+   "AP (News4JAX), Asie du 16 décembre : news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+   "IC Markets, contrats à terme du 16 décembre : icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/",
+   "Reuters (Yahoo Finance), pétrole du 15 décembre : finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html",
+   "The Nation, pétrole du 15 décembre : nationthailand.com/news/world/40074689",
+   "The Private Banker, pétrole du 15 décembre : leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/",
+   "dpa-AFX (finanzen.at), clôture européenne du 15 décembre : finanzen.at/nachrichten/aktien/roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-1036842801",
+   "Dow Jones (finanzen.at), marchés européens du 15 décembre : finanzen.at/nachrichten/aktien/maerkte-europa-leichter-nach-us-preisdaten-und-vor-ezb-1036842809",
+   "ad-hoc-news, Euro Stoxx 50 du 15 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-1-10-prozent-tiefer-wegen-zew-sorgen/70675658",
+   "FinScans, EUR/USD du 15 décembre : finscans.com/news/2026/12/15/eurusd-slides-to-10734-as-dollar-hits-21-month-high-near",
+   "TIOmarkets, inflation britannique : tiomarkets.com/article/uk-cpi-report-preview-november-2026",
+   "investingLive, agenda de la semaine : investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Dow Jones · mardi",
+   "figure": "−1,6 %",
+   "title": "Gains effacés",
+   "subtitle": "Le Dow passe dans le rouge sur 2026."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Prudence",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Hong Kong",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Australie",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Futures US",
+        "dir": "down",
+        "value": "−0,2 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Ventes au détail US à 14 h 30"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mardi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "6 893",
+        "change": "−1,3 %",
+        "dir": "down"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 008",
+        "change": "−1,1 %",
+        "dir": "down"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,84 %",
+        "change": "−2 pb",
+        "dir": "down"
+       },
+       {
+        "label": "Brent",
+        "level": "83,17 $",
+        "change": "−1,9 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Wall Street rechute",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−1,3 %",
+      "dir": "down",
+      "subtitle": "S&P 500, sous 6 900"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "unit": "pts",
+      "points": [
+       {
+        "label": "Lundi",
+        "value": 6984.58,
+        "display": "6 985",
+        "role": "before"
+       },
+       {
+        "label": "Mardi",
+        "value": 6893.46,
+        "display": "6 893",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tout recule",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Dow Jones",
+        "pct": -1.6
+       },
+       {
+        "label": "S&P 500",
+        "pct": -1.3
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": -1.1
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Dow et Nasdaq en baisse sur 2026"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street recule",
+    "title": "Inflation tenace",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Prix à la production",
+        "label": "Base, attendu",
+        "value": "+0,2 %"
+       },
+       {
+        "small": "Prix à la production",
+        "label": "Base, publié",
+        "value": "+0,4 %",
+        "tone": "down"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Fed",
+      "text": "Nouvelle hausse probable en 2027"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole baisse",
+    "title": "Trop d'offre",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "83,17 $",
+      "dir": "down",
+      "subtitle": "Brent, plus bas depuis le 6 août"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Malgré",
+      "text": "Les incidents près d'Ormuz"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Fed plus dure",
+       "Volatilité plus chère",
+       "Autocalls mieux rémunérés"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "8 h",
+        "label": "Inflation britannique"
+       },
+       {
+        "time": "10 h",
+        "label": "PMI zone euro"
+       },
+       {
+        "time": "14 h 30",
+        "label": "Ventes au détail US"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · BCE et BoE jeudi"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, dpa-AFX, Dow Jones, ATFX"
+  }
+ },
+ "post": {
+  "hook": "Wall Street rechute : −1,3 % pour le S&P 500 mardi, et le Dow comme le Nasdaq effacent leurs gains de 2026. L'Europe recule aussi, le Brent tombe à son plus bas depuis août.",
+  "jour_cloture": "mardi",
+  "rendez_vous_court": "8 h : inflation britannique. 10 h : PMI flash de la zone euro. 14 h 30 : ventes au détail américaines. Jeudi : BCE et Banque d'Angleterre.",
+  "hashtags": "#bourse #marchésfinanciers #wallstreet #finance #macro"
+ }
+}
