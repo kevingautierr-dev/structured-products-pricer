@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-17",
+  "carnet": {
+    "date_label": "Dec 17, 2026",
+    "six": [
+      {"label": "S&P 500", "niveau": "6 974,08", "variation": "+1,2 % (mer.)", "plus_gros": "non", "commentaire": "+80,62 points (+1,17 %). Nasdaq +1,5 % à 23 448,50, Dow +0,4 % à 47 916,42 (Vista, Motley Fool). Rebond mené par les semi-conducteurs. Contrats à terme S&P 500 stables ce matin (Reuters)."},
+      {"label": "Euro Stoxx 50", "niveau": "non confirmé (environ 5 943)", "variation": "−1,1 % selon une seule source", "plus_gros": "non", "commentaire": "5 943 (−1,1 %) selon Trading Economics seul, cohérent avec la clôture de mardi. Stoxx 600 −0,9 % à 629,03, plus bas en trois semaines et 5e baisse d'affilée (Reuters). Luxe −3,1 %, au plus bas en quatre ans. Absent des slides."},
+      {"label": "EUR/USD", "niveau": "non confirmé (1,067 ce matin)", "variation": "non confirmée", "plus_gros": "non", "commentaire": "1,0670 ce matin, stable (Reuters). Dollar index +0,7 % mercredi, à un plus haut en 21 mois (Reuters). Clôture de mercredi non trouvée."},
+      {"label": "Taux US 10 ans", "niveau": "4,90 %", "variation": "+6 pb (mer.)", "plus_gros": "non", "commentaire": "4,895 % (Vista) et 4,899 % (+6 pb, Eurasia Business News), cohérent avec 4,84 % mardi. Reuters donne 4,909 % mais une hausse de seulement 1,6 pb."},
+      {"label": "Brent", "niveau": "86,18 $", "variation": "+3,6 % (mer.)", "plus_gros": "oui", "commentaire": "+3,01 $ (Newsquawk, Eurasia Business News). WTI +2,26 $ à 78,34 $. Baisse surprise des stocks de brut américains et nouvelles attaques de pétroliers. Prix de ce matin divergents selon les sources (environ 86,6 $ ou 88 $)."},
+      {"label": "VIX", "niveau": "non confirmé (23,5 à 23,8)", "variation": "en baisse (−6,4 % à −7,6 % selon les sources)", "plus_gros": "non", "commentaire": "23,48 (−7,56 %) selon Vista, 23,77 (−6,4 %) selon Eurasia Business News. Absent des slides."}
+    ],
+    "titres": [
+      {"titre": "Les puces relancent Wall Street : le S&P 500 gagne 1,2 % à 6 974,08 et le Nasdaq 1,5 %.", "contexte": "Apple et Micron annoncent un accord de 8,5 Md$ pour fabriquer des puces mémoire aux États-Unis, et Pékin rapporte que Donald Trump s'est dit prêt à exporter davantage de puces vers la Chine. Micron +7,9 %, Nvidia +3,4 %.", "effet": "Les paniers tech « worst-of » reprennent un peu de marge par rapport à leurs barrières. La volatilité reste élevée, donc les coupons des nouveaux autocalls et Phoenix sur la tech restent généreux.", "source": "Motley Fool, Vista Partners, Eurasia Business News"},
+      {"titre": "Le Brent bondit de 3,6 % à 86,18 $, après son plus bas depuis août la veille.", "contexte": "Les stocks de brut américains baissent de 2,1 millions de barils alors qu'une hausse était attendue, et les attaques contre des navires se poursuivent près d'Ormuz.", "effet": "Le rebond éloigne les autocalls sur pétrolières de leurs barrières, mais confirme une volatilité très forte sur l'énergie : coupons élevés à l'émission, risque de baisse rapide pour le client.", "source": "Newsquawk, Eurasia Business News, Reuters"},
+      {"titre": "L'Europe recule pour la 5e séance : le Stoxx 600 perd 0,9 % à 629,03, le luxe tombe au plus bas en quatre ans.", "contexte": "Le PMI composite flash de la zone euro baisse à 51,3 en décembre, la plus faible croissance en six mois. Kering −6,2 %, Stellantis −9 %. La BCE et la Banque d'Angleterre devraient relever leurs taux de 25 pb aujourd'hui.", "effet": "Croissance faible et taux en hausse : les produits à capital protégé en euros gagnent en attrait, alors que les autocalls sur le luxe ou l'automobile européens s'approchent de leurs barrières.", "source": "Reuters (AOL), Motley Fool"}
+    ],
+    "geopolitique": "Le conflit entre les États-Unis et l'Iran se durcit autour d'Ormuz. Un général de l'armée iranienne menace d'une « opération préventive » contre les navires américains si le blocus continue, et un deuxième méthanier qatari a été endommagé près du détroit (Newsquawk, Energy Connects). Les Gardiens de la révolution disent que quatre pétroliers sont en feu dans le détroit, ce qui n'est pas confirmé de façon indépendante. Côté Chine, Pékin dit que Donald Trump et Xi Jinping sont d'accord pour coopérer sur les puces, sans détails.",
+    "rendez_vous": "Aujourd'hui : Banque d'Angleterre (hausse de 25 pb à 4,25 % attendue, vote serré possible après une inflation britannique de novembre à 3,6 %, sous les attentes), BCE (hausse de 25 pb à 2,75 % attendue), banque centrale de Taïwan, résultats de Micron après la clôture américaine. Cette nuit : inflation japonaise. Vendredi : Banque du Japon (hausse à 1,50 % attendue, plus haut en 31 ans).",
+    "heure_impact": "13 h (heure de Paris), Banque d'Angleterre : une hausse décidée de justesse ou un statu quo ferait bouger la livre et les taux britanniques. 14 h 15, BCE, puis conférence de presse à 14 h 45 : le ton sur 2027 compte plus que la hausse, déjà attendue ; un discours ferme soutiendrait l'euro face au dollar. Après la clôture américaine, Micron : les options anticipent un mouvement d'environ 8 % dans un sens ou dans l'autre, test pour le rebond des puces. 0 h 30, inflation japonaise avant la Banque du Japon.",
+    "pitch": [
+      {"etape": "The market this morning (15 s)", "en": "Asia is higher this morning, led by Japan and Korea after the chip rally on Wall Street. US futures are flat, and everyone waits for two central banks today.", "fr": "L'Asie monte ce matin, menée par le Japon et la Corée après le rebond des puces à Wall Street. Les contrats à terme américains sont stables, et tout le monde attend deux banques centrales aujourd'hui."},
+      {"etape": "The two key moves (30 s)", "en": "Yesterday Brent jumped 3.6 % to 86.18 dollars, the day after a four-month low. On Wall Street the S&P 500 gained 1.2 % to 6,974 and the Nasdaq 1.5 %, while Europe fell for a fifth day, with the Stoxx 600 down 0.9 %.", "fr": "Hier, le Brent a bondi de 3,6 % à 86,18 dollars, au lendemain d'un plus bas en quatre mois. À Wall Street, le S&P 500 a gagné 1,2 % à 6 974 points et le Nasdaq 1,5 %, alors que l'Europe a reculé pour la cinquième séance, avec un Stoxx 600 en baisse de 0,9 %."},
+      {"etape": "Why (20 s)", "en": "Chips rallied on an 8.5 billion dollar deal between Apple and Micron and on reports that the US will export more chips to China. Oil rose on a surprise drop in US stocks and new tanker attacks near Hormuz. In Europe, the flash PMI fell to a six-month low.", "fr": "Les puces ont rebondi grâce à un accord de 8,5 milliards de dollars entre Apple et Micron et à des informations selon lesquelles les États-Unis exporteront davantage de puces vers la Chine. Le pétrole a monté sur une baisse surprise des stocks américains et de nouvelles attaques de pétroliers près d'Ormuz. En Europe, le PMI flash est tombé à son plus bas en six mois."},
+      {"etape": "What it changes (15 s)", "en": "Rates are rising in Europe while growth slows: capital protected notes in euros look more attractive. Clients on European luxury or car makers should watch their barriers.", "fr": "Les taux montent en Europe alors que la croissance ralentit : les produits à capital protégé en euros deviennent plus attractifs. Les clients sur le luxe ou l'automobile européens doivent surveiller leurs barrières."},
+      {"etape": "What we watch today (10 s)", "en": "The Bank of England at 1 pm, the ECB at 2:15 pm, and Micron results tonight.", "fr": "La Banque d'Angleterre à 13 h, la BCE à 14 h 15, et les résultats de Micron ce soir."}
+    ],
+    "a_verifier": "Euro Stoxx 50 : 5 943 (−1,1 %) selon une seule source (Trading Economics) ; absent des slides, remplacé par le Stoxx 600. EUR/USD : clôture de mercredi non trouvée, 1,0670 ce matin selon Reuters ; absent des slides. VIX : 23,48 (−7,6 %) selon Vista ou 23,77 (−6,4 %) selon Eurasia Business News ; absent des slides. Taux US 10 ans : +6 pb selon Eurasia et Vista, +1,6 pb selon Reuters. Brent ce matin : environ 86,6 $ (Reuters) ou 88 $ (investingLive) ; pas de chiffre sur les slides. AMD : +9,3 % (Motley Fool) ou environ +5 % (Vista) ; non cité. Inflation britannique de novembre (3,6 %) : une source secondaire, confirmée seulement en direction par Reuters (« sous les estimations »). Ventes au détail américaines de novembre : « stables » selon Vista et Eurasia, chiffre exact non trouvé. Heure de la BCE (14 h 15) et de la BoE (13 h) tirées d'investingLive.",
+    "sources": [
+      "Vista Partners, séance du 16 décembre : vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/",
+      "Motley Fool, séance du 16 décembre : fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes",
+      "Eurasia Business News, clôture du 16 décembre : eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
+      "Newsquawk, pétrole du 16 décembre : newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-226-higher-at-usd-7834bbl-brent-g7-settles-usd-301-higher-at-usd-8618bbl",
+      "Reuters (AOL), clôture européenne du 16 décembre : aol.com/articles/european-shares-three-week-low-101858000.html",
+      "Trading Economics, Euro Stoxx 50 du 16 décembre : tradingeconomics.com/euro-area/stock-market/news/610337",
+      "Reuters (Free Malaysia Today), Asie du 17 décembre : freemalaysiatoday.com/category/business/2026/12/17/asian-stocks-rise-as-wall-street-rally-lifts-regional-markets",
+      "investingLive, Asie-Pacifique du 17 décembre : investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "SquawkNews, fil du 16 décembre (inflation britannique) : squawknews.com/brief/livecast/2026-12-16"
+    ]
+  },
+  "slides": {
+    "cover": {"kicker": "Brent · mercredi", "figure": "+3,6 %", "title": "Pétrole et puces", "subtitle": "Wall Street rebondit, l'Europe recule."},
+    "pages": [
+      {"kicker": "Ce matin", "title": "L'Asie monte", "title_size": 112, "gap": 72, "blocks": [
+        {"type": "rows", "rows": [
+          {"label": "Japon", "dir": "up", "value": "En hausse"},
+          {"label": "Corée", "dir": "up", "value": "En hausse"},
+          {"label": "Futures US", "dir": "flat", "value": "Stables"}]},
+        {"type": "note", "text": "BoE à 13 h · BCE à 14 h 15"}]},
+      {"kicker": "Clôtures de mercredi", "title": "Les 6 chiffres", "gap": 52, "blocks": [
+        {"type": "table6", "rows": [
+          {"label": "S&P 500", "level": "6 974", "change": "+1,2 %", "dir": "up"},
+          {"label": "Euro Stoxx 50", "level": "n. c.", "change": "n. c.", "dir": "flat"},
+          {"label": "EUR/USD", "level": "n. c.", "change": "n. c.", "dir": "flat"},
+          {"label": "Taux US 10 ans", "level": "4,90 %", "change": "+6 pb", "dir": "up"},
+          {"label": "Brent", "level": "86,18 $", "change": "+3,6 %", "dir": "up", "highlight": true},
+          {"label": "VIX", "level": "n. c.", "change": "n. c.", "dir": "flat"}]},
+        {"type": "note", "text": "n. c. : non confirmé"}]},
+      {"kicker": "Le mouvement du jour", "title": "Le pétrole bondit", "title_size": 100, "gap": 48, "blocks": [
+        {"type": "figure", "value": "+3,6 %", "dir": "up", "subtitle": "Brent, après un plus bas en 4 mois"},
+        {"type": "range", "dir": "up", "unit": "$", "points": [
+          {"label": "Mardi", "value": 83.17, "display": "83,17 $", "role": "before"},
+          {"label": "Mercredi", "value": 86.18, "display": "86,18 $", "role": "main"}]}]},
+      {"kicker": "Les actions", "title": "Deux vitesses", "title_size": 112, "gap": 64, "blocks": [
+        {"type": "bars", "bars": [
+          {"label": "Nasdaq", "pct": 1.5},
+          {"label": "S&P 500", "pct": 1.2},
+          {"label": "Stoxx 600", "pct": -0.9}]},
+        {"type": "note", "text": "Luxe européen : plus bas en 4 ans"}]},
+      {"kicker": "Pourquoi Wall Street monte", "title": "Les puces", "title_size": 120, "gap": 64, "blocks": [
+        {"type": "metrics", "metrics": [
+          {"small": "Mercredi", "label": "Micron", "value": "+7,9 %", "tone": "up"},
+          {"small": "Mercredi", "label": "Nvidia", "value": "+3,4 %", "tone": "up"}]},
+        {"type": "box", "style": "dark", "label": "Accord", "text": "Apple et Micron : 8,5 Md$"}]},
+      {"kicker": "Pourquoi le pétrole monte", "title": "Ormuz", "title_size": 120, "gap": 72, "block_gap": 64, "blocks": [
+        {"type": "figure", "value": "−2,1 M", "dir": "neutral", "subtitle": "Barils de brut en stock aux États-Unis"},
+        {"type": "box", "style": "alert", "label": "Et", "text": "Nouvelles attaques de navires"}]},
+      {"kicker": "Ce que ça change", "title": "Capital protégé", "title_size": 104, "gap": 64, "blocks": [
+        {"type": "steps", "steps": ["Croissance européenne faible", "Banques centrales qui montent", "Capital protégé plus attractif"]}]},
+      {"kicker": "Aujourd'hui", "title": "À surveiller", "title_size": 104, "gap": 72, "blocks": [
+        {"type": "agenda", "rows": [
+          {"time": "13 h", "label": "Banque d'Angleterre"},
+          {"time": "14 h 15", "label": "BCE"},
+          {"time": "Soir", "label": "Résultats de Micron"}]},
+        {"type": "note", "text": "Heures de Paris · BoJ vendredi"}]}
+    ],
+    "outro": {"sources": "Reuters, Newsquawk, Vista, Motley Fool"}
+  },
+  "post": {
+    "hook": "Le pétrole et les puces mènent la danse : le Brent bondit de 3,6 % mercredi et Wall Street rebondit, pendant que l'Europe recule pour la cinquième séance. BCE et Banque d'Angleterre aujourd'hui.",
+    "jour_cloture": "mercredi",
+    "rendez_vous_court": "13 h : Banque d'Angleterre. 14 h 15 : BCE, conférence de presse à 14 h 45. Après la clôture américaine : résultats de Micron. Vendredi : Banque du Japon.",
+    "hashtags": "#bourse #marchésfinanciers #BCE #finance #macro"
+  }
+}
