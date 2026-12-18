@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-18",
+ "carnet": {
+  "date_label": "Dec 18, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 196,60",
+    "variation": "+3,2 % (jeu.)",
+    "plus_gros": "oui",
+    "commentaire": "+222,52 points (+3,19 %), concordant sur quatre sources. Nasdaq +4,14 % à 24 420,18, Dow +2,21 % à 48 973,79. Tous les secteurs du S&P 500 en hausse. Deuxième meilleure séance de 2026 selon Company Chronicle. Ce matin, contrats à terme S&P 500 −0,5 % et Nasdaq 100 −1 % (Bloomberg ; −0,9 % selon Reuters)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 051,28",
+    "variation": "+1,7 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "+1,72 % (dpa-AFX via ad-hoc-news, confirmé en pourcentage par SquawkNews). DAX +1,42 %, CAC 40 +0,77 %, FTSE 100 +0,95 % (SquawkNews). Rebond tiré par la tech, la BCE sans effet net sur le marché. Contrats à terme Euro Stoxx 50 −0,1 % ce matin (Bloomberg)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (environ 1,07)",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Environ 1,07 jeudi selon AP, contre plus de 1,16 en début d'année. Plus bas depuis mars 2025 cette semaine (ZeroHedge). Clôture précise non trouvée."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,97 %",
+    "variation": "+8 pb (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "4,971 % (+7,6 pb) selon Vista, environ 4,97 % contre 4,89 % selon Company Chronicle, environ 4,98 % (+8 pb) selon BBN Times. Environ 4,99 % ce matin (Bloomberg)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "89,66 $",
+    "variation": "+4,0 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Clôture à +3,48 $ (+4,04 %), WTI +4,05 % à 81,51 $ (Reuters). Au moins huit pétroliers frappés en 24 heures. Environ 89,57 $ ce matin, quasi stable (Reuters). Hausse de près de 6 % sur la semaine."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé (environ 20,4)",
+    "variation": "en forte baisse (−12 % à −14 % selon les sources)",
+    "plus_gros": "non",
+    "commentaire": "20,38 (−14,26 %) selon Company Chronicle et Vista, environ 20,8 (−12 %) selon BBN Times. Absent des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Les puces propulsent Wall Street : le S&P 500 bondit de 3,2 % à 7 196,60, le Nasdaq de 4,1 % et Nvidia de 11,75 %.",
+    "contexte": "Donald Trump s'est dit ouvert à la vente de puces d'IA moins avancées à la Chine, et les inscriptions au chômage sont plus basses que prévu. Mais Micron recule de 4 à 6 % après la clôture malgré des résultats records, et les contrats à terme sur le Nasdaq perdent environ 1 % ce matin.",
+    "effet": "Les paniers tech « worst-of » s'éloignent de leurs barrières. La volatilité baisse, donc les coupons des nouveaux autocalls et Phoenix sont un peu moins généreux.",
+    "source": "Motley Fool, Company Chronicle, Vista Partners, BBN Times, Proactive Investors (Yahoo)"
+   },
+   {
+    "titre": "Le Brent grimpe de 4 % à 89,66 $ après des attaques contre au moins huit pétroliers en 24 heures.",
+    "contexte": "Selon Reuters, c'est le plus grand nombre d'attaques en un jour depuis le début de la guerre en février, près de Fujairah et de Bassora. Téhéran dit échanger des messages avec Washington, sans vraie négociation.",
+    "effet": "Les autocalls sur pétrolières s'éloignent de leurs barrières, mais l'énergie reste très volatile. Un pétrole cher entretient l'inflation et les taux hauts.",
+    "source": "Reuters (AsiaOne), GlobalEye24"
+   },
+   {
+    "titre": "La BCE relève son taux de dépôt de 25 pb à 2,75 %, la Banque d'Angleterre maintient le sien à 4 % par 5 voix contre 4.",
+    "contexte": "Troisième hausse de l'année pour la BCE, qui voit l'inflation à 3,1 % en 2027. La Banque d'Angleterre évoque une hausse en février. Ce matin, la Banque du Japon relève son taux à 1,5 %, plus haut depuis 1995.",
+    "effet": "Des taux en euros plus hauts rendent les produits à capital protégé en euros plus attractifs. Les produits en dollars gardent un risque de change pour un client en euros.",
+    "source": "AP, ZeroHedge, The Independent (Yahoo), NewsHub, Reuters, Bloomberg"
+   }
+  ],
+  "geopolitique": "Les attaques en mer s'intensifient : au moins huit pétroliers frappés en 24 heures selon Reuters ; les Gardiens de la révolution disent que quatre brûlent dans le détroit d'Ormuz, ce qui n'est pas vérifié. Côté puces, Howard Lutnick menace Nvidia de lourdes pénalités s'il n'a pas vérifié ses clients ; l'action recule d'environ 3 % hors séance (Bloomberg).",
+  "rendez_vous": "Aujourd'hui : « quatre sorcières », échéance trimestrielle des options et contrats à terme sur indices et actions aux États-Unis, avec des volumes attendus très élevés à la clôture. Confiance des consommateurs de l'université du Michigan (version finale de décembre). Résultats de Darden et Carnival. Rebalancement trimestriel du S&P 500 et du Nasdaq 100, effectif lundi avant l'ouverture : Anthropic, General Motors, Hilton, Kimberly-Clark et Medline entrent dans le Nasdaq 100, CoreWeave en sort. Banque du Japon : hausse à 1,5 % ce matin, deux membres opposés ; on attend les commentaires de Kazuo Ueda sur 2027.",
+  "heure_impact": "16 h (heure de Paris), confiance du Michigan : les anticipations d'inflation comptent, une hausse renforcerait l'idée de nouvelles hausses de la Fed. 22 h, clôture américaine et « quatre sorcières » : forts volumes et mouvements possibles en fin de séance, à prendre en compte pour les constatations de produits structurés indexés sur le S&P 500 ce jour-là. Toute la journée : réaction des puces aux résultats de Micron et à l'avertissement de Lutnick sur Nvidia, et prix du pétrole selon les attaques en mer.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "After a huge rally, futures are giving some back. Nasdaq futures are down about 1 % on Micron and Nvidia news, Asia is higher, and the Bank of Japan just raised rates to 1.5 %, the highest since 1995.",
+    "fr": "Après un très fort rebond, les contrats à terme rendent une partie des gains. Ceux du Nasdaq perdent environ 1 % après les nouvelles de Micron et de Nvidia, l'Asie monte, et la Banque du Japon vient de relever son taux à 1,5 %, plus haut depuis 1995."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the S&P 500 jumped 3.2 % to 7,197 and the Nasdaq 4.1 %, with Nvidia up almost 12 %. Brent rose 4 % to 89.66 dollars, and the Euro Stoxx 50 gained 1.7 %.",
+    "fr": "Hier, le S&P 500 a bondi de 3,2 % à 7 197 points et le Nasdaq de 4,1 %, avec Nvidia en hausse de près de 12 %. Le Brent a pris 4 % à 89,66 dollars, et l'Euro Stoxx 50 a gagné 1,7 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Chips rallied after President Trump said he was open to selling less advanced AI chips to China. Oil jumped after attacks on at least eight tankers in the Gulf in 24 hours. The ECB raised rates to 2.75 %, while the Bank of England held at 4 % in a 5 to 4 vote.",
+    "fr": "Les puces ont flambé après que Donald Trump s'est dit ouvert à la vente de puces d'IA moins avancées à la Chine. Le pétrole a bondi après des attaques contre au moins huit pétroliers dans le Golfe en 24 heures. La BCE a relevé son taux à 2,75 %, la Banque d'Angleterre l'a maintenu à 4 % par 5 voix contre 4."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Tech baskets move away from their barriers, but lower volatility means slightly lower coupons on new autocalls. Higher euro rates keep capital protected notes attractive.",
+    "fr": "Les paniers tech s'éloignent de leurs barrières, mais une volatilité plus basse veut dire des coupons un peu moins élevés sur les nouveaux autocalls. Des taux en euros plus hauts gardent les produits à capital protégé attractifs."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "Michigan consumer confidence at 4 pm, then triple witching into the US close at 10 pm.",
+    "fr": "La confiance des consommateurs du Michigan à 16 h, puis l'échéance des « quatre sorcières » jusqu'à la clôture américaine à 22 h."
+   }
+  ],
+  "a_verifier": "EUR/USD : clôture de jeudi non trouvée, environ 1,07 selon AP ; absent des slides. VIX : 20,38 (−14,3 %) selon Company Chronicle et Vista, environ 20,8 (−12 %) selon BBN Times ; absent des slides. Euro Stoxx 50 : niveau 6 051,28 d'une seule source (dpa-AFX via ad-hoc-news), pourcentage confirmé par SquawkNews. Brent : clôture Reuters à 89,66 $ (+4,04 %) ; des relevés pris avant la clôture donnaient 87,51 $ (+1,5 %) ou 89,40 $ (+3,7 %). Taux US 10 ans : +7,6 pb (Vista) ou environ +8 pb (BBN, Company Chronicle). Micron hors séance : −4,4 % (Proactive Investors) ou environ −6 % (FX Leaders, Company Chronicle). Cause du bond de Nvidia : propos de Donald Trump au G20 de Miami (Motley Fool) ou après son dîner avec Xi Jinping (BBN Times) ; non précisé sur les slides. Heure de la conférence de presse de Kazuo Ueda non trouvée. Inflation japonaise de novembre non trouvée.",
+  "sources": [
+   "Company Chronicle, clôture américaine du 17 décembre : thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+   "Vista Partners, séance du 17 décembre : vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/",
+   "BBN Times, S&P 500 et Nvidia : bbntimes.com/financial/s-p-500-rises-to-7-196-60-as-nvidia-jumps-11-on-china-chip-hopes-ahead-of-micron-earnings",
+   "Motley Fool, séance du 17 décembre : fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound",
+   "Reuters (AsiaOne), pétrole du 17 décembre : asiaone.com/money/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns",
+   "Ad-hoc-news (dpa-AFX), Euro Stoxx 50 : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-72-prozent-higher-at-6-051-28-on-thursday/70683504",
+   "SquawkNews, clôtures européennes : squawknews.com/news/1090157-european-markets-close-higher-euro-stoxx-50-1-72-dax-1-42-cac-40-0-77-ftse-100-0-95",
+   "AP (News4Jax), BCE : news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/",
+   "NewsHub, Banque d'Angleterre : newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/",
+   "Proactive Investors (Yahoo), Micron : finance.yahoo.com/technology/articles/micron-shares-fall-despite-earnings-212400328.html",
+   "Bloomberg (Swissinfo), Asie du 18 décembre : swissinfo.ch/eng/asian-stocks-rise,-yen-pares-gain-as-boj-hikes:-markets-wrap/92564074",
+   "Reuters (Lufkin Daily News), Asie du 18 décembre : lufkindailynews.com/news_reuters/business/asian-stocks-gain-after-us-tech-rally-yen-frail-as-boj-hikes/article_adff8876-0d9a-580c-bee9-387d2180eae0.html",
+   "TradingKey (HK MoneyClub), semaine du 14 décembre : hkmoneyclub.com/en/2026/12/13/the-week-ahead-us-november-ppi-and-retail-sales-due-back-to-back-micron-and-oracle-earnings-and-triple-witching-to-hit/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "S&P 500 · jeudi",
+   "figure": "+3,2 %",
+   "title": "Les puces s'envolent",
+   "subtitle": "Wall Street, le pétrole et l'Europe montent ensemble."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Ressac",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "up",
+        "value": "+1,2 %"
+       },
+       {
+        "label": "Futures Nasdaq",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Pétrole",
+        "dir": "flat",
+        "value": "Stable"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Banque du Japon : 1,5 %, plus haut depuis 1995"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de jeudi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 197",
+        "change": "+3,2 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 051",
+        "change": "+1,7 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,97 %",
+        "change": "+8 pb",
+        "dir": "up"
+       },
+       {
+        "label": "Brent",
+        "level": "89,66 $",
+        "change": "+4,0 %",
+        "dir": "up"
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Wall Street bondit",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+3,2 %",
+      "dir": "up",
+      "subtitle": "S&P 500, tous secteurs en hausse"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "",
+      "points": [
+       {
+        "label": "Mercredi",
+        "value": 6974.08,
+        "display": "6 974",
+        "role": "before"
+       },
+       {
+        "label": "Jeudi",
+        "value": 7196.6,
+        "display": "7 197",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tout monte",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 4.1
+       },
+       {
+        "label": "S&P 500",
+        "pct": 3.2
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 1.7
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Nvidia : +11,8 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street monte",
+    "title": "Les puces",
+    "title_size": 120,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Jeudi",
+        "label": "Nvidia",
+        "value": "+11,8 %",
+        "tone": "up"
+       },
+       {
+        "small": "Jeudi",
+        "label": "Micron",
+        "value": "+7,2 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Signal",
+      "text": "Trump ouvert aux ventes de puces à la Chine"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole monte",
+    "title": "Pétroliers visés",
+    "title_size": 100,
+    "gap": 64,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "8",
+      "dir": "neutral",
+      "subtitle": "Pétroliers frappés en 24 heures, au moins"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Brent",
+      "text": "+4,0 % à 89,66 $"
+     }
+    ]
+   },
+   {
+    "kicker": "Banques centrales",
+    "title": "Divergence",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Hausse de 25 pb",
+        "label": "BCE",
+        "value": "2,75 %",
+        "tone": "up"
+       },
+       {
+        "small": "Statu quo, 5 voix contre 4",
+        "label": "Banque d'Angleterre",
+        "value": "4 %",
+        "tone": "neutral"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Ce matin",
+      "text": "Banque du Japon : 1,5 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons en baisse",
+    "title_size": 100,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Rebond des actions",
+       "Volatilité en repli",
+       "Coupons d'autocalls un peu moins hauts"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "16 h",
+        "label": "Confiance du Michigan"
+       },
+       {
+        "time": "22 h",
+        "label": "Quatre sorcières à la clôture US"
+       },
+       {
+        "time": "Lundi",
+        "label": "Rebalancement du Nasdaq 100"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, AP, Bloomberg, Motley Fool, Vista"
+  }
+ },
+ "post": {
+  "hook": "Les puces s'envolent : le S&P 500 bondit de 3,2 % jeudi, porté par Nvidia, et le Brent prend 4 % après de nouvelles attaques de pétroliers. Ce matin, les contrats à terme reculent et la Banque du Japon relève son taux.",
+  "jour_cloture": "jeudi",
+  "rendez_vous_court": "16 h : confiance des consommateurs du Michigan. 22 h : clôture américaine et échéance des « quatre sorcières ». Lundi : rebalancement du S&P 500 et du Nasdaq 100.",
+  "hashtags": "#bourse #marchésfinanciers #semiconducteurs #finance #macro"
+ }
+}
