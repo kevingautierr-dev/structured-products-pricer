@@ -1,0 +1,13 @@
+TROIS TITRES ÉCONOMIQUES
+
+1. Wall Street enchaîne une troisième séance de hausse : le S&P 500 gagne 1,5 % à 7 301,33 et 3,3 % sur la semaine, le Nasdaq 1,9 %. Hausse générale le jour d'une échéance record des options. Micron recule de 6,2 % malgré un trimestre record, sur des prévisions jugées décevantes ; Nvidia gagne 2,5 %.
+Effet pour un client ou un produit structuré : Les paniers tech « worst-of » s'éloignent de leurs barrières, et les autocalls proches d'une constatation ont plus de chances d'être remboursés. Avec une volatilité en repli, les coupons des nouveaux autocalls et Phoenix baissent un peu.
+
+2. Le taux américain à 10 ans finit la semaine à 4,98 % (+10 pb) et le dollar aligne une huitième hausse hebdomadaire. Les marchés prêtent 83 % de chances à une hausse de la Fed le 27 janvier. L'euro est tombé vers 1,065, plus bas depuis mars 2025, malgré la hausse de taux de la BCE jeudi.
+Effet pour un client ou un produit structuré : Des taux longs proches de 5 % rendent attractifs les reverse convertibles et les produits à capital protégé en dollars. Un client en euros profite pour l'instant de la hausse du dollar, mais le risque de change joue dans les deux sens.
+
+3. Anthropic entre aujourd'hui dans le Nasdaq 100, après un bond de 12,8 % vendredi à un record de 155,07 $. Le rebalancement trimestriel du S&P 500 et du Nasdaq 100 prend effet avant l'ouverture ; Anthropic a été l'action la plus échangée vendredi.
+Effet pour un client ou un produit structuré : Pas d'effet sur les barrières des produits indexés sur le Nasdaq 100 : l'indice change de composition, pas de niveau. Il compte désormais un titre très volatil de plus.
+
+GÉOPOLITIQUE
+L'Iran étend ses attaques contre les pétroliers aux transferts de navire à navire hors du Golfe, et les Houthis ont visé une jetée à Jizan, en Arabie saoudite, près d'une raffinerie. Les États-Unis maintiennent leur blocus des ports iraniens. Le Brent a pris 49 % depuis janvier. Côté puces, le Sénat américain a adopté dimanche un texte limitant les exportations de puces d'IA vers la Chine.

@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-21",
+ "carnet": {
+  "date_label": "Dec 21, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 301,33",
+    "variation": "+1,5 % (ven.)",
+    "plus_gros": "oui",
+    "commentaire": "+104,73 points (+1,46 %), troisième séance de hausse et meilleure série de trois séances depuis avril 2025 (AP). +3,3 % sur la semaine. Nasdaq +1,92 % à 24 888,18, Dow +1,23 % à 49 574,63. Tous les secteurs en hausse. Contrats à terme quasi stables ce matin (+0,1 % selon Saxo)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 120,59",
+    "variation": "+1,15 % (ven.)",
+    "plus_gros": "non",
+    "commentaire": "+69,31 points, jour de la grande échéance trimestrielle des dérivés (dpa-AFX, confirmé par Saxo). +0,8 % sur la semaine. Les 19 secteurs du Stoxx 600 en hausse, pétrolières en tête."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (environ 1,065 à 1,067)",
+    "variation": "en baisse, non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Environ 1,0650 vendredi soir, plus bas depuis mars 2025 (FXStreet) ; 1,0667 (−0,5 %) selon Trading Economics. 1,0683 ce matin (AP). Le dollar signe sa huitième hausse hebdomadaire d'affilée (Saxo)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "4,98 %",
+    "variation": "quasi stable (ven.), +10 pb sur la semaine",
+    "plus_gros": "non",
+    "commentaire": "4,98 % selon le Trésor (via Company Chronicle) et The Closing Print ; variation du jour en désaccord (+1 pb ou −1 pb). Taux à 2 ans à 4,81 %. Les marchés prêtent 83 % de chances à une hausse de la Fed le 27 janvier (PiQ)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,02 $",
+    "variation": "+0,4 % (ven.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, +0,36 $ (Times Brasil, Trading Economics, Saxo). +6,2 % sur la semaine. Environ 90,5 $ ce matin (+0,6 %, AP et Nation Thailand) après de nouvelles attaques de pétroliers."
+   },
+   {
+    "label": "VIX",
+    "niveau": "non confirmé (environ 17,2 à 17,4)",
+    "variation": "en forte baisse (−14 % à −16 % selon les sources)",
+    "plus_gros": "non",
+    "commentaire": "17,39 (−14,3 %) selon The Closing Print, 17,21 (−15,6 %) selon Meta Trading Club. Absent des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Wall Street enchaîne une troisième séance de hausse : le S&P 500 gagne 1,5 % à 7 301,33 et 3,3 % sur la semaine, le Nasdaq 1,9 %.",
+    "contexte": "Hausse générale le jour d'une échéance record des options. Micron recule de 6,2 % malgré un trimestre record, sur des prévisions jugées décevantes ; Nvidia gagne 2,5 %.",
+    "effet": "Les paniers tech « worst-of » s'éloignent de leurs barrières, et les autocalls proches d'une constatation ont plus de chances d'être remboursés. Avec une volatilité en repli, les coupons des nouveaux autocalls et Phoenix baissent un peu.",
+    "source": "AP, Company Chronicle, The Closing Print, Meta Trading Club"
+   },
+   {
+    "titre": "Le taux américain à 10 ans finit la semaine à 4,98 % (+10 pb) et le dollar aligne une huitième hausse hebdomadaire.",
+    "contexte": "Les marchés prêtent 83 % de chances à une hausse de la Fed le 27 janvier. L'euro est tombé vers 1,065, plus bas depuis mars 2025, malgré la hausse de taux de la BCE jeudi.",
+    "effet": "Des taux longs proches de 5 % rendent attractifs les reverse convertibles et les produits à capital protégé en dollars. Un client en euros profite pour l'instant de la hausse du dollar, mais le risque de change joue dans les deux sens.",
+    "source": "Saxo, PiQ, FXStreet, Company Chronicle"
+   },
+   {
+    "titre": "Anthropic entre aujourd'hui dans le Nasdaq 100, après un bond de 12,8 % vendredi à un record de 155,07 $.",
+    "contexte": "Le rebalancement trimestriel du S&P 500 et du Nasdaq 100 prend effet avant l'ouverture ; Anthropic a été l'action la plus échangée vendredi.",
+    "effet": "Pas d'effet sur les barrières des produits indexés sur le Nasdaq 100 : l'indice change de composition, pas de niveau. Il compte désormais un titre très volatil de plus.",
+    "source": "The Closing Print, Saxo"
+   }
+  ],
+  "geopolitique": "L'Iran étend ses attaques contre les pétroliers aux transferts de navire à navire hors du Golfe, et les Houthis ont visé une jetée à Jizan, en Arabie saoudite, près d'une raffinerie. Les États-Unis maintiennent leur blocus des ports iraniens. Le Brent a pris 49 % depuis janvier. Côté puces, le Sénat américain a adopté dimanche un texte limitant les exportations de puces d'IA vers la Chine.",
+  "rendez_vous": "Aujourd'hui : entrée d'Anthropic dans le Nasdaq 100 (rebalancement effectif avant l'ouverture), taux de référence chinois (LPR) attendus inchangés, confiance des consommateurs de la zone euro (version flash de décembre, −17 attendu), intervention de Philip Lane (BCE). Cette semaine : mardi, procès-verbaux de la banque centrale australienne et confiance du Conference Board aux États-Unis ; mercredi, inflation PCE de novembre, PIB américain définitif du troisième trimestre et commandes de biens durables ; jeudi 24, inscriptions au chômage, inflation de Tokyo et clôtures anticipées ; vendredi 25, marchés fermés.",
+  "heure_impact": "15 h 30 (heure de Paris), ouverture de Wall Street : premier jour d'Anthropic dans le Nasdaq 100, et suite de la réaction des puces à Micron et au texte du Sénat. 16 h, confiance des consommateurs de la zone euro : un nouveau recul pèserait sur l'euro, déjà au plus bas depuis mars 2025. Mercredi 14 h 30, PCE : un chiffre au-dessus de +0,2 % sur un mois pour l'indice sous-jacent conforterait une hausse de la Fed en janvier et pousserait les taux longs vers 5 %.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is following Wall Street higher: Japan is up 1.3 %, Korea 1.8 % and Taiwan almost 3 %. US futures are flat, and oil is edging up after new tanker attacks.",
+    "fr": "L'Asie suit Wall Street : le Japon gagne 1,3 %, la Corée 1,8 % et Taïwan près de 3 %. Les contrats à terme américains sont stables, et le pétrole monte légèrement après de nouvelles attaques de pétroliers."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "On Friday the S&P 500 rose 1.5 % to 7,301, its third gain in a row and its best three-day run since April 2025. The Nasdaq added 1.9 % and the Euro Stoxx 50 1.15 %. Brent ended the week up 6 % at 90 dollars.",
+    "fr": "Vendredi, le S&P 500 a gagné 1,5 % à 7 301 points, troisième hausse d'affilée et meilleure série de trois séances depuis avril 2025. Le Nasdaq a pris 1,9 % et l'Euro Stoxx 50 1,15 %. Le Brent finit la semaine en hausse de 6 % à 90 dollars."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Buyers came back across every sector on a record options expiry day, even as Micron fell 6 % on a disappointing outlook. Oil is supported by Iran widening its attacks on tankers beyond the Gulf.",
+    "fr": "Les acheteurs sont revenus sur tous les secteurs le jour d'une échéance record des options, malgré la chute de 6 % de Micron sur des prévisions décevantes. Le pétrole est soutenu par l'extension des attaques iraniennes contre les pétroliers hors du Golfe."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Tech baskets move further from their barriers, and lower volatility means slightly lower coupons on new autocalls. With the 10-year near 5 %, dollar products stay attractive, with currency risk for euro clients.",
+    "fr": "Les paniers tech s'éloignent de leurs barrières, et une volatilité plus basse veut dire des coupons un peu moins élevés sur les nouveaux autocalls. Avec un 10 ans proche de 5 %, les produits en dollars restent attractifs, avec un risque de change pour les clients en euros."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "Anthropic's first day in the Nasdaq 100 at 3:30 pm, euro area consumer confidence at 4 pm, and US PCE inflation on Wednesday.",
+    "fr": "Le premier jour d'Anthropic dans le Nasdaq 100 à 15 h 30, la confiance des consommateurs de la zone euro à 16 h, et l'inflation PCE américaine mercredi."
+   }
+  ],
+  "a_verifier": "EUR/USD : clôture de vendredi non trouvée, environ 1,0650 (FXStreet) ou 1,0667 (Trading Economics) ; absent des slides. VIX : 17,39 (−14,3 %) selon The Closing Print, 17,21 (−15,6 %) selon Meta Trading Club ; absent des slides. Taux US 10 ans : niveau 4,98 % confirmé, variation du jour en désaccord (+1 pb ou −1 pb) ; variation absente des slides. Brent : le contrat de février clôture à 90,02 $, celui de mars à 87,80 $ (Newsquawk) ; les slides donnent le contrat de février. Micron : −6,2 % selon AP et Company Chronicle, environ −8 % selon Saxo. Anthropic : +12,8 % selon The Closing Print, environ +13 % selon Saxo. Probabilité de hausse de la Fed (83 %) d'une seule source (PiQ). Inflation PCE sous-jacente sur un an attendue à 3,3 % (FXStreet) ou 3,4 % (PiQ). Heures du LPR chinois, de l'intervention de Philip Lane et du Conference Board non confirmées.",
+  "sources": [
+   "AP (ClickOnDetroit), Asie du 21 décembre : clickondetroit.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/",
+   "Company Chronicle, clôture américaine du 18 décembre : thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+   "The Closing Print, bilan du 18 décembre : theclosingprint.net/2026/12/post-market-summary-2026-12-18/",
+   "dpa-AFX (ad-hoc-news), clôture de l'Euro Stoxx 50 du 18 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-1-15-prozent-fester-am-verfallstag/70687181",
+   "Saxo, Asia Market Quick Take du 21 décembre : home.saxo/en-ch/content/articles/macro/asia-market-quick-take-21-december-2026-21122026",
+   "Times Brasil, pétrole du 18 décembre : timesbrasil.com.br/mundo/petroleo/petroleo-fecha-sem-direcao-definida-mas-brent-acumula-alta-de-6-na-semana-diante-de-tensoes-no-oriente-medio/",
+   "Nation Thailand, pétrole du 21 décembre : nationthailand.com/news/world/40074861",
+   "FXStreet, euro du 18 décembre : fxstreet.com/news/euro-keeps-its-gain-from-the-ecb-rate-rise-for-a-single-day-202612182219",
+   "PiQ, probabilité de hausse de la Fed : piqmarkets.com/story/asian-shares-rise-markets-price-83-chance-of-january-fed-hike",
+   "Newsquawk, semaine du 21 au 24 décembre : newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "S&P 500 · vendredi",
+   "figure": "+1,5 %",
+   "title": "Trois de suite",
+   "subtitle": "Meilleure série de trois séances depuis avril 2025."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "L'Asie suit",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "up",
+        "value": "+1,3 %"
+       },
+       {
+        "label": "Corée",
+        "dir": "up",
+        "value": "+1,8 %"
+       },
+       {
+        "label": "Taïwan",
+        "dir": "up",
+        "value": "+2,9 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Contrats à terme US stables"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de vendredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 301",
+        "change": "+1,5 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 121",
+        "change": "+1,15 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "4,98 %",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "90,02 $",
+        "change": "+0,4 %",
+        "dir": "up"
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Wall Street enchaîne",
+    "title_size": 96,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+3,3 %",
+      "dir": "up",
+      "subtitle": "S&P 500 sur la semaine"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "",
+      "points": [
+       {
+        "label": "11 déc.",
+        "value": 7066.17,
+        "display": "7 066",
+        "role": "before"
+       },
+       {
+        "label": "18 déc.",
+        "value": 7301.33,
+        "display": "7 301",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Tout monte",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Nasdaq",
+        "pct": 1.92
+       },
+       {
+        "label": "S&P 500",
+        "pct": 1.46
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 1.15,
+        "display": "+1,15 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Nasdaq : +5,5 % sur la semaine"
+     }
+    ]
+   },
+   {
+    "kicker": "Les puces",
+    "title": "Micron déçoit",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Vendredi",
+        "label": "Micron",
+        "value": "−6,2 %",
+        "tone": "down"
+       },
+       {
+        "small": "Vendredi",
+        "label": "Nvidia",
+        "value": "+2,5 %",
+        "tone": "up"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Cause",
+      "text": "Des prévisions jugées décevantes"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole tient",
+    "title": "Pétroliers visés",
+    "title_size": 100,
+    "gap": 64,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+6,2 %",
+      "dir": "up",
+      "subtitle": "Brent sur la semaine, à 90,02 $"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Iran",
+      "text": "Attaques étendues hors du Golfe"
+     }
+    ]
+   },
+   {
+    "kicker": "Nasdaq 100",
+    "title": "Anthropic entre",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+12,8 %",
+      "dir": "up",
+      "subtitle": "Vendredi, à un record de 155,07 $"
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Aujourd'hui",
+      "text": "Entrée dans l'indice dès l'ouverture"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Barrières plus loin",
+    "title_size": 96,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Trois séances de hausse",
+       "Volatilité en repli",
+       "Coupons d'autocalls moins hauts"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "15 h 30",
+        "label": "Anthropic dans le Nasdaq 100"
+       },
+       {
+        "time": "16 h",
+        "label": "Confiance des ménages (zone euro)"
+       },
+       {
+        "time": "Mer.",
+        "label": "Inflation PCE américaine"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Saxo, dpa-AFX, FXStreet, Closing Print"
+  }
+ },
+ "post": {
+  "hook": "Trois séances de hausse d'affilée : le S&P 500 gagne 1,5 % vendredi et 3,3 % sur la semaine, l'Europe suit et le Brent tient au-dessus de 90 $. Ce matin, l'Asie monte et Anthropic entre dans le Nasdaq 100.",
+  "jour_cloture": "vendredi",
+  "rendez_vous_court": "15 h 30 : Anthropic entre dans le Nasdaq 100. 16 h : confiance des ménages de la zone euro. Mercredi 14 h 30 : inflation PCE.",
+  "hashtags": "#bourse #marchésfinanciers #nasdaq #finance #macro"
+ }
+}
