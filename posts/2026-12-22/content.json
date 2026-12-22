@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-22",
+ "carnet": {
+  "date_label": "Dec 22, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 349,16",
+    "variation": "+0,66 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "+47,83 points, quatrième séance de hausse d'affilée, la plus longue série depuis début octobre (AP, Company Chronicle, Saxo). Encore 6 % sous le record du 6 octobre. Nasdaq +0,52 % à 25 017,28, Dow +0,45 % à 49 799,83. Contrats à terme du Nasdaq −0,1 % ce matin."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 160,26",
+    "variation": "+0,65 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "+39,67 points (dpa-AFX via ad-hoc-news, seule source). Troisième séance de hausse pour le Stoxx 600 (+0,5 %), défense en tête : MTU Aero Engines environ +7 %. Contrats à terme sur l'Euro Stoxx 50 +0,3 % ce matin (Reuters)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (environ 1,069 à 1,070)",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "1,0700 lundi selon Saxo, 1,0691 (−0,17 %) sur un tableau de Rio Times. 1,0705 ce matin (Reuters). Absent des slides."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,02 %",
+    "variation": "+4 pb (lun.)",
+    "plus_gros": "oui",
+    "commentaire": "Repasse au-dessus de 5 %, une première depuis début décembre (Trésor via Company Chronicle, Eurasia Business News, Saxo ; AP donne 5,01 %, +3 pb). Taux à 2 ans à 4,86 % (+5 pb), 30 ans à 5,41 %. Hausse portée par le pétrole et l'attente de nouvelles hausses de la Fed."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,61 $",
+    "variation": "+0,7 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, +0,59 $, quatrième hausse d'affilée et plus haute clôture depuis le 8 décembre (AP, Eurasia Business News, Global Oil Shock). Environ 90,6 $ ce matin, stable."
+   },
+   {
+    "label": "VIX",
+    "niveau": "17,00",
+    "variation": "en légère baisse (−2,2 % selon une seule source)",
+    "plus_gros": "non",
+    "commentaire": "17,00 selon Company Chronicle et Rio Times ; la variation (−2,24 %) ne vient que de Rio Times. Variation absente des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le taux américain à 10 ans repasse au-dessus de 5 % : 5,02 % (+4 pb), et le 2 ans monte à 4,86 %.",
+    "contexte": "Les taux suivent le pétrole et l'idée que la Fed va continuer à monter ses taux, relevés à 4,00-4,25 % en décembre (AP). L'inflation PCE de demain sera le test.",
+    "effet": "Les reverse convertibles et les produits à capital protégé en dollars deviennent plus attractifs. Pour un client en euros, le risque de change reste entier.",
+    "source": "Company Chronicle (Trésor américain), AP, Eurasia Business News, Saxo"
+   },
+   {
+    "titre": "La Chambre des représentants vote à 331 voix contre 0 la loi qui limite les exportations de puces d'IA vers la Chine ; le texte part sur le bureau de Donald Trump.",
+    "contexte": "Le Sénat l'avait adopté dimanche. Le texte pousserait aussi les Pays-Bas et le Japon à durcir leurs contrôles (Reuters). Lundi, les semi-conducteurs ont perdu 0,67 % et AMD 1,5 % ; ce matin, SK Hynix perd plus de 3 % à Séoul.",
+    "effet": "Les paniers « worst-of » sur les puces se rapprochent de leurs barrières ; l'Euro Stoxx 50 est exposé via ASML. À l'émission, la volatilité plus forte permet des coupons plus élevés.",
+    "source": "Eurasia Business News, Company Chronicle, AP, Reuters (Business Recorder)"
+   },
+   {
+    "titre": "Wall Street aligne une quatrième séance de hausse : le S&P 500 gagne 0,66 % à 7 349,16 ; Anthropic recule de 4,2 % à 148,50 $ pour son premier jour dans le Nasdaq 100.",
+    "contexte": "General Motors gagne 7,4 %, meilleure performance du S&P 500 (AP).",
+    "effet": "Les autocalls sur indices américains proches d'une constatation ont plus de chances d'être remboursés. Pas d'effet d'Anthropic sur les barrières du Nasdaq 100, mais un titre très volatil de plus.",
+    "source": "AP, Company Chronicle, Saxo"
+   }
+  ],
+  "geopolitique": "Lundi, un pétrolier a été touché par un projectile au large de Sohar, à Oman (UKMTO), et l'agence iranienne IRNA dit que deux pétroliers ont heurté des mines dans le détroit d'Ormuz. Donald Trump reçoit ce soir le Premier ministre israélien Gadi Eisenkot, avec l'Iran au centre des discussions.",
+  "rendez_vous": "Aujourd'hui : PIB britannique du troisième trimestre (version finale) publié à 8 h ; procès-verbaux de la banque centrale australienne publiés cette nuit (taux maintenu à 4,85 %) ; interventions de Gediminas Simkus et Martins Kazaks (BCE) ; confiance des consommateurs du Conference Board et indice manufacturier de la Fed de Richmond à 16 h ; adjudication d'obligations à 20 ans à 19 h. Demain mercredi à 14 h 30 : inflation PCE de novembre, PIB américain du troisième trimestre (troisième estimation) et commandes de biens durables ; ventes de logements neufs à 16 h. Jeudi 24 : Wall Street ferme à 19 h. Vendredi 25 : marchés fermés.",
+  "heure_impact": "16 h (heure de Paris), confiance du Conference Board : 103,3 le mois dernier, consensus autour de 101,5 à 102 ; un chiffre faible calmerait un peu les taux. Vers 23 h, rencontre Trump-Eisenkot : toute annonce sur l'Iran ferait bouger le pétrole. Mercredi 14 h 30, PCE : le consensus attend +0,2 % sur un mois pour l'indice sous-jacent ; un chiffre plus élevé conforterait une hausse de la Fed en janvier et maintiendrait le 10 ans au-dessus de 5 %.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is lower this morning as the US chip export bill weighs on tech: Korea is falling, with SK Hynix down more than 3 %. European futures are slightly higher and oil is steady near 90 dollars.",
+    "fr": "L'Asie recule ce matin, la loi américaine sur les exportations de puces pesant sur la tech : la Corée baisse, SK Hynix perd plus de 3 %. Les contrats à terme européens montent légèrement et le pétrole est stable près de 90 dollars."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the US 10-year yield rose 4 basis points to 5.02 %, back above 5 % for the first time this month. At the same time the S&P 500 gained 0.66 % to 7,349, its fourth gain in a row, and the Euro Stoxx 50 rose 0.65 %.",
+    "fr": "Hier, le taux américain à 10 ans a pris 4 points de base à 5,02 %, de retour au-dessus de 5 % pour la première fois ce mois-ci. Dans le même temps, le S&P 500 a gagné 0,66 % à 7 349 points, quatrième hausse d'affilée, et l'Euro Stoxx 50 0,65 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Yields are following oil, which rose for a fourth day on new tanker attacks, and investors expect the Fed to keep raising rates. In tech, the House passed the chip export bill 331 to 0, and chip stocks slipped.",
+    "fr": "Les taux suivent le pétrole, en hausse pour la quatrième séance sur de nouvelles attaques de pétroliers, et les investisseurs s'attendent à ce que la Fed continue de monter ses taux. Dans la tech, la Chambre a voté la loi sur les exportations de puces à 331 voix contre 0, et les valeurs des puces ont reculé."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "With the 10-year above 5 %, dollar reverse convertibles and capital protected notes look more attractive, with currency risk for euro clients. Clients in chip baskets should watch their barriers.",
+    "fr": "Avec un 10 ans au-dessus de 5 %, les reverse convertibles et les produits à capital protégé en dollars deviennent plus attractifs, avec un risque de change pour les clients en euros. Les clients exposés aux paniers de semi-conducteurs doivent surveiller leurs barrières."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "US consumer confidence at 4 pm, Trump's meeting with Israel's prime minister tonight, and PCE inflation tomorrow at 2:30 pm.",
+    "fr": "La confiance des consommateurs américains à 16 h, la rencontre entre Donald Trump et le Premier ministre israélien ce soir, et l'inflation PCE demain à 14 h 30."
+   }
+  ],
+  "a_verifier": "EUR/USD : clôture de lundi non confirmée, 1,0700 (Saxo) ou 1,0691 (Rio Times) ; absent des slides. VIX : niveau 17,00 confirmé par deux sources, variation (−2,24 %) d'une seule source ; variation absente des slides. Euro Stoxx 50 : 6 160,26 (+0,65 %) d'une seule source (dpa-AFX via ad-hoc-news), cohérent avec la clôture de vendredi. Taux US 10 ans : 5,02 % (+4 pb) selon le Trésor, 5,01 % (+3 pb) selon AP ; date du dernier passage au-dessus de 5 % : 8 décembre (Eurasia) ou 9 décembre (Saxo). Corée ce matin : Kospi −2 % (Reuters) ou −1,6 % (HDFC Sky) ; Nikkei −0,4 % (Reuters) ou +0,08 % (HDFC Sky) ; chiffres absents des slides. Consensus du Conference Board : 101,5, 101,6 ou 102 selon les sources. PCE sous-jacent sur un an attendu à 3,3 % ou 3,4 %. Mines dans le détroit d'Ormuz : information de l'agence iranienne IRNA, non confirmée par ailleurs. Heure de publication des inscriptions au chômage (mercredi ou jeudi) à confirmer.",
+  "sources": [
+   "Company Chronicle, clôture américaine du 21 décembre : thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026",
+   "AP (WPTF), clôture américaine du 21 décembre : wptf.com/2026/12/21/20158/",
+   "Eurasia Business News, clôture américaine du 21 décembre : eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+   "dpa-AFX (ad-hoc-news), clôture de l'Euro Stoxx 50 du 21 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-monday-0-65-prozent-higher-at-6-160-26/70693497",
+   "Irish Times, Bourses européennes du 21 décembre : irishtimes.com/business/2026/12/21/european-shares-rise-for-third-straight-session-as-recovery-continues/",
+   "Saxo, Asia Market Quick Take du 22 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026",
+   "Reuters (Business Recorder), Asie du 22 décembre : brecorder.com/news/40454756/asian-shares-drift-as-us-chip-curb-sours-ai-mood",
+   "Global Oil Shock, pétrole du 21 décembre : globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/",
+   "Rio Times, briefing du 22 décembre : riotimesonline.com/global-economy-briefing-december-22-2026",
+   "Zerohedge, agenda de la semaine : zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods",
+   "Vanderbilt Report, agenda du 21 au 27 décembre : vanderbiltreport.com/week-ahead-december-21-27-2026/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Taux US 10 ans · lundi",
+   "figure": "5,02 %",
+   "title": "La barre des 5 %",
+   "subtitle": "Le taux américain repasse au-dessus."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Les puces pèsent",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Asie hors Japon",
+        "dir": "down",
+        "value": "−0,8 %"
+       },
+       {
+        "label": "Corée",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Pétrole",
+        "dir": "flat",
+        "value": "Stable"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Contrats à terme européens en hausse"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de lundi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 349",
+        "change": "+0,66 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 160",
+        "change": "+0,65 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,02 %",
+        "change": "+4 pb",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "Brent",
+        "level": "90,61 $",
+        "change": "+0,7 %",
+        "dir": "up"
+       },
+       {
+        "label": "VIX",
+        "level": "17,00",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Retour à 5 %",
+    "title_size": 112,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+4 pb",
+      "dir": "up",
+      "subtitle": "Taux américain à 10 ans"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "",
+      "tick_decimals": 2,
+      "points": [
+       {
+        "label": "Vendredi",
+        "value": 4.98,
+        "display": "4,98 %",
+        "role": "before"
+       },
+       {
+        "label": "Lundi",
+        "value": 5.02,
+        "display": "5,02 %",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Quatre de suite",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "S&P 500",
+        "pct": 0.66,
+        "display": "+0,66 %"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.65,
+        "display": "+0,65 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": 0.52,
+        "display": "+0,52 %"
+       },
+       {
+        "label": "Semi-conducteurs",
+        "pct": -0.67,
+        "display": "−0,67 %"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les puces",
+    "title": "Washington serre",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Chambre",
+        "label": "Vote de la loi",
+        "value": "331-0"
+       },
+       {
+        "small": "Lundi",
+        "label": "AMD",
+        "value": "−1,5 %",
+        "tone": "down"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Cible",
+      "text": "Les puces d'IA vendues à la Chine"
+     }
+    ]
+   },
+   {
+    "kicker": "Nasdaq 100",
+    "title": "Anthropic recule",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−4,2 %",
+      "dir": "down",
+      "subtitle": "Premier jour dans l'indice, à 148,50 $"
+     },
+     {
+      "type": "box",
+      "style": "good",
+      "label": "GM",
+      "text": "+7,4 %, meilleure hausse du S&P 500"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi les taux montent",
+    "title": "Ormuz sous tension",
+    "title_size": 96,
+    "gap": 64,
+    "block_gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "90,61 $",
+      "dir": "up",
+      "subtitle": "Brent, 4e hausse d'affilée"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Lundi",
+      "text": "Un pétrolier touché au large d'Oman"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Le dollar paie",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Taux US au-dessus de 5 %",
+       "Produits en dollars mieux rémunérés",
+       "Risque de change pour l'euro"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "16 h",
+        "label": "Confiance des ménages US"
+       },
+       {
+        "time": "23 h",
+        "label": "Trump reçoit Eisenkot"
+       },
+       {
+        "time": "Mer. 14 h 30",
+        "label": "Inflation PCE américaine"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, Saxo, dpa-AFX, Company Chronicle"
+  }
+ },
+ "post": {
+  "hook": "Le taux américain à 10 ans repasse au-dessus de 5 % (5,02 %, +4 pb), porté par le pétrole et l'attente de nouvelles hausses de la Fed. Wall Street enchaîne pourtant une quatrième hausse, et ce matin les puces pèsent sur l'Asie.",
+  "jour_cloture": "lundi",
+  "rendez_vous_court": "16 h : confiance des ménages américains. Vers 23 h : Donald Trump reçoit Gadi Eisenkot. Mercredi 14 h 30 : inflation PCE.",
+  "hashtags": "#bourse #marchésfinanciers #taux #finance #macro"
+ }
+}
