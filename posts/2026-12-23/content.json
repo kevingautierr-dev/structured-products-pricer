@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-23",
+ "carnet": {
+  "date_label": "Dec 23, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 318,07",
+    "variation": "−0,42 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "−31,09 points, fin d'une série de quatre hausses (CEO Economy, Eurasia Business News, Journal Arta, CBNC). Nasdaq −1,08 % à 24 745,98, Dow −0,04 % à 49 781,23. Contrats à terme du Nasdaq +0,18 % ce matin (piQ, une seule source)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 173,03",
+    "variation": "+0,21 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "+12,77 points (dpa-AFX via ad-hoc-news et finanzen.net). Automobile en tête après l'accord UE-Royaume-Uni évitant des droits de 10 % sur les voitures électriques ; tech en recul, ASML −3,2 %. Reckitt −7,7 % au Royaume-Uni. Contrats à terme européens +0,4 % ce matin (piQ, une seule source)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (environ 1,069 à 1,070)",
+    "variation": "non confirmée",
+    "plus_gros": "non",
+    "commentaire": "Aucune clôture publiée dans les articles lus ; 1,0698 (−0,1 %) sur un bandeau de finanzen.net sans horodatage. Dollar index à 106,16 ce matin, près d'un plus haut de 21 mois (piQ). Absent des slides."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,01 à 5,02 %",
+    "variation": "stable (0 à +0,1 pb)",
+    "plus_gros": "non",
+    "commentaire": "Reste au-dessus de 5 % : 5,02 % inchangé (CEO Economy), 5,011 % (+0,1 pb, Journal Arta), environ 5,01 % (Eurasia, CBNC). Taux à 2 ans environ 4,85 %. Marché à environ 85 % sur une hausse de la Fed le 27 janvier (CME FedWatch via CBNC)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "93,90 $",
+    "variation": "+3,6 % (mar.)",
+    "plus_gros": "oui",
+    "commentaire": "Contrat de février, cinquième hausse d'affilée et plus haute clôture depuis le 2 décembre (Global Oil Shock, Nation Thailand, CBNC). WTI 84,34 $. Environ 93,3 à 93,9 $ ce matin selon les sources."
+   },
+   {
+    "label": "VIX",
+    "niveau": "17,30 à 17,35",
+    "variation": "+1,8 à +2,1 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "17,30 (+1,76 %) selon ad-hoc-news et CBNC, 17,35 (+2,06 %) selon CEO Economy. Hausse modeste malgré la chute des semi-conducteurs."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le Brent bondit de 3,6 % à 93,90 $, sa plus haute clôture depuis le 2 décembre.",
+    "contexte": "Nouvelles attaques de navires au large de l'Irak et des Émirats. L'Iran dit que quatre pétroliers ont pris feu près d'Ormuz ; les Houthis revendiquent des frappes en Arabie saoudite, non confirmées par Riyad.",
+    "effet": "Le pétrole entretient l'inflation et garde les taux longs au-dessus de 5 %. Sur un autocall adossé à des pétrolières (TotalEnergies, Shell), la hausse éloigne le sous-jacent de sa barrière.",
+    "source": "Global Oil Shock (Reuters, CNBC), Nation Thailand, Seatrade"
+   },
+   {
+    "titre": "Les semi-conducteurs chutent de 4,6 % : Nvidia perd 4,6 % après une dégradation de sa note par S&P Global, AMD 5,8 %.",
+    "contexte": "S&P Global abaisse Nvidia de AA à AA−. La loi sur les exportations de puces vers la Chine attend Donald Trump, qui répond « We'll see ». ASML perd 3,2 %.",
+    "effet": "Les paniers « worst-of » sur les puces se rapprochent de leurs barrières, et l'Euro Stoxx 50 y est exposé via ASML. À l'émission, la volatilité plus forte permet des coupons plus élevés.",
+    "source": "CEO Economy, Eurasia Business News, Journal Arta, piQ, finanzen.net"
+   },
+   {
+    "titre": "La confiance des ménages américains tombe à 92,2 en décembre (Conference Board), bien sous les attentes.",
+    "contexte": "Consensus autour de 101,6 (Journal Arta). Les marchés gardent environ 85 % de chances d'une hausse de la Fed le 27 janvier.",
+    "effet": "Consommation qui faiblit, inflation tenace : le dilemme de la Fed s'accentue. Les reverse convertibles et produits à capital protégé en dollars restent attractifs, avec un risque de change pour un client en euros.",
+    "source": "Journal Arta, CBNC (CME FedWatch)"
+   }
+  ],
+  "geopolitique": "Reuters compte au moins quatre pétroliers touchés au large de l'Irak et des Émirats cette semaine, sans revendication. Les Houthis revendiquent des frappes sur l'usine de gaz d'Uthmaniyah, Aramco à Riyad et le port de Jazan ; la coalition dit avoir intercepté un missile et trois drones. Donald Trump a reçu mardi Gadi Eisenkot ; pas de compte rendu confirmé ce matin.",
+  "rendez_vous": "Aujourd'hui à 14 h 30 : inflation PCE de novembre, PIB américain du troisième trimestre (troisième estimation), commandes de biens durables et inscriptions au chômage, avancées d'un jour. À 16 h : ventes de logements neufs. Jeudi 24 : Wall Street ferme à 19 h (heure de Paris). Vendredi 25 : marchés fermés.",
+  "heure_impact": "14 h 30 (heure de Paris), PCE : le consensus attend +0,2 % sur un mois pour l'indice sous-jacent (+0,3 % le mois précédent) ; un chiffre plus élevé conforterait une hausse de la Fed en janvier et maintiendrait le 10 ans au-dessus de 5 %. Même heure, PIB attendu à 4,3 % en rythme annualisé et biens durables à −0,5 %. 16 h, logements neufs : consensus autour de 660 000. Toute nouvelle attaque dans le Golfe ferait encore bouger le pétrole.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is mixed this morning: Japan is lower after the chip sell-off, while Hong Kong and Korea are higher. European futures point slightly up, and oil holds near 94 dollars ahead of US inflation data.",
+    "fr": "L'Asie est partagée ce matin : le Japon recule après la chute des puces, Hong Kong et la Corée montent. Les contrats à terme européens sont en légère hausse et le pétrole se maintient près de 94 dollars avant l'inflation américaine."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday Brent jumped 3.6 % to 93.90 dollars, its highest close since December 2. And chip stocks fell 4.6 %, which pulled the Nasdaq down 1.1 % and the S&P 500 down 0.4 %, ending a four-day winning streak. The Euro Stoxx 50 still gained 0.2 %.",
+    "fr": "Hier, le Brent a bondi de 3,6 % à 93,90 dollars, sa plus haute clôture depuis le 2 décembre. Et les semi-conducteurs ont chuté de 4,6 %, entraînant le Nasdaq à −1,1 % et le S&P 500 à −0,4 %, fin de quatre hausses d'affilée. L'Euro Stoxx 50 a tout de même gagné 0,2 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Oil is rising on new attacks against tankers off Iraq, the Emirates and near Hormuz. Chips are falling because S&P Global downgraded Nvidia, and the export bill to China is waiting for Trump, who says only: we'll see.",
+    "fr": "Le pétrole monte sur de nouvelles attaques de pétroliers au large de l'Irak, des Émirats et près d'Ormuz. Les puces chutent parce que S&P Global a dégradé la note de Nvidia, et la loi sur les exportations vers la Chine attend Donald Trump, qui se contente de dire : on verra."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Clients in chip baskets should watch their barriers. At issuance, higher volatility means better coupons, and with the 10-year above 5 %, dollar products stay attractive, with currency risk for euro clients.",
+    "fr": "Les clients exposés aux paniers de puces doivent surveiller leurs barrières. À l'émission, la volatilité plus forte permet de meilleurs coupons, et avec un 10 ans au-dessus de 5 %, les produits en dollars restent attractifs, avec un risque de change pour les clients en euros."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "PCE inflation and US GDP at 2:30 pm, new home sales at 4 pm, and any new attack in the Gulf.",
+    "fr": "L'inflation PCE et le PIB américain à 14 h 30, les ventes de logements neufs à 16 h, et toute nouvelle attaque dans le Golfe."
+   }
+  ],
+  "a_verifier": "EUR/USD : clôture de mardi non confirmée (1,0698 sur un bandeau sans horodatage) ; absent des slides. Taux US 10 ans : 5,02 % inchangé (CEO Economy) ou 5,011 % (+0,1 pb, Journal Arta) ; affiché « > 5 % » et « stable » sur les slides. VIX : 17,30 (+1,76 %) ou 17,35 (+2,06 %) ; variation absente des slides. Brent : hausse de 3,29 $ (Global Oil Shock, depuis 90,61 $) ou 3,34 $ (+3,7 %, Eurasia, CBNC) ; +3,6 % retenu, cohérent avec 90,61 $ → 93,90 $. Asie ce matin : Nikkei −0,4 %, −1,1 % ou −1,3 % ; Kospi +0,5 % à plus de 1 % ; Hang Seng +1,8 % à +2,4 % ; chiffres absents des slides. Confiance du Conference Board : consensus 101,6 d'une seule source (Journal Arta) ; niveau précédent 102,4 (déduit de CBNC) ou 103,3 (sources d'hier). PCE sous-jacent sur un an attendu à 3,2, 3,3 ou 3,4 %. Résultat de la rencontre Trump-Eisenkot non trouvé. Attaques houthies : dégâts non confirmés par Riyad. Inscriptions au chômage : publication mercredi (avancée) selon Heygotrade, aussi listée jeudi par Helious.",
+  "sources": [
+   "CEO Economy, clôture américaine du 22 décembre : ceoeconomy.com/article/nyse-market-close-2026-12-22",
+   "Eurasia Business News, clôture américaine du 22 décembre : eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
+   "Journal Arta, Wall Street du 22 décembre : journalarta.com/en/2026/12/23/stock-market-today-nasdaq-and-sp-500-fall-after-congress-backs-chip-export-curbs/",
+   "CBNC, Wall Street, pétrole et taux du 22 décembre : cbnc.com/nasdaq-drops-271-points-oil-surges-10-year-yield-tops-5-percent/",
+   "dpa-AFX (ad-hoc-news), clôture de l'Euro Stoxx 50 du 22 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-am-dienstag-0-21-prozent-fester/70695615",
+   "finanzen.net (dpa-AFX), Bourses européennes du 22 décembre : finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-anleger-bleiben-optimistisch-autowerte-gefragt-16129786",
+   "ad-hoc-news, VIX du 22 décembre : ad-hoc-news.de/boerse/news/marktberichte/vix-closes-tuesday-1-76-prozent-higher-at-17-30-amid-chip-losses/70695856",
+   "Global Oil Shock, pétrole du 22 décembre : globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
+   "Nation Thailand, pétrole du 22 décembre : nationthailand.com/news/world/40074950",
+   "piQ, Asie du 23 décembre : piqmarkets.com/story/asia-stocks-edge-higher-as-trump-casts-doubt-on-chip-curbs",
+   "HDFC Sky, marchés mondiaux du 23 décembre : hdfcsky.com/news/global-markets-today-december-23-2026-asia-rises-wall-street-falls-as-ai-worries-persist-oil-above-93-india-may-open-lower",
+   "FinScans, Asie du 23 décembre : finscans.com/news/2026/12/23/asian-markets-diverge-as-nikkei-slips-13-amid-us-chip",
+   "Admiral Markets, agenda du 22 décembre : admiralmarkets.com/analytics/traders-blog/eur-usd-today-22-december-2026",
+   "Heygotrade, agenda de la semaine : heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
+   "Helious, calendrier de la semaine 52 : helious.io/calendar/2026-w52"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Brent · mardi",
+   "figure": "+3,6 %",
+   "title": "Le Golfe s'embrase",
+   "subtitle": "Pétrole en hausse, puces en chute."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Asie partagée",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Japon",
+        "dir": "down",
+        "value": "En baisse"
+       },
+       {
+        "label": "Hong Kong",
+        "dir": "up",
+        "value": "En hausse"
+       },
+       {
+        "label": "Corée",
+        "dir": "up",
+        "value": "En hausse"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Contrats à terme européens en hausse"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mardi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 318",
+        "change": "−0,42 %",
+        "dir": "down"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 173",
+        "change": "+0,21 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "> 5 %",
+        "change": "stable",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "93,90 $",
+        "change": "+3,6 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "17,3",
+        "change": "n. c.",
+        "dir": "up"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Le pétrole bondit",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+3,6 %",
+      "dir": "up",
+      "subtitle": "Plus haut depuis le 2 décembre"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "$",
+      "points": [
+       {
+        "label": "Lundi",
+        "value": 90.61,
+        "display": "90,61 $",
+        "role": "before"
+       },
+       {
+        "label": "Mardi",
+        "value": 93.9,
+        "display": "93,90 $",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "La tech décroche",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.21,
+        "display": "+0,21 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": -0.42,
+        "display": "−0,42 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -1.08,
+        "display": "−1,08 %"
+       },
+       {
+        "label": "Semi-conducteurs",
+        "pct": -4.57,
+        "display": "−4,57 %"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole monte",
+    "title": "Pétroliers visés",
+    "title_size": 104,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "Irak"
+       },
+       {
+        "label": "Ormuz",
+        "highlight": true
+       },
+       {
+        "label": "Émirats"
+       }
+      ],
+      "line": "Au moins quatre pétroliers touchés"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Aussi",
+      "text": "Les Houthis visent l'Arabie saoudite"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi les puces chutent",
+    "title": "Nvidia dégradée",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Mardi",
+        "label": "Nvidia",
+        "value": "−4,6 %",
+        "tone": "down"
+       },
+       {
+        "small": "Mardi",
+        "label": "AMD",
+        "value": "−5,8 %",
+        "tone": "down"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Trump",
+      "text": "Pas encore décidé à signer la loi"
+     }
+    ]
+   },
+   {
+    "kicker": "Ménages américains",
+    "title": "Moral en berne",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "92,2",
+      "dir": "down",
+      "subtitle": "Confiance des ménages en décembre"
+     },
+     {
+      "type": "box",
+      "style": "plain",
+      "label": "Fed",
+      "text": "Une hausse reste attendue en janvier"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Puces plus volatiles",
+       "Coupons plus élevés",
+       "Barrières à surveiller"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h 30",
+        "label": "Inflation PCE et PIB US"
+       },
+       {
+        "time": "16 h",
+        "label": "Ventes de logements neufs"
+       },
+       {
+        "time": "Jeu. 19 h",
+        "label": "Wall Street ferme"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Reuters, CNBC, dpa-AFX, S&P Global, piQ"
+  }
+ },
+ "post": {
+  "hook": "Le Brent bondit de 3,6 % à 93,90 $ sur une vague d'attaques contre des pétroliers dans le Golfe, pendant que les semi-conducteurs chutent de 4,6 % après la dégradation de Nvidia. Wall Street met fin à quatre hausses d'affilée.",
+  "jour_cloture": "mardi",
+  "rendez_vous_court": "14 h 30 : inflation PCE, PIB américain et biens durables. 16 h : ventes de logements neufs. Jeudi : Wall Street ferme à 19 h.",
+  "hashtags": "#bourse #marchésfinanciers #pétrole #finance #macro"
+ }
+}
