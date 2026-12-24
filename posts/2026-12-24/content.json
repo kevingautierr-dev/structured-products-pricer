@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-24",
+ "carnet": {
+  "date_label": "Dec 24, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 378,44",
+    "variation": "+0,82 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "+60,37 points, plus haute clôture depuis le 3 décembre (AP via Yahoo Finance et GSM Global, Saxo). Nasdaq +1,14 % à 25 028,96, Dow +0,65 % à 50 106,46, de nouveau au-dessus de 50 000. Volumes environ 38 % sous la moyenne de 30 jours (Saxo). Contrats à terme américains en légère hausse ce matin (Reuters)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 241,50",
+    "variation": "+1,11 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "+68,47 points (dpa-AFX via finanzen.net, finanzen.ch ; 6 242 selon Saxo). Rheinmetall +3,6 %, Siemens Energy +3,1 %, BMW +2,3 %. DAX +1,4 %, CAC 40 +1,1 %. Francfort fermé aujourd'hui."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "non confirmé (environ 1,067 à 1,069)",
+    "variation": "environ −0,2 à −0,3 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Aucune clôture publiée : 1,0675 (−0,3 %, finanzen.net), environ 1,0670 (Dow Jones), 1,0686 ce matin près des plus bas de l'année (Reuters). Dollar index +0,23 % (Saxo). Absent des slides."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,02 à 5,03 %",
+    "variation": "0 à +2 pb",
+    "plus_gros": "non",
+    "commentaire": "5,02 % stable (GSM Global, Boston Report), 5,03 % (+2 pb, Vista) ; Reuters donne 4,86 %, non retenu. Environ 85 % de chances d'une nouvelle hausse de la Fed le 27 janvier (Saxo)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,65 $",
+    "variation": "−3,5 % (mer.)",
+    "plus_gros": "oui",
+    "commentaire": "Contrat de février, −3,25 $ depuis 93,90 $ (Global Oil Shock d'après ICE et Reuters, BBN Times, Saxo). Contrat de mars à 88,45 $ (−3,2 %). WTI 81,29 $ (−3,6 %). Pas de cotation confirmée ce matin."
+   },
+   {
+    "label": "VIX",
+    "niveau": "15,68 à 15,73",
+    "variation": "−9,3 à −9,6 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "15,73 (−9,34 %) selon Vista, 15,68 (−9,63 %) sur le bandeau de Yahoo Finance. Retour près de ses plus bas du mois."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le Brent recule de 3,5 % à 90,65 $ : Donald Trump dit n'avoir « aucun plan immédiat » de frappe contre l'Iran.",
+    "contexte": "Un dollar plus ferme et une hausse inattendue des stocks américains de brut ont pesé, malgré trois pétroliers touchés par des drones au large de Bassora.",
+    "effet": "Moins de prime de risque, bonne nouvelle pour l'inflation. Sur un autocall adossé à des pétrolières (TotalEnergies, Eni), la baisse rapproche le sous-jacent de sa barrière ; les coupons sur l'énergie restent élevés.",
+    "source": "Global Oil Shock (Reuters, ICE), BBN Times, Saxo"
+   },
+   {
+    "titre": "L'inflation PCE sous-jacente monte à 3,4 % sur un an en novembre, son plus haut depuis trois ans ; le PIB du troisième trimestre est confirmé à 4,3 %.",
+    "contexte": "L'indice global atteint 3,8 % contre 3,7 % attendu. Les marchés gardent environ 85 % de chances d'une hausse de la Fed le 27 janvier.",
+    "effet": "Avec un 10 ans au-dessus de 5 %, capital protégé et reverse convertibles en dollars restent attractifs, avec un risque de change pour un client en euros.",
+    "source": "Babypips, Saxo, Reuters, Vista Partners"
+   },
+   {
+    "titre": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois, jusqu'en juillet 2027 : Wall Street monte, Nvidia reprend 4,4 %.",
+    "contexte": "Annonce de Scott Bessent en fin de séance. La loi sur les exportations de puces vers la Chine attend toujours la signature de Donald Trump.",
+    "effet": "Les paniers « worst-of » tech s'éloignent de leurs barrières. Le VIX vers 15,7 rend les coupons des nouveaux autocalls moins généreux : moment de fixer les conditions.",
+    "source": "AP (GSM Global), Boston Report, Reuters, Saxo"
+   }
+  ],
+  "geopolitique": "Donald Trump dit n'avoir « aucun plan immédiat » de frappe contre l'Iran. Des drones ont touché trois pétroliers au large de Bassora, sans victime ni revendication ; les Gardiens de la révolution affirment que quatre pétroliers ont heurté des mines à Ormuz, information non vérifiée. La Chine envisagerait des restrictions sur les terres rares en réponse à la loi américaine sur les puces (Reuters).",
+  "rendez_vous": "Veille de Noël : séances écourtées et volumes très faibles. Francfort est fermé ; les autres places européennes sont fermées ou ferment plus tôt selon les sources. Wall Street ferme à 19 h (heure de Paris), le marché obligataire américain à 20 h. Pas de statistique majeure aux États-Unis : le PCE de mercredi était la dernière grande publication de l'année. Vendredi 25 : marchés fermés.",
+  "heure_impact": "19 h (heure de Paris), clôture anticipée de Wall Street : dans des volumes très minces, un rallye du Père Noël peut se prolonger, mais tout mouvement peut aussi être amplifié. 19 h 30, fixation du Brent sur ICE : toute nouvelle attaque dans le Golfe ou déclaration sur l'Iran ferait bouger le pétrole avant le long week-end. Surveiller aussi une éventuelle signature de la loi sur les puces par Donald Trump.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "It is a quiet Christmas Eve. Asia is mostly higher in short sessions, US futures edge up, Frankfurt is closed and Wall Street will close early at 7 pm Paris time.",
+    "fr": "C'est une veille de Noël calme. L'Asie monte en majorité dans des séances écourtées, les contrats à terme américains progressent légèrement, Francfort est fermé et Wall Street fermera plus tôt, à 19 h heure de Paris."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday Brent fell 3.5 % to 90.65 dollars, erasing almost all of Tuesday's jump. And stocks rallied: the S&P 500 gained 0.8 % to 7,378, the Dow closed back above 50,000, and the Euro Stoxx 50 rose 1.1 % to 6,241. The VIX dropped to around 15.7.",
+    "fr": "Hier, le Brent a reculé de 3,5 % à 90,65 dollars, effaçant presque toute la hausse de mardi. Et les actions ont progressé : le S&P 500 a gagné 0,8 % à 7 378 points, le Dow est repassé au-dessus de 50 000, et l'Euro Stoxx 50 a pris 1,1 % à 6 241 points. Le VIX est retombé vers 15,7."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Oil fell after Trump said there is no immediate plan to strike Iran. Stocks rose because Washington and Beijing extended their trade truce by six months, and chips rebounded, with Nvidia up 4.4 %. Even a 3.4 % core PCE, a three-year high, did not stop the rally.",
+    "fr": "Le pétrole a baissé après que Donald Trump a dit n'avoir aucun plan immédiat de frappe contre l'Iran. Les actions ont monté parce que Washington et Pékin ont prolongé leur trêve commerciale de six mois, et les puces ont rebondi, Nvidia gagnant 4,4 %. Même une inflation PCE sous-jacente de 3,4 %, au plus haut depuis trois ans, n'a pas freiné la hausse."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Tech baskets move away from their barriers. But with volatility lower, new autocall coupons are less generous, and with the 10-year above 5 %, dollar products stay attractive, with currency risk for euro clients.",
+    "fr": "Les paniers tech s'éloignent de leurs barrières. Mais avec une volatilité plus basse, les coupons des nouveaux autocalls sont moins généreux, et avec un 10 ans au-dessus de 5 %, les produits en dollars restent attractifs, avec un risque de change pour les clients en euros."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "Wall Street's early close at 7 pm, oil at 7:30 pm, and any news from the Gulf before the long weekend.",
+    "fr": "La clôture anticipée de Wall Street à 19 h, le pétrole à 19 h 30, et toute nouvelle du Golfe avant le long week-end."
+   }
+  ],
+  "a_verifier": "EUR/USD : aucune clôture publiée (1,0675, environ 1,0670 ou 1,0686 selon les sources et l'heure) ; absent des slides. Taux US 10 ans : 5,02 % stable (GSM Global, Boston Report) ou 5,03 % (+2 pb, Vista) ; Reuters donne 4,86 % ; affiché « > 5 % » sans variation sur les slides. VIX : 15,73 (−9,34 %) ou 15,68 (−9,63 %) ; affiché 15,7 sans variation sur les slides. Brent : 90,65 $ (contrat de février, −3,5 %) ; Boston Report et GSM citent 88,45 $ (−3,2 %), qui correspond au contrat de mars. Nvidia : +4,4 % (AP, Saxo), environ +3 % (Vista) ou +3,6 % (bandeau Yahoo). PCE sous-jacent sur un mois : +0,2 % contre 0,3 % attendu (Babypips) ou en ligne (Saxo) ; une source (AP via Vista) parle de +0,3 %. Asie ce matin : Nikkei −1,3 % (Saxo, séance de mercredi) ou environ +0,5 % (Reuters) ; Kospi +1,3 % à l'ouverture (Saxo) ou environ +0,5 % (Reuters) ; seul le +0,6 % de l'ASX 200 figure sur les slides. Horaires européens du 24 décembre : Francfort fermé (Dow Jones) ; Euronext et Londres, fermeture anticipée ou fermés selon les sources, heure non confirmée. Inscriptions au chômage (181 000) : une seule source, date de publication incertaine. Mines dans le détroit d'Ormuz : revendication des Gardiens de la révolution non vérifiée. Contrats à terme européens : aucun chiffre trouvé.",
+  "sources": [
+   "Yahoo Finance (AP), clôtures américaines du 23 décembre : finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+   "GSM Global News (AP), clôture américaine du 23 décembre : gsmglobalnews.com/article/d20261223-mktclose1.html",
+   "The Boston Report, Wall Street du 23 décembre : thebostonreport.com/2026/12/23/stock-market-today-dow-50000-nvidia-december-23-2026/",
+   "Vista Partners, Wall Street du 23 décembre : vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/",
+   "finanzen.net (dpa-AFX), Bourses européennes du 23 décembre : finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-aufwaerts-normales-aktienjahr-zeichnet-sich-ab-16131582",
+   "finanzen.ch, clôture de l'Euro Stoxx 50 du 23 décembre : finanzen.ch/nachrichten/aktien/gewinne-in-europa-euro-stoxx-50-zum-ende-des-mittwochshandels-im-aufwind-1036852043",
+   "finanzen.ch (Dow Jones), Märkte Europa du 23 décembre : finanzen.ch/nachrichten/aktien/maerkte-europa-boersen-setzen-weihnachtsrally-fort-1036852083",
+   "Tradingpedia, EUR/USD du 23 décembre : tradingpedia.com/2026/12/23/eur-usd-pressured-near-1-0674-as-dxy-hits-21-month-high/",
+   "Babypips, PCE de novembre et PIB : babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp",
+   "Market Chameleon, PIB du troisième trimestre : marketchameleon.com/articles/b/2026/12/23/gdp-q3-2026-third-estimate",
+   "Global Oil Shock, pétrole du 23 décembre : globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/",
+   "BBN Times, pétrole du 23 décembre : bbntimes.com/financial/oil-price-today-brent-90-65-iran-petrol-prices",
+   "Saxo, Asia Market Quick Take du 24 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take-24-december-2026-24122026",
+   "Business Recorder (Reuters), Asie du 24 décembre : brecorder.com/news/40455139/us-china-trade-truce-lends-christmas-lift-to-stocks",
+   "Finance Calendar, horaires du 24 décembre : financecalendar.com/event/bond-market-christmas-eve-2026-early-close/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Brent · mercredi",
+   "figure": "−3,5 %",
+   "title": "Trêve de Noël",
+   "subtitle": "Pétrole en baisse, actions en hausse."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Veille de Noël",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Australie",
+        "dir": "up",
+        "value": "+0,6 %"
+       },
+       {
+        "label": "Asie",
+        "dir": "up",
+        "value": "En hausse"
+       },
+       {
+        "label": "Futures US",
+        "dir": "up",
+        "value": "Légère hausse"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Francfort fermé · Wall Street ferme à 19 h"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mercredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 378",
+        "change": "+0,82 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 242",
+        "change": "+1,11 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "> 5 %",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "90,65 $",
+        "change": "−3,5 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "15,7",
+        "change": "n. c.",
+        "dir": "down"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Le pétrole recule",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−3,5 %",
+      "dir": "down",
+      "subtitle": "La hausse de mardi presque effacée"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "unit": "$",
+      "points": [
+       {
+        "label": "Mardi",
+        "value": 93.9,
+        "display": "93,90 $",
+        "role": "before"
+       },
+       {
+        "label": "Mercredi",
+        "value": 90.65,
+        "display": "90,65 $",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Rallye de Noël",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 1.11,
+        "display": "+1,11 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": 1.14,
+        "display": "+1,14 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.82,
+        "display": "+0,82 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Le Dow repasse au-dessus de 50 000"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole baisse",
+    "title": "Pas de frappe",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "Trump"
+       },
+       {
+        "label": "Iran",
+        "highlight": true
+       }
+      ],
+      "line": "« Aucun plan immédiat »"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Pourtant",
+      "text": "Trois pétroliers touchés près de Bassora"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi les actions montent",
+    "title": "Trêve prolongée",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Chine"
+       }
+      ],
+      "line": "Six mois de plus, jusqu'en juillet 2027"
+     },
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Mercredi",
+        "label": "Nvidia",
+        "value": "+4,4 %",
+        "tone": "up"
+       },
+       {
+        "small": "Mercredi",
+        "label": "AMD",
+        "value": "+2,5 %",
+        "tone": "up"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Inflation américaine",
+    "title": "Toujours chaude",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "3,4 %",
+      "dir": "up",
+      "subtitle": "PCE sous-jacent, plus haut depuis 3 ans"
+     },
+     {
+      "type": "box",
+      "style": "plain",
+      "label": "Fed",
+      "text": "Une hausse reste attendue en janvier"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Fixer les coupons",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Volatilité en baisse",
+       "Coupons moins généreux",
+       "Barrières tech plus loin"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "19 h",
+        "label": "Wall Street ferme"
+       },
+       {
+        "time": "19 h 30",
+        "label": "Fixation du Brent"
+       },
+       {
+        "time": "Ven. 25",
+        "label": "Marchés fermés"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, dpa-AFX, Saxo, ICE"
+  }
+ },
+ "post": {
+  "hook": "Le Brent recule de 3,5 % à 90,65 $ après que Donald Trump a écarté une frappe immédiate contre l'Iran, et Wall Street monte sur la prolongation de la trêve avec la Chine.",
+  "jour_cloture": "mercredi",
+  "rendez_vous_court": "Veille de Noël : Francfort fermé, Wall Street ferme à 19 h. 19 h 30 : fixation du Brent. Vendredi : marchés fermés.",
+  "hashtags": "#bourse #marchésfinanciers #pétrole #finance #macro"
+ }
+}
