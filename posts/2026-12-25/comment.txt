@@ -1,0 +1,13 @@
+TROIS TITRES ÉCONOMIQUES
+
+1. Wall Street finit la veille de Noël en hausse : S&P 500 +0,71 % à 7 430,93, Dow +0,86 % à 50 539, deuxième semaine de hausse d'affilée. La Chine a confirmé jeudi la prolongation de la trêve commerciale jusqu'au 10 juillet 2027. Le VIX retombe à 14,82.
+Effet pour un client ou un produit structuré : Les paniers actions s'éloignent de leurs barrières. Avec un VIX sous 15, les coupons des nouveaux autocalls et Phoenix sont moins généreux : c'est le moment de fixer les conditions plutôt que d'attendre.
+
+2. Donald Trump dit qu'il signera la loi interdisant la vente des puces d'IA les plus puissantes à la Chine ; Pékin promet des « contre-mesures résolues ». Les terres rares sont la riposte la plus évoquée. L'indice des semi-conducteurs PHLX a reculé de 0,90 %.
+Effet pour un client ou un produit structuré : Risque accru sur les paniers « worst-of » adossés aux fabricants de puces (Nvidia, ASML, STMicroelectronics) : surveiller les barrières. La volatilité plus forte de ces titres permet en revanche de proposer de meilleurs coupons à l'émission.
+
+3. L'inflation sous-jacente de Tokyo accélère à 3,1 % en décembre, contre 2,8 %, son rythme le plus rapide depuis un an et demi ; le Nikkei recule d'environ 0,6 %. Le chiffre reste sous les 3,2 % attendus mais dépasse l'objectif de 2 % de la Banque du Japon. Les valeurs de puces japonaises mènent la baisse.
+Effet pour un client ou un produit structuré : La pression monte sur la Banque du Japon. Pour un client sur un autocall adossé au Nikkei, la baisse reste modeste ; un yen plus ferme pèserait sur les exportateurs et sur les produits non couverts en change.
+
+GÉOPOLITIQUE
+Le golfe reste sous tension : un projectile a touché un pétrolier au mouillage au nord de Sohar, à Oman, faisant plusieurs victimes (UKMTO), et la défense aérienne koweïtienne a engagé des drones. Les Gardiens de la révolution parlent de pétroliers ayant heurté des mines près d'Ormuz, information non vérifiée. Donald Trump maintient n'avoir « aucun plan immédiat » de frappe contre l'Iran, ce qui contient le Brent vers 90 $.

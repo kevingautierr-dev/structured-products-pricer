@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-25",
+ "carnet": {
+  "date_label": "Dec 25, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 430,93",
+    "variation": "+0,71 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "+52,49 points en séance écourtée (fermeture à 19 h, heure de Paris), selon Yahoo Finance et The Bay Area Brief ; AP donne +0,7 %. Dow +0,86 % à 50 539,15, Nasdaq +0,63 % à 25 187,15. Deuxième semaine de hausse d'affilée (AP). Wall Street est fermée aujourd'hui et rouvre lundi 28."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "non confirmé (6 257,19 selon une seule source)",
+    "variation": "+0,25 % (jeu.), non confirmé",
+    "plus_gros": "non",
+    "commentaire": "Seule l'agence APA donne 6 257,19 (+0,25 %) ; Francfort, Milan et Zurich étaient fermés jeudi (Reuters via Devdiscourse). Le STOXX 600 a gagné 0,19 % à 658,29, plus haut depuis le 16 novembre, et le CAC 40 0,3 % (Reuters). Absent des slides."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,0703 ce matin (une seule source)",
+    "variation": "stable (AP)",
+    "plus_gros": "non",
+    "commentaire": "AP donne l'euro inchangé à 1,0703 $ ce matin ; aucune clôture de jeudi trouvée dans une autre source. Absent des slides."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,03 %",
+    "variation": "0 à +1 pb, non confirmé",
+    "plus_gros": "non",
+    "commentaire": "5,03 % selon AP, Yahoo Finance et The Bay Area Brief. Variation incertaine : inchangé sur Yahoo, « en légère hausse » selon Motley Fool et The Bay Area Brief. Variation absente des slides."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,80 $",
+    "variation": "+0,2 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, +0,15 $ depuis 90,65 $ (Global Oil Shock, Edge, d'après ICE). Le Brent a fini en hausse malgré une séance en baisse la plupart du temps. Contrat de mars à 88,22 $ (chiffre repris par AP). WTI 80,93 $ (−0,4 %). ICE et NYMEX fermés aujourd'hui."
+   },
+   {
+    "label": "VIX",
+    "niveau": "14,82",
+    "variation": "−5,5 % (jeu.)",
+    "plus_gros": "oui",
+    "commentaire": "−0,86 point, −5,48 % (Yahoo Finance, Kaohoon). Plus forte variation des six chiffres : la volatilité attendue retombe sous 15 avant le long week-end."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Wall Street finit la veille de Noël en hausse : S&P 500 +0,71 % à 7 430,93, Dow +0,86 % à 50 539, deuxième semaine de hausse d'affilée.",
+    "contexte": "La Chine a confirmé jeudi la prolongation de la trêve commerciale jusqu'au 10 juillet 2027. Le VIX retombe à 14,82.",
+    "effet": "Les paniers actions s'éloignent de leurs barrières. Avec un VIX sous 15, les coupons des nouveaux autocalls et Phoenix sont moins généreux : c'est le moment de fixer les conditions plutôt que d'attendre.",
+    "source": "AP, Yahoo Finance, The Bay Area Brief, StockTitan"
+   },
+   {
+    "titre": "Donald Trump dit qu'il signera la loi interdisant la vente des puces d'IA les plus puissantes à la Chine ; Pékin promet des « contre-mesures résolues ».",
+    "contexte": "Les terres rares sont la riposte la plus évoquée. L'indice des semi-conducteurs PHLX a reculé de 0,90 %.",
+    "effet": "Risque accru sur les paniers « worst-of » adossés aux fabricants de puces (Nvidia, ASML, STMicroelectronics) : surveiller les barrières. La volatilité plus forte de ces titres permet en revanche de proposer de meilleurs coupons à l'émission.",
+    "source": "StockTitan (NBC, Reuters), AP"
+   },
+   {
+    "titre": "L'inflation sous-jacente de Tokyo accélère à 3,1 % en décembre, contre 2,8 %, son rythme le plus rapide depuis un an et demi ; le Nikkei recule d'environ 0,6 %.",
+    "contexte": "Le chiffre reste sous les 3,2 % attendus mais dépasse l'objectif de 2 % de la Banque du Japon. Les valeurs de puces japonaises mènent la baisse.",
+    "effet": "La pression monte sur la Banque du Japon. Pour un client sur un autocall adossé au Nikkei, la baisse reste modeste ; un yen plus ferme pèserait sur les exportateurs et sur les produits non couverts en change.",
+    "source": "Kaohoon, ChipDispatch, AP"
+   }
+  ],
+  "geopolitique": "Le golfe reste sous tension : un projectile a touché un pétrolier au mouillage au nord de Sohar, à Oman, faisant plusieurs victimes (UKMTO), et la défense aérienne koweïtienne a engagé des drones. Les Gardiens de la révolution parlent de pétroliers ayant heurté des mines près d'Ormuz, information non vérifiée. Donald Trump maintient n'avoir « aucun plan immédiat » de frappe contre l'Iran, ce qui contient le Brent vers 90 $.",
+  "rendez_vous": "Jour de Noël : Wall Street, les Bourses européennes, ICE et NYMEX sont fermés, comme Hong Kong, Séoul et Sydney. Seuls Tokyo et la Chine continentale échangent ; Shanghai ferme à 8 h (heure de Paris). Aucune statistique majeure aujourd'hui. Lundi 28 : réouverture des marchés pour la dernière semaine de l'année (NYMEX électronique dès dimanche minuit, heure de Paris). Mercredi 30 : échéance du contrat de février sur le Brent.",
+  "heure_impact": "Pas de séance aujourd'hui en Europe ni aux États-Unis. Le risque du long week-end vient du golfe : une nouvelle attaque contre un pétrolier ou une déclaration sur l'Iran se lirait lundi à la réouverture du pétrole et des actions. Surveiller aussi une éventuelle riposte chinoise sur les terres rares après la loi sur les puces.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "It is Christmas Day and most markets are closed: Wall Street, Europe and oil futures are shut. Only Tokyo and mainland China trade, and the Nikkei is down about 0.6 % after faster Tokyo inflation.",
+    "fr": "C'est Noël et la plupart des marchés sont fermés : Wall Street, l'Europe et les contrats sur le pétrole sont à l'arrêt. Seuls Tokyo et la Chine continentale échangent, et le Nikkei recule d'environ 0,6 % après une inflation plus rapide à Tokyo."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday, in a short session, the S&P 500 rose 0.7 % to 7,431 and the Dow closed at 50,539, a second straight winning week. And the VIX fell 5.5 % to 14.8, its biggest move among our six numbers. Brent edged up 0.2 % to 90.80 dollars.",
+    "fr": "Hier, dans une séance écourtée, le S&P 500 a gagné 0,7 % à 7 431 points et le Dow a fini à 50 539, une deuxième semaine de hausse d'affilée. Et le VIX a reculé de 5,5 % à 14,8, le plus gros mouvement de nos six chiffres. Le Brent a pris 0,2 % à 90,80 dollars."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "China confirmed the trade truce with Washington until July 2027, which calmed investors. Oil held near 90 dollars despite a tanker hit off Oman, because Trump still has no immediate plan to strike Iran.",
+    "fr": "La Chine a confirmé la trêve commerciale avec Washington jusqu'en juillet 2027, ce qui a rassuré les investisseurs. Le pétrole est resté vers 90 dollars malgré un pétrolier touché au large d'Oman, car Donald Trump n'a toujours aucun plan immédiat de frappe contre l'Iran."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "With volatility below 15, new autocall coupons are less generous, so it is a good time to lock in terms. Chip baskets need watching, as Beijing threatens to retaliate against the new chip law.",
+    "fr": "Avec une volatilité sous 15, les coupons des nouveaux autocalls sont moins généreux : c'est le bon moment pour fixer les conditions. Les paniers de puces sont à surveiller, car Pékin menace de riposter à la nouvelle loi sur les puces."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "No session today. We watch the Gulf over the long weekend and Monday's reopening.",
+    "fr": "Pas de séance aujourd'hui. On surveille le golfe pendant le long week-end et la réouverture de lundi."
+   }
+  ],
+  "a_verifier": "Euro Stoxx 50 : une seule source (APA) donne 6 257,19 (+0,25 %) pour jeudi, alors que Francfort était fermé ; non confirmé, absent des slides. EUR/USD : seulement 1,0703 ce matin selon AP, pas de clôture de jeudi ; absent des slides. Taux US 10 ans : niveau 5,03 % confirmé, variation incertaine (inchangé ou légère hausse) ; affiché sans variation. S&P 500 : 7 430,93 (+0,71 %) selon Yahoo et The Bay Area Brief, mais 7 433 (+0,74 %) dans le texte de Motley Fool. Brent : 90,80 $ pour le contrat de février ; AP cite 88,22 $ (−0,3 %), qui correspond au contrat de mars. Shanghai ce matin : en baisse selon AP (−0,4 %) et ChipDispatch (−0,62 %), en hausse selon Kaohoon (+0,27 %, plus tôt) ; absent des slides. Nikkei : environ −0,6 % (AP, ChipDispatch, l'après-midi à Tokyo), −0,3 % plus tôt (Kaohoon). Contrats à terme américains : aucun chiffre (marchés fermés). Pétroliers : nombre et nature des incidents (mines ou drones) non vérifiés. Inscriptions au chômage (181 000, moyenne sur quatre semaines au plus bas depuis 1969) : une seule source, laissées hors du carnet.",
+  "sources": [
+   "Yahoo Finance (Motley Fool), Wall Street du 24 décembre : finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-215702860.html",
+   "The Bay Area Brief, clôture du 24 décembre : thebayareabrief.com/articles/wall-street-christmas-eve-close-dow-50539-sp500-7430-santa-claus-rally-dec-2026",
+   "StockTitan, séance du 24 décembre : stocktitan.net/articles/stock-market-today-live-december-24-2026",
+   "AP (WSLS), Asie du 25 décembre : wsls.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+   "Kaohoon, Asie du 25 décembre : kaohooninternational.com/markets/597173",
+   "ChipDispatch, Tokyo et Shenzhen du 25 décembre : chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day",
+   "Global Oil Shock, pétrole du 24 décembre : globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
+   "Edge Consultancy, pétrole du 24 décembre : edgeconsultancykw.com/oil-update-24-december-2026/",
+   "Devdiscourse (Reuters), Bourses européennes du 24 décembre : devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally",
+   "APA, marchés du 24 décembre : en.apa.az/energy-and-industry/us-and-european-stock-markets-continue-to-rise-on-christmas-eve-544375"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "VIX · jeudi",
+   "figure": "−5,5 %",
+   "title": "Noël au calme",
+   "subtitle": "Wall Street monte, la peur recule."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Jour de Noël",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Nikkei",
+        "dir": "down",
+        "value": "−0,6 %"
+       },
+       {
+        "label": "Inflation Tokyo",
+        "dir": "up",
+        "value": "3,1 %"
+       },
+       {
+        "label": "Wall Street",
+        "dir": "flat",
+        "value": "Fermé"
+       },
+       {
+        "label": "Europe",
+        "dir": "flat",
+        "value": "Fermé"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Pétrole : marchés fermés jusqu'à lundi"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de jeudi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 431",
+        "change": "+0,71 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,03 %",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "90,80 $",
+        "change": "+0,2 %",
+        "dir": "up"
+       },
+       {
+        "label": "VIX",
+        "level": "14,82",
+        "change": "−5,5 %",
+        "dir": "down",
+        "highlight": true
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "La peur recule",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−5,5 %",
+      "dir": "down",
+      "subtitle": "VIX à 14,82, sous 15"
+     },
+     {
+      "type": "box",
+      "style": "plain",
+      "label": "Jeudi",
+      "text": "Séance écourtée avant Noël"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Rallye de Noël",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Dow",
+        "pct": 0.86,
+        "display": "+0,86 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.71,
+        "display": "+0,71 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": 0.63,
+        "display": "+0,63 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Dow à 50 539 · 2e semaine de hausse"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi les actions montent",
+    "title": "Trêve confirmée",
+    "title_size": 104,
+    "gap": 64,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Chine"
+       }
+      ],
+      "line": "Trêve jusqu'au 10 juillet 2027"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Mais",
+      "text": "Puces : Pékin menace de riposter"
+     }
+    ]
+   },
+   {
+    "kicker": "Le pétrole",
+    "title": "Golfe sous tension",
+    "title_size": 96,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "90,80 $",
+      "dir": "up",
+      "subtitle": "Brent, +0,2 % jeudi"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Oman",
+      "text": "Un pétrolier touché près de Sohar"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Fixer les coupons",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Volatilité sous 15",
+       "Coupons moins généreux",
+       "Paniers puces à surveiller"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Prochains jours",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "Ven. 25",
+        "label": "Marchés fermés"
+       },
+       {
+        "time": "Lun. 28",
+        "label": "Réouverture"
+       },
+       {
+        "time": "Mer. 30",
+        "label": "Échéance du Brent"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Dernière semaine de l'année"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, ICE, UKMTO, Yahoo Finance"
+  }
+ },
+ "post": {
+  "hook": "Wall Street finit la veille de Noël en hausse et le VIX retombe de 5,5 % à 14,82. Aujourd'hui, les marchés sont fermés.",
+  "jour_cloture": "jeudi",
+  "rendez_vous_court": "Aujourd'hui : Wall Street, l'Europe et le pétrole fermés. Lundi 28 : réouverture. Mercredi 30 : échéance du Brent de février.",
+  "hashtags": "#bourse #marchésfinanciers #wallstreet #finance #macro"
+ }
+}
