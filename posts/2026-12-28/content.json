@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-28",
+ "carnet": {
+  "date_label": "Dec 28, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 430,93",
+    "variation": "+0,71 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Séance écourtée de la veille de Noël (Yahoo Finance, Trading Economics ; AP donne +0,7 %). Dow +0,86 % à 50 539,15, Nasdaq +0,63 % à 25 187,15. Selon AP, le S&P 500 est revenu à moins de 5 % de son record après en avoir été à près de 12 % plus tôt ce mois-ci ; Trading Economics le dit encore à plus de 5 % de son record d'octobre. Contrats à terme −0,3 % ce matin (AP, HDFC Sky)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "non confirmé",
+    "variation": "non confirmé (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Francfort et Milan étaient fermés jeudi, Paris en demi-séance. Deux chiffres incompatibles circulent (6 257,19, +0,25 % selon APA ; 6 260, +1,4 % selon Trading Economics). Dernière clôture confirmée : 6 241,50 mercredi. Absent des slides."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "environ 1,070",
+    "variation": "non confirmée (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "1,0700 selon Trading Economics, 1,0697 en fin de semaine selon AP. Ce matin 1,0684 (AP). Dollar index vers 106,1, près d'un plus haut de 21 mois (HDFC Sky, Trading Economics)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,03 %",
+    "variation": "non confirmée (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "5,03 % selon AP, Yahoo Finance et Trading Economics ; variation incertaine (inchangé ou légère hausse). Les marchés anticipent au moins deux hausses de taux de la Fed en 2027 (HDFC Sky)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,80 $",
+    "variation": "+0,2 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, +0,15 $ (Global Oil Shock d'après ICE, Trading Economics). Ce matin entre 90,75 $ (−0,1 %, PiQ) et 91,1 $ (+0,3 %, HDFC Sky) selon l'heure. AP cite 88,24 $, qui correspond au contrat de mars. Le contrat de février expire mercredi 30."
+   },
+   {
+    "label": "VIX",
+    "niveau": "14,82",
+    "variation": "−5,5 % (jeu.)",
+    "plus_gros": "oui",
+    "commentaire": "−0,86 point (Yahoo Finance, Kaohoon). Plus forte variation des six chiffres : la volatilité attendue repasse sous 15 avant le long week-end."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "La loi américaine sur les puces fait reculer l'Asie : Kospi en forte baisse, Hang Seng −1 %, contrats sur le Nasdaq −0,7 %.",
+    "contexte": "Le Congrès a voté la loi qui durcit l'accès de la Chine aux puces avancées ; Pékin proteste et envisagerait des restrictions sur les terres rares.",
+    "effet": "Les paniers « worst-of » tech et semi-conducteurs se rapprochent de leurs barrières. À l'émission, une volatilité plus haute sur ces titres permet de meilleurs coupons.",
+    "source": "AP, HDFC Sky, Reuters"
+   },
+   {
+    "titre": "Le VIX retombe de 5,5 % à 14,82 et Wall Street finit la veille de Noël en hausse (S&P 500 +0,71 % à 7 430,93).",
+    "contexte": "Deuxième semaine de hausse d'affilée, dans des volumes de fêtes très faibles.",
+    "effet": "Une volatilité basse rend les coupons des nouveaux autocalls moins généreux, mais la protection du capital coûte moins cher : bon moment pour les produits à capital protégé.",
+    "source": "Yahoo Finance, AP, Kaohoon"
+   },
+   {
+    "titre": "Taux US 10 ans à 5,03 % avant le compte rendu de la Fed mercredi.",
+    "contexte": "La Fed a relevé ses taux de 25 pb à 4,00-4,25 % les 8 et 9 décembre ; les marchés anticipent au moins deux hausses en 2027.",
+    "effet": "Capital protégé et reverse convertibles en dollars restent attractifs, avec un risque de change pour un client en euros, l'euro étant vers 1,07 $.",
+    "source": "AP, Trading Economics, Thrive, HDFC Sky"
+   }
+  ],
+  "geopolitique": "Tensions dans le Golfe pendant le week-end : un pétrolier a été touché par un projectile au large de Jubail samedi, sans victime (UKMTO). Les Houthis revendiquent une attaque contre une station électrique à Djeddah. L'Iran affirme que quatre pétroliers ont heurté des mines près d'Ormuz, sans confirmation indépendante. Washington a proposé des discussions directes à Téhéran (Reuters, Axios), qui n'a pas répondu.",
+  "rendez_vous": "Aujourd'hui, Londres et Sydney sont fermés ; les autres places européennes ouvrent pour la dernière semaine de l'année. Aux États-Unis : balance commerciale des biens de novembre, indice manufacturier de la Fed de Dallas, adjudications à 2 et 5 ans (69 et 70 Md$). Mercredi 30 : indice PMI de Chicago, stocks de pétrole, compte rendu de la Fed, échéance du Brent de février, clôture anticipée à Francfort. Jeudi 31 : PMI chinois, inscriptions au chômage ; Francfort, Milan, Zurich et Tokyo fermés. Vendredi 1er janvier : marchés fermés.",
+  "heure_impact": "14 h 30 (heure de Paris), balance commerciale américaine. 16 h 30, Fed de Dallas. 19 h, adjudications à 2 et 5 ans : une demande faible pousserait les taux au-delà de 5 %. Mercredi 20 h, compte rendu de la Fed : le ton sur les hausses de 2027 fera bouger taux et dollar.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "A cautious start to the last week of the year. Asia is lower, Hong Kong is down 1 %, US futures slip 0.3 %, oil is stable near 91 dollars and London is closed.",
+    "fr": "Début prudent pour la dernière semaine de l'année. L'Asie recule, Hong Kong perd 1 %, les contrats à terme américains cèdent 0,3 %, le pétrole est stable vers 91 dollars et Londres est fermée."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "On Christmas Eve the VIX fell 5.5 % to 14.8, back below 15. And Wall Street rose: the S&P 500 gained 0.7 % to 7,431 and the Dow 0.9 %, a second weekly gain in a row.",
+    "fr": "La veille de Noël, le VIX a perdu 5,5 % à 14,8, de nouveau sous 15. Et Wall Street a monté : le S&P 500 a gagné 0,7 % à 7 431 points et le Dow 0,9 %, deuxième semaine de hausse d'affilée."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "This morning chips weigh: Congress passed the bill restricting China's access to advanced chips, and Beijing may answer with rare earth curbs. Oil holds up after a tanker was hit in the Gulf over the weekend.",
+    "fr": "Ce matin, les puces pèsent : le Congrès a voté la loi qui limite l'accès de la Chine aux puces avancées, et Pékin pourrait répondre par des restrictions sur les terres rares. Le pétrole résiste après un pétrolier touché dans le Golfe ce week-end."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Low volatility makes new autocall coupons less generous but capital protection cheaper. Tech baskets should watch their barriers, and with the 10-year at 5 %, dollar notes stay attractive.",
+    "fr": "Une volatilité basse rend les coupons des nouveaux autocalls moins généreux, mais la protection du capital moins chère. Les paniers tech doivent surveiller leurs barrières, et avec un 10 ans à 5 %, les produits en dollars restent attractifs."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "US trade data at 2:30 pm, Treasury auctions at 7 pm, and the Fed minutes on Wednesday.",
+    "fr": "Le commerce extérieur américain à 14 h 30, les adjudications du Trésor à 19 h, et le compte rendu de la Fed mercredi."
+   }
+  ],
+  "a_verifier": "Euro Stoxx 50 du 24 décembre : non confirmé (6 257,19, +0,25 % selon APA ; 6 260, +1,4 % selon Trading Economics, incompatible avec la clôture de 6 241,50 de mercredi) ; absent des slides. EUR/USD : pas de clôture publiée pour jeudi (1,0700 ou 1,0697 selon les sources) ; variation absente, niveau arrondi à 1,070 sur les slides. Taux US 10 ans : 5,03 % confirmé, variation incertaine. Kospi ce matin : −1,6 % (AP) ou −0,9 % (HDFC Sky) ; absent des slides. Hang Seng : −1 % (AP) ou −1,1 % (HDFC Sky). Contrats sur le Nasdaq −0,7 % : une seule source. Brent ce matin : 90,75 $ ou 91,1 $ selon l'heure ; AP cite 88,24 $ (contrat de mars). Écart du S&P 500 à son record : moins de 5 % (AP) ou plus de 5 % (Trading Economics). Indice de la Fed de Dallas aujourd'hui : une seule source (Thrive). Mines près d'Ormuz : revendication iranienne non vérifiée ; attaque de Djeddah : bilan non confirmé.",
+  "sources": [
+   "AP via WSLS, Asie et contrats à terme du 28 décembre : wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
+   "HDFC Sky, marchés mondiaux du 28 décembre : hdfcsky.com/news/global-markets-today-december-28-2026-stocks-cautious-as-china-chip-curbs-weigh-on-sentiment-india-could-open-higher",
+   "HDFC Sky, pétrole du 28 décembre : hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push",
+   "Global Oil Shock, pétrole et Golfe du 27 décembre : globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/",
+   "PiQ Markets, Brent et discussions avec l'Iran : piqmarkets.com/story/brent-trades-at-90-75-as-us-pushes-direct-iran-talks",
+   "Trading Economics, semaine à venir et clôtures du 24 décembre : tradingeconomics.com/articles/12242026175241.htm",
+   "Newsquawk, calendrier de la semaine : newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
+   "Thrive in Markets, calendrier du 28 décembre : thriveinmarkets.com/calendar/2026-12-28/",
+   "Carnet du 25 décembre (Yahoo Finance, Kaohoon, AP) pour les clôtures du 24 décembre"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "VIX · jeudi",
+   "figure": "−5,5 %",
+   "title": "Dernière semaine",
+   "subtitle": "Les puces pèsent, le Golfe inquiète."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Repli",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Hong Kong",
+        "dir": "down",
+        "value": "−1 %"
+       },
+       {
+        "label": "Tokyo",
+        "dir": "down",
+        "value": "−0,4 %"
+       },
+       {
+        "label": "Futures US",
+        "dir": "down",
+        "value": "−0,3 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Londres fermée · pétrole stable"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de jeudi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 431",
+        "change": "+0,71 %",
+        "dir": "up"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,070",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,03 %",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "90,80 $",
+        "change": "+0,2 %",
+        "dir": "up"
+       },
+       {
+        "label": "VIX",
+        "level": "14,82",
+        "change": "−5,5 %",
+        "dir": "down",
+        "highlight": true
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "La peur recule",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−5,5 %",
+      "dir": "down",
+      "subtitle": "Le VIX repasse sous 15"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "points": [
+       {
+        "label": "Mercredi",
+        "value": 15.68,
+        "display": "15,68",
+        "role": "before"
+       },
+       {
+        "label": "Jeudi",
+        "value": 14.82,
+        "display": "14,82",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Noël en hausse",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Dow",
+        "pct": 0.86,
+        "display": "+0,86 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": 0.71,
+        "display": "+0,71 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": 0.63,
+        "display": "+0,63 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Deuxième semaine de hausse d'affilée"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi l'Asie recule",
+    "title": "Guerre des puces",
+    "title_size": 104,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Chine",
+        "highlight": true
+       }
+      ],
+      "line": "Loi votée par le Congrès"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Riposte possible",
+      "text": "Restrictions sur les terres rares"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole résiste",
+    "title": "Golfe tendu",
+    "title_size": 112,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Iran",
+        "highlight": true
+       }
+      ],
+      "line": "Discussions directes proposées"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Samedi",
+      "text": "Un pétrolier touché au large de Jubail"
+     }
+    ]
+   },
+   {
+    "kicker": "Taux américains",
+    "title": "Taux hauts",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "5,03 %",
+      "dir": "flat",
+      "subtitle": "Taux US 10 ans"
+     },
+     {
+      "type": "box",
+      "style": "plain",
+      "label": "Mercredi",
+      "text": "Compte rendu de la Fed"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Protéger moins cher",
+    "title_size": 100,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "VIX sous 15",
+       "Coupons moins généreux",
+       "Capital protégé moins cher"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Cette semaine",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h 30",
+        "label": "Commerce extérieur US"
+       },
+       {
+        "time": "19 h",
+        "label": "Adjudications à 2 et 5 ans"
+       },
+       {
+        "time": "Mer. 20 h",
+        "label": "Compte rendu de la Fed"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Reuters, ICE, Trading Economics"
+  }
+ },
+ "post": {
+  "hook": "Dernière semaine de l'année : le VIX est retombé sous 15 à la veille de Noël, mais ce matin la loi américaine sur les puces fait reculer l'Asie et le Golfe reste tendu.",
+  "jour_cloture": "jeudi",
+  "rendez_vous_court": "14 h 30 : commerce extérieur américain. 19 h : adjudications à 2 et 5 ans. Mercredi 20 h : compte rendu de la Fed. Londres fermée aujourd'hui.",
+  "hashtags": "#bourse #marchésfinanciers #semiconducteurs #finance #macro"
+ }
+}
