@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-29",
+ "carnet": {
+  "date_label": "Dec 29, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 418,97",
+    "variation": "−0,16 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "Jusqu'à −0,7 % en séance après la frappe américaine sur Cuba, puis rattrapage. Dow −0,11 % à 50 481,92, Nasdaq −0,38 % à 25 090,63 (Yahoo Finance, Eurasia Business News, NHKSI). Contrats à terme stables ce matin (investingLive)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 290,64",
+    "variation": "+0,53 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "Ad-hoc-news et Squawk (+0,53 %) ; Trading Economics 6 289,25 (+0,51 %). ASML +2,06 %, SAP +1,01 %. DAX +0,57 %, CAC 40 +0,23 % (Trading Economics, Squawk)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,067",
+    "variation": "−0,3 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "1,0668 (−0,0030) selon Vista ; −0,25 % selon Trading Economics. Juste au-dessus de son plus bas annuel de 1,0663 (Saxo). Dollar en hausse face à l'euro, la livre et le yen ; USD/JPY vers 162,7."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,04 %",
+    "variation": "+1 pb (lun.), +3 pb ce matin",
+    "plus_gros": "non",
+    "commentaire": "5,04 % selon Yahoo Finance, Vista et Eurasia (TheStreet : 5,03 %, quasi inchangé). Ce matin vers 5,06 % (investingLive, Trading Economics). Taux 2 ans 4,85 % (Eurasia)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,15 $",
+    "variation": "−0,7 % (lun.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, −0,65 $ (Eurasia, NHKSI, Saxo). WTI 79,89 $ (−1,3 %). Ce matin, le contrat de mars gagne environ 1,2 % vers 89 $ après deux pétroliers touchés près d'Oman (investingLive). Le contrat de février expire mercredi."
+   },
+   {
+    "label": "VIX",
+    "niveau": "15,43",
+    "variation": "+4,1 % (lun.)",
+    "plus_gros": "oui",
+    "commentaire": "+0,61 point (Yahoo Finance) ; TheStreet donne 15,44 contre 14,83 jeudi. Plus forte variation des six chiffres : la volatilité attendue repasse au-dessus de 15 après la frappe sur Cuba."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Les États-Unis frappent Cuba, Wall Street limite la casse : S&P 500 −0,16 %, VIX +4,1 % à 15,43.",
+    "contexte": "Frappe américaine ce week-end sur des sites militaires de La Havane. Donald Trump parle d'une « phase un » ; Cuba rompt ses relations diplomatiques avec Washington.",
+    "effet": "La volatilité plus chère rend les coupons des nouveaux autocalls et Phoenix sur indices américains un peu plus généreux. Impact faible sur les barrières des produits en cours.",
+    "source": "Yahoo Finance (Motley Fool), Eurasia Business News, Vista, investingLive"
+   },
+   {
+    "titre": "La loi américaine sur les puces entrera en vigueur au 1er janvier : AMD −2,4 %, Kospi −2,05 %.",
+    "contexte": "Donald Trump laisse la loi, votée à l'unanimité, entrer en vigueur sans sa signature. Pékin promet des contre-mesures. Les semi-conducteurs finissent à +0,84 % après −1,8 % en séance.",
+    "effet": "Les paniers « worst-of » tech et semi-conducteurs, surtout exposés à la Corée ou à la Chine, doivent surveiller leurs barrières. À l'émission, leur volatilité permet de meilleurs coupons.",
+    "source": "Eurasia Business News, Saxo, NHKSI, investingLive"
+   },
+   {
+    "titre": "Le taux américain à 10 ans tient au-dessus de 5 % (5,04 %, 5,06 % ce matin) avant le compte rendu de la Fed mercredi.",
+    "contexte": "La Fed a relevé ses taux à 4,00-4,25 % le 9 décembre et prévoit deux hausses en 2027. L'euro est à 1,067, près de son plus bas annuel.",
+    "effet": "Capital protégé et reverse convertibles en dollars restent attractifs, avec un risque de change pour un client en euros.",
+    "source": "Eurasia Business News, Vista, investingLive, Saxo"
+   }
+  ],
+  "geopolitique": "Frappe américaine sur Cuba ce week-end : des sites militaires de La Havane visés, un blessé selon le président Díaz-Canel. Cuba rompt ses relations avec Washington ; Donald Trump menace d'une attaque plus lourde en cas de riposte. Dans le Golfe, deux pétroliers touchés près d'Oman lundi (UKMTO). L'Iran refuse de négocier sans levée des sanctions et du blocus naval.",
+  "rendez_vous": "Aujourd'hui aux États-Unis : prix immobiliers Case-Shiller (attendus à +2,4 % sur un an, après +2,6 %) et indice FHFA, enquête de la Fed de Dallas sur les services, adjudication d'obligations à 7 ans. Mercredi 30 : compte rendu de la Fed, échéance du Brent de février. Jeudi 31 : vœux de Xi Jinping. Vendredi 1er janvier : marchés fermés, entrée en vigueur de la loi américaine sur les puces.",
+  "heure_impact": "15 h (heure de Paris), Case-Shiller et FHFA : une hausse des prix plus forte que prévu conforterait la Fed dans ses hausses de taux. 16 h 30, Fed de Dallas (services). 19 h, adjudication à 7 ans : une demande faible pousserait le 10 ans plus loin au-dessus de 5 %. Mercredi 20 h, compte rendu de la Fed : le ton sur les hausses de 2027 fera bouger taux et dollar.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia shrugs off the Cuba strike this morning. Tokyo and Hong Kong gain 0.8 %, Seoul 1.1 %, US futures are flat and oil is up about 1 %.",
+    "fr": "L'Asie ignore ce matin la frappe sur Cuba. Tokyo et Hong Kong gagnent 0,8 %, Séoul 1,1 %, les contrats à terme américains sont stables et le pétrole prend environ 1 %."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the VIX rose 4.1 % to 15.4, back above 15. Wall Street dipped only slightly, the S&P 500 down 0.16 % to 7,419, while the Euro Stoxx 50 gained 0.5 % to 6,291, helped by ASML and SAP.",
+    "fr": "Hier, le VIX a gagné 4,1 % à 15,4, de nouveau au-dessus de 15. Wall Street n'a que peu reculé, le S&P 500 cédant 0,16 % à 7 419 points, alors que l'Euro Stoxx 50 a gagné 0,5 % à 6 291, porté par ASML et SAP."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "The US struck military sites in Havana, and Cuba has cut diplomatic ties. At the same time, the chip export law against China takes effect on January 1, which hit AMD and Korean stocks.",
+    "fr": "Les États-Unis ont frappé des sites militaires à La Havane, et Cuba a rompu ses relations diplomatiques. En parallèle, la loi sur l'exportation de puces vers la Chine entre en vigueur le 1er janvier, ce qui a pesé sur AMD et sur les valeurs coréennes."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "Higher volatility makes new autocall coupons a bit more generous. Tech baskets should watch their barriers, and with the 10-year above 5 %, dollar notes stay attractive.",
+    "fr": "Une volatilité plus haute rend les coupons des nouveaux autocalls un peu plus généreux. Les paniers tech doivent surveiller leurs barrières, et avec un 10 ans au-dessus de 5 %, les produits en dollars restent attractifs."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "US house prices at 3 pm, the 7-year Treasury auction at 7 pm, and the Fed minutes tomorrow.",
+    "fr": "Les prix immobiliers américains à 15 h, l'adjudication à 7 ans à 19 h, et le compte rendu de la Fed demain."
+   }
+  ],
+  "a_verifier": "Montant de l'adjudication à 7 ans : 44 Md$ selon TheStreet, 70 Md$ selon Saxo ; absent du carnet et des slides. Brent ce matin : environ 89 $ (contrat de mars, investingLive) contre 90,9 à 91,1 $ chez Trading Economics, contrat non précisé ; seule la clôture de lundi (90,15 $, février) figure sur les slides. Taux US 10 ans de lundi : 5,04 % (trois sources) ou 5,03 % (TheStreet). Indice de la Fed de Dallas (industrie) publié lundi à 20,2 contre 7,5 attendu et déficit commercial de 162,7 Md$ : une seule source chacun, non repris. Heures de Paris déduites des horaires de New York (9 h, 10 h 30 et 13 h). Rupture des relations diplomatiques par Cuba : rapportée par Eurasia Business News et investingLive. Pétroliers près d'Oman : revendication de mines par l'Iran non vérifiée.",
+  "sources": [
+   "Yahoo Finance (Motley Fool), clôtures américaines du 28 décembre : finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html",
+   "Eurasia Business News, marchés du 28 décembre : eurasiabusinessnews.com/2026/12/29/stock-market-today-december-28-2026-cuba-strike-and-chip-bill-send-dow-and-nasdaq-lower/",
+   "Vista Global, résumé du 28 décembre : vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
+   "TheStreet Pro, séance et calendrier du 28 décembre : pro.thestreet.com/stock-market-today/2026-12-28",
+   "Ad-hoc-news, clôture de l'Euro Stoxx 50 du 28 décembre : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-monday-0-53-prozent-higher-at-6-290-64/70706991",
+   "Trading Economics, actions européennes : tradingeconomics.com/euro-area/stock-market",
+   "Squawk News, fil du 28 décembre : squawknews.com/brief/livecast/2026-12-28",
+   "investingLive, Asie-Pacifique du 29 décembre : investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+   "Saxo, Asia Market Quick Take du 29 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026",
+   "NH Korindo, Daily Report du 29 décembre : nhis.co.id/daily-report-29-dec-2026/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "VIX · lundi",
+   "figure": "+4,1 %",
+   "title": "Frappe sur Cuba",
+   "subtitle": "Wall Street plie sans rompre."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Rebond",
+    "title_size": 120,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Tokyo",
+        "dir": "up",
+        "value": "+0,8 %"
+       },
+       {
+        "label": "Séoul",
+        "dir": "up",
+        "value": "+1,1 %"
+       },
+       {
+        "label": "Hong Kong",
+        "dir": "up",
+        "value": "+0,8 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Futures US stables · pétrole en hausse"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de lundi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 419",
+        "change": "−0,16 %",
+        "dir": "down"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 291",
+        "change": "+0,53 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,067",
+        "change": "−0,3 %",
+        "dir": "down"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,04 %",
+        "change": "+1 pb",
+        "dir": "up"
+       },
+       {
+        "label": "Brent",
+        "level": "90,15 $",
+        "change": "−0,7 %",
+        "dir": "down"
+       },
+       {
+        "label": "VIX",
+        "level": "15,43",
+        "change": "+4,1 %",
+        "dir": "up",
+        "highlight": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "La peur remonte",
+    "title_size": 104,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+4,1 %",
+      "dir": "up",
+      "subtitle": "Le VIX repasse au-dessus de 15"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "points": [
+       {
+        "label": "Jeudi",
+        "value": 14.82,
+        "display": "14,82",
+        "role": "before"
+       },
+       {
+        "label": "Lundi",
+        "value": 15.43,
+        "display": "15,43",
+        "role": "main"
+       }
+      ],
+      "tick_decimals": 1
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "L'Europe monte",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.53,
+        "display": "+0,53 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": -0.16,
+        "display": "−0,16 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -0.38,
+        "display": "−0,38 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Séoul : −2,05 % lundi"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street hésite",
+    "title": "Frappe sur Cuba",
+    "title_size": 104,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Cuba",
+        "highlight": true
+       }
+      ],
+      "line": "Sites militaires visés à La Havane"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Riposte",
+      "text": "Cuba rompt ses relations avec Washington"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi les puces reculent",
+    "title": "Loi sur les puces",
+    "title_size": 100,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Chine",
+        "highlight": true
+       }
+      ],
+      "line": "En vigueur au 1er janvier"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Pékin",
+      "text": "Promet des contre-mesures"
+     }
+    ]
+   },
+   {
+    "kicker": "Taux américains",
+    "title": "Au-dessus de 5 %",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "5,04 %",
+      "dir": "up",
+      "subtitle": "Taux US 10 ans"
+     },
+     {
+      "type": "box",
+      "style": "plain",
+      "label": "Mercredi",
+      "text": "Compte rendu de la Fed"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Coupons en hausse",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Tensions géopolitiques",
+       "Volatilité plus chère",
+       "Autocalls mieux rémunérés"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Cette semaine",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "15 h",
+        "label": "Prix immobiliers US"
+       },
+       {
+        "time": "19 h",
+        "label": "Adjudication à 7 ans"
+       },
+       {
+        "time": "Mer. 20 h",
+        "label": "Compte rendu de la Fed"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Yahoo Finance, Saxo, investingLive, TheStreet"
+  }
+ },
+ "post": {
+  "hook": "Frappe américaine sur Cuba : le VIX repasse au-dessus de 15, mais Wall Street ne cède que 0,16 % et l'Europe monte. Ce matin, l'Asie rebondit.",
+  "jour_cloture": "lundi",
+  "rendez_vous_court": "15 h : prix immobiliers américains. 19 h : adjudication à 7 ans. Mercredi 20 h : compte rendu de la Fed. Vendredi : marchés fermés.",
+  "hashtags": "#bourse #marchésfinanciers #géopolitique #finance #macro"
+ }
+}
