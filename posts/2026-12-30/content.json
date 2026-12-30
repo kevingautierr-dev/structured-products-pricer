@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-30",
+ "carnet": {
+  "date_label": "Dec 30, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 393,40",
+    "variation": "−0,34 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "−25,57 points, deuxième baisse de suite (Yahoo Finance, Motley Fool, StockTitan ; Saxo et AP : −0,3 %). Dow −0,05 % à 50 455,94, Nasdaq −0,61 % à 24 936,33. La moyenne à 50 jours passe sous celle à 200 jours (« death cross »), une première depuis avril 2025. Contrats à terme en légère hausse ce matin (AP)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 301,25",
+    "variation": "+0,17 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Finanzen.at et finanzen.net (ariva/dpa-AFX donne 6 296,88, +0,10 %). Huitième hausse de suite pour le Stoxx 600 (Saxo), dans un marché très calme. Pétrolières en tête (Eni +1,9 % selon dpa-AFX), Siemens Energy +1,84 %."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,063",
+    "variation": "−0,4 % (mar.)",
+    "plus_gros": "oui",
+    "commentaire": "1,0626 selon Saxo, plus bas de séance à 1,0621 (FXStreet) : nouveau plus bas de 2026, sous 1,0663. 1,0628 ce matin (AP). Les fonds spéculatifs sont les plus vendeurs d'euro depuis 2020 (Saxo). Plus gros mouvement des six chiffres au regard de la volatilité habituelle de chaque actif. Dollar index +0,36 % à 106,80 (FXStreet)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,06 %",
+    "variation": "+3 pb (mar.)",
+    "plus_gros": "non",
+    "commentaire": "5,060 % selon Saxo, 5,06 % (+0,03) selon Yahoo Finance, 5,068 % contre 5,036 % lundi selon StockTitan (CNBC). Jusqu'à 5,105 % en séance, plus haut depuis près de quatre semaines (Saxo). Taux 2 ans 4,86 %."
+   },
+   {
+    "label": "Brent",
+    "niveau": "89,37 $",
+    "variation": "−0,9 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, qui expire aujourd'hui (Saxo, investingLive) ; variation calculée depuis la clôture de lundi (90,15 $). Le contrat de mars a fini à 87,18 $ et recule ce matin de 1,3 % à 86,01 $ (AP). Quatrième baisse de suite pour le WTI (investingLive)."
+   },
+   {
+    "label": "VIX",
+    "niveau": "15,55",
+    "variation": "+0,8 % (mar.)",
+    "plus_gros": "non",
+    "commentaire": "Une seule source (Yahoo Finance : 15,55, +0,12 point). Non confirmé : chiffre retiré des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le taux américain à 10 ans monte à 5,06 % (+3 pb), près de son plus haut depuis quatre semaines.",
+    "contexte": "Adjudication à 7 ans de 44 Md$ boudée : rendement de 4,985 %, au-dessus du niveau attendu. Les marchés donnent plus de 80 % de chances à une hausse de taux de la Fed en janvier, avant son compte rendu ce soir.",
+    "effet": "Des taux longs au-dessus de 5 % rendent plus attractifs le capital protégé et les reverse convertibles en dollars, avec un risque de change pour un client en euros.",
+    "source": "Saxo, Yahoo Finance, StockTitan, investingLive"
+   },
+   {
+    "titre": "La tech recule : Nasdaq −0,61 %, Micron −4,5 %, et le S&P 500 forme une « death cross ».",
+    "contexte": "Micron souffre de la concurrence du chinois CXMT et des craintes sur le prix des mémoires. La loi américaine limitant les ventes de puces d'IA à la Chine entre en vigueur vendredi. Ce matin, Séoul perd 1,6 %.",
+    "effet": "Les paniers « worst-of » tech et semi-conducteurs doivent surveiller leurs barrières. À l'émission, la volatilité du secteur permet de meilleurs coupons.",
+    "source": "Motley Fool, StockTitan, Yahoo Finance, AP"
+   },
+   {
+    "titre": "L'euro tombe à 1,0621 $, son plus bas de 2026.",
+    "contexte": "Le dollar profite de la hausse des taux américains et de la recherche de refuge après les frappes sur Cuba. Les fonds spéculatifs n'ont jamais été aussi vendeurs d'euro depuis 2020.",
+    "effet": "Pour un client en euros, un produit en dollars gagne au change tant que le dollar monte, mais le risque s'inverse si le mouvement se retourne : la version quanto protège contre ce risque.",
+    "source": "FXStreet, Saxo, AP"
+   }
+  ],
+  "geopolitique": "Nouvelle frappe américaine mardi sur un chantier naval de La Havane, après celle de lundi ; Donald Trump dit qu'il « pourrait y en avoir d'autres ». Le Conseil de sécurité de l'ONU s'est réuni en urgence. Selon Axios, Washington envisage aussi de reprendre des opérations de grande ampleur contre l'Iran, et des attaques de pétroliers près d'Ormuz ont été signalées. Pékin promet des contre-mesures à la loi américaine sur les puces.",
+  "rendez_vous": "Aujourd'hui : compte rendu de la réunion de décembre de la Fed, stocks officiels de pétrole aux États-Unis (EIA), inflation espagnole (attendue à 3,9 % après 4,1 %), échéance du Brent de février. Dernière séance de l'année à Séoul. Jeudi 31 : Bourses de Tokyo et Séoul fermées jusqu'au 4 janvier, séances écourtées à Hong Kong et Sydney, inscriptions au chômage américaines, indices PMI chinois, vœux de Xi Jinping. Vendredi 1er janvier : marchés fermés, entrée en vigueur de la loi américaine sur les puces.",
+  "heure_impact": "20 h (heure de Paris), compte rendu de la Fed : les marchés jouent une hausse de taux en janvier ; un ton ferme pousserait le 10 ans et le dollar plus haut, un ton prudent soulagerait l'euro et la tech. Dans l'après-midi, stocks de pétrole EIA : l'enquête privée API annonce une forte hausse des stocks, qui pèserait sur le pétrole.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Asia is mixed this morning. Seoul loses 1.6 % on its last session of the year, Hong Kong gains 1.1 %, US futures edge higher and Brent falls 1.3 % to 86 dollars.",
+    "fr": "L'Asie est partagée ce matin. Séoul perd 1,6 % pour sa dernière séance de l'année, Hong Kong gagne 1,1 %, les contrats à terme américains montent légèrement et le Brent recule de 1,3 % à 86 dollars."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the euro fell 0.4 % to 1.063 dollars, its lowest level of the year, as the US 10-year yield rose 3 basis points to 5.06 %. Wall Street slipped, the S&P 500 down 0.34 % and the Nasdaq 0.6 %, while the Euro Stoxx 50 edged up 0.17 %.",
+    "fr": "Hier, l'euro a perdu 0,4 % à 1,063 dollar, son plus bas de l'année, pendant que le taux américain à 10 ans prenait 3 points de base à 5,06 %. Wall Street a reculé, le S&P 500 de 0,34 % et le Nasdaq de 0,6 %, alors que l'Euro Stoxx 50 gagnait 0,17 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Markets expect another Fed hike in January, and a weak 7-year auction pushed yields higher. Tech is hit by Micron, down 4.5 %, and by the chip export law that takes effect on Friday.",
+    "fr": "Les marchés attendent une nouvelle hausse de taux de la Fed en janvier, et une adjudication à 7 ans peu demandée a fait monter les taux. La tech est pénalisée par Micron, en baisse de 4,5 %, et par la loi sur l'exportation de puces qui entre en vigueur vendredi."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "With the 10-year above 5 %, dollar notes and capital-protected products pay more, but euro clients take currency risk. Tech baskets should watch their barriers.",
+    "fr": "Avec un 10 ans au-dessus de 5 %, les produits en dollars et à capital protégé rapportent davantage, mais les clients en euros portent un risque de change. Les paniers tech doivent surveiller leurs barrières."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "The Fed minutes at 8 pm Paris time, US oil inventories this afternoon, and thin markets before the New Year break.",
+    "fr": "Le compte rendu de la Fed à 20 h, les stocks de pétrole américains cet après-midi, et des marchés clairsemés avant la pause du Nouvel An."
+   }
+  ],
+  "a_verifier": "VIX : une seule source (Yahoo Finance, 15,55, +0,8 %) ; retiré des slides. Brent : 89,37 $ est le contrat de février qui expire aujourd'hui ; la variation de −0,9 % est calculée depuis la clôture de lundi (90,15 $), les bandeaux de finanzen affichent −0,7 % ou −0,1 % sans préciser le contrat. Euro Stoxx 50 : 6 301,25 (+0,17 %) chez finanzen, 6 296,88 (+0,10 %) chez ariva/dpa-AFX. EUR/USD : 1,0626 (Saxo) à 1,0639 (finanzen, clôture européenne) ; variation de −0,4 % déduite du tableau FXStreet. Nikkei ce matin : +0,4 % selon AP, −0,28 % à l'ouverture selon TradingKey ; non repris. Contrats à terme européens : non trouvés. Heure des stocks EIA non confirmée (habituellement 16 h 30 à Paris), absente des slides. Adjudication à 7 ans : ratio de couverture de 2,30, le plus faible depuis 2021, selon StockTitan seul. Raison de la baisse de Micron : prix des mémoires (Motley Fool) ou concurrence de CXMT (Yahoo, StockTitan). Ce matin : Hong Kong (+1,1 %) et Brent de mars (−1,3 % à 86,01 $) selon AP seulement ; Séoul confirmé par TradingKey (−1,76 % à l'ouverture).",
+  "sources": [
+   "Yahoo Finance, séance du 29 décembre : finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "Motley Fool, séance du 29 décembre : fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
+   "StockTitan, séance du 29 décembre : stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "Saxo, Asia Market Quick Take du 30 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026",
+   "finanzen.at, clôture de l'Euro Stoxx 50 du 29 décembre : finanzen.at/nachrichten/aktien/stoxx-handel-euro-stoxx-50-zeigt-sich-letztendlich-fester-1036855724",
+   "ariva (dpa-AFX), actions européennes du 29 décembre : ariva.de/news/roundup-aktien-europa-schluss-jahresendrally-stockt-in-12253813",
+   "FXStreet, Forex Today du 29 décembre : fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040",
+   "AP (ABC News), Asie du 30 décembre : abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049",
+   "investingLive, pétrole et Fed : investinglive.com/education/why-is-march-brent-cheaper-than-february-oil-s-2-price-gap-explained/ ; investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "EUR/USD · mardi",
+   "figure": "1,063",
+   "title": "L'euro au plus bas",
+   "subtitle": "Le dollar et les taux montent."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Asie partagée",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Séoul",
+        "dir": "down",
+        "value": "−1,6 %"
+       },
+       {
+        "label": "Hong Kong",
+        "dir": "up",
+        "value": "+1,1 %"
+       },
+       {
+        "label": "Brent",
+        "dir": "down",
+        "value": "−1,3 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Futures US en légère hausse"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mardi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 393",
+        "change": "−0,34 %",
+        "dir": "down"
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 301",
+        "change": "+0,17 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,063",
+        "change": "−0,4 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,06 %",
+        "change": "+3 pb",
+        "dir": "up"
+       },
+       {
+        "label": "Brent",
+        "level": "89,37 $",
+        "change": "−0,9 %",
+        "dir": "down"
+       },
+       {
+        "label": "VIX",
+        "level": "n.c.",
+        "change": "n.c.",
+        "dir": "flat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "L'euro cède",
+    "title_size": 112,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−0,4 %",
+      "dir": "down",
+      "subtitle": "Plus bas de l'année face au dollar"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "tick_decimals": 3,
+      "points": [
+       {
+        "label": "Lundi",
+        "value": 1.0668,
+        "display": "1,0668",
+        "role": "before"
+       },
+       {
+        "label": "Mardi",
+        "value": 1.0626,
+        "display": "1,0626",
+        "role": "main"
+       },
+       {
+        "label": "Ce matin",
+        "value": 1.0628,
+        "display": "1,0628",
+        "role": "now"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "La tech pèse",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.17,
+        "display": "+0,17 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": -0.34,
+        "display": "−0,34 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -0.61,
+        "display": "−0,61 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Micron : −4,5 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le dollar monte",
+    "title": "Taux à 5 %",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "5,06 %",
+      "dir": "up",
+      "subtitle": "Taux US 10 ans, +3 pb"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Adjudication à 7 ans",
+      "text": "Peu de demande"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi la tech recule",
+    "title": "Loi sur les puces",
+    "title_size": 100,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Chine",
+        "highlight": true
+       }
+      ],
+      "line": "En vigueur vendredi"
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Séoul",
+      "text": "−1,6 % ce matin"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Le dollar paie",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Taux US au-dessus de 5 %",
+       "Coupons en dollars plus élevés",
+       "Attention au change"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Cette semaine",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "20 h",
+        "label": "Compte rendu de la Fed"
+       },
+       {
+        "time": "Jeu.",
+        "label": "Tokyo et Séoul fermés"
+       },
+       {
+        "time": "Ven.",
+        "label": "Loi sur les puces"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Saxo, Yahoo Finance, AP, FXStreet"
+  }
+ },
+ "post": {
+  "hook": "L'euro tombe à son plus bas de l'année : le taux américain à 10 ans grimpe à 5,06 % avant le compte rendu de la Fed. Wall Street recule, la tech pèse.",
+  "jour_cloture": "mardi",
+  "rendez_vous_court": "20 h : compte rendu de la Fed. Cet après-midi : stocks de pétrole américains. Jeudi : Tokyo et Séoul fermés. Vendredi : marchés fermés, loi américaine sur les puces en vigueur.",
+  "hashtags": "#bourse #marchésfinanciers #euro #finance #macro"
+ }
+}
