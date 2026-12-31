@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-31",
+ "carnet": {
+  "date_label": "Dec 31, 2026",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 331,44",
+    "variation": "−0,84 % (mer.)",
+    "plus_gros": "oui",
+    "commentaire": "−61,96 points, troisième baisse de suite (Vista Partners, Eurasia Business News, FinanceInTime ; Qanvo : 7 334,10, −0,80 %). Dow −0,98 % à 49 962,51, Nasdaq −0,83 % à 24 729,82, Russell 2000 −1,53 %. Environ 86 % des valeurs du S&P 500 en baisse, les 11 secteurs dans le rouge. Plus gros mouvement des six chiffres par son ampleur : baisse générale, sous les moyennes à 50 et 200 jours. Contrats à terme stables à −0,1 % ce matin (Bloomberg, Saxo)."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 311,32",
+    "variation": "+0,23 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "+14,44 points (dpa-AFX, ad-hoc-news, Saxo ; le texte de finanzen.at donne 6 308,69, +0,19 %). SAP +1,2 %, Kering −2,1 %. Stoxx 600 +0,2 % à 663,04, neuvième hausse de suite et plus haut depuis le 13 novembre (Saxo). Aujourd'hui, Francfort, Milan et Zurich sont fermés, Londres en séance écourtée."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "1,060",
+    "variation": "−0,3 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "1,0598 (Qanvo, −0,26 %), 1,0600 (Babypips, −0,28 %), 1,0599 chez finanzen : sous le plus bas de mardi (1,0621). 1,0589 ce matin en Asie (Bloomberg). Dollar index vers 106,98, plus haut depuis mars 2025, +8,8 % sur l'année (Saxo, CNBC via FinanceInTime)."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,06 %",
+    "variation": "stable (mer.)",
+    "plus_gros": "non",
+    "commentaire": "5,06 % à 5,07 % selon toutes les sources ; variation entre −1 pb (Vista) et +0,2 pb (Babypips). Taux 2 ans 4,85 % (−2 pb, Eurasia Business News), 30 ans vers 5,47 %."
+   },
+   {
+    "label": "Brent",
+    "niveau": "87,03 $",
+    "variation": "−2,6 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Contrat de février, échu mercredi (Eurasia Business News, FinanceInTime, Eastern Herald). WTI −3,3 % à 76,36 $ (Saxo, Eastern Herald). Hausse des stocks américains d'environ 5 millions de barils (EIA), alors qu'une baisse était attendue. Rebond ce matin de 2,9 % à 86,80 $ (Bloomberg) à 3,7 % (Eastern Herald) sur le contrat de mars."
+   },
+   {
+    "label": "VIX",
+    "niveau": "16,82",
+    "variation": "+8,2 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "+1,27 point, plus haut de séance à 17,51 (Vista Partners, Qanvo)."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le compte rendu de la Fed annonce d'autres hausses de taux : presque tous les membres jugent de nouvelles hausses appropriées.",
+    "contexte": "Hausse de 25 pb votée à l'unanimité les 8 et 9 décembre, à 4,00-4,25 %. Taux médian prévu à 4,6 % fin 2027. Les marchés donnent 85 % de chances à une hausse le 27 janvier (CME, via AP).",
+    "effet": "Des taux longs vers 5 % rendent plus attractifs le capital protégé et les reverse convertibles en dollars, avec un risque de change pour un client en euros. Le VIX à 16,8 soutient les coupons des nouveaux autocalls.",
+    "source": "FinanceInTime, Eurasia Business News, Babypips, Vista Partners"
+   },
+   {
+    "titre": "Le Brent perd 2,6 % à 87,03 $ après une hausse surprise des stocks américains, puis rebondit d'environ 3 % ce matin.",
+    "contexte": "L'EIA annonce environ 5 millions de barils de plus, contre une baisse attendue. Ce matin, le New York Times rapporte que Donald Trump envisage de reprendre des frappes de grande ampleur contre l'Iran.",
+    "effet": "Pour un client sur un autocall adossé à des pétrolières, les écarts de prix rapprochent ou éloignent vite le sous-jacent de sa barrière. La volatilité du pétrole maintient des coupons élevés sur l'énergie.",
+    "source": "Eastern Herald, Bloomberg (swissinfo), Saxo"
+   },
+   {
+    "titre": "La tech recule, la cybersécurité s'envole : Nvidia −2,5 %, Meta −2,3 %, CrowdStrike +3,4 %, Palo Alto +3 %.",
+    "contexte": "Doutes sur les dépenses d'IA financées par la dette. Google a révélé le vol du code de modèles Gemini, ce qui profite aux valeurs de cybersécurité. La loi américaine sur les puces vendues à la Chine entre en vigueur vendredi.",
+    "effet": "Les paniers « worst-of » tech et semi-conducteurs doivent surveiller leurs barrières. Un panier cybersécurité peut diversifier un produit thématique.",
+    "source": "Qanvo, FinanceInTime, Eurasia Business News"
+   }
+  ],
+  "geopolitique": "Selon le New York Times, Donald Trump envisage sérieusement de reprendre des frappes de grande ampleur contre l'Iran, d'après des responsables américains et israéliens. Saxo signale des attaques iraniennes contre des pétroliers près d'Ormuz. Les Houthis revendiquent des attaques contre quatre sites en Arabie saoudite, qui a lancé une alerte à Riyad. Pékin pourrait répondre à la loi américaine sur les puces, en vigueur vendredi.",
+  "rendez_vous": "Aujourd'hui, dernière séance de l'année : Tokyo et Séoul fermés, Francfort, Milan et Zurich fermés, Londres en séance écourtée, Wall Street ouverte. Inscriptions au chômage américaines (attendues vers 185 000 à 188 000, après 181 000). En Chine, l'indice PMI manufacturier officiel remonte à 49,5 en décembre, les services à 50. Vendredi 1er janvier : marchés fermés, entrée en vigueur de la loi américaine sur les puces. Lundi 4 janvier : ISM manufacturier américain. Prochaine réunion de la Fed les 26 et 27 janvier.",
+  "heure_impact": "14 h 30 (heure de Paris), inscriptions au chômage américaines : un chiffre bas conforterait la hausse de taux de janvier et le dollar. Toute la journée, des volumes très faibles peuvent amplifier les mouvements, surtout sur le pétrole avec les nouvelles d'Iran.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Last session of the year, in thin markets. Tokyo and Seoul are closed, US futures are flat, and Brent rebounds about 3 % on a report that Washington may strike Iran again.",
+    "fr": "Dernière séance de l'année, dans des marchés clairsemés. Tokyo et Séoul sont fermés, les contrats à terme américains sont stables, et le Brent rebondit d'environ 3 % sur des informations selon lesquelles Washington pourrait frapper à nouveau l'Iran."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "Yesterday the S&P 500 fell 0.84 % to 7,331, its third loss in a row, with the Dow down almost 1 %. Brent lost 2.6 % to 87 dollars, while the Euro Stoxx 50 gained 0.23 %.",
+    "fr": "Hier, le S&P 500 a perdu 0,84 % à 7 331 points, troisième baisse de suite, et le Dow près de 1 %. Le Brent a cédé 2,6 % à 87 dollars, alors que l'Euro Stoxx 50 gagnait 0,23 %."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "The Fed minutes show almost all officials want further hikes, and markets now price an 85 % chance of a move in January. Oil fell on a surprise rise in US inventories.",
+    "fr": "Le compte rendu de la Fed montre que presque tous ses membres veulent d'autres hausses, et les marchés jouent à 85 % une hausse en janvier. Le pétrole a reculé sur une hausse surprise des stocks américains."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "With the 10-year at 5.06 %, capital-protected products pay more, but euro clients carry currency risk. Tech baskets should watch their barriers.",
+    "fr": "Avec un 10 ans à 5,06 %, les produits à capital protégé rapportent davantage, mais les clients en euros portent un risque de change. Les paniers tech doivent surveiller leurs barrières."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "US jobless claims at 2:30 pm Paris time, oil and Iran headlines, then markets close for New Year's Day.",
+    "fr": "Les inscriptions au chômage américaines à 14 h 30, le pétrole et l'Iran, puis la fermeture des marchés pour le jour de l'An."
+   }
+  ],
+  "a_verifier": "Taux US 10 ans : niveau 5,06 % confirmé, mais la variation va de −1 pb à +0,2 pb selon les sources ; affichée « stable ». Brent : 87,03 $ est le contrat de février échu mercredi ; Qanvo donne 85,41 $ (−2,0 %), sans doute un autre contrat. Rebond de ce matin entre +2,9 % (Bloomberg, 86,80 $) et +3,7 % (Eastern Herald, environ 87,5 $) : chiffre absent des slides. VIX : base de mardi 15,55 ou 15,43 selon les sources, donc variation de +8,2 % à +9 %. Euro Stoxx 50 : 6 311,32 (dpa-AFX, ad-hoc-news, Saxo) contre 6 308,69 dans le texte de finanzen.at. EUR/USD : 1,0598 à 1,0600 à la clôture, 1,0589 ce matin. Prévision des inscriptions au chômage : 185 000 (Qanvo), 187 000 (Babypips) ou 188 000 (Eurasia). Horaires de Paris et d'Amsterdam aujourd'hui non trouvés. Pétroliers en feu près d'Ormuz : Saxo seul. Vol du code Gemini : « deux modèles » (Qanvo) ou « Gemini 4 » (Eurasia). Hausse de Rubrik (+10,2 %) : Qanvo seul, non reprise. PMI chinois : titres de FXStreet et mlq.ai, page non lue.",
+  "sources": [
+   "Vista Partners, séance du 30 décembre : vistapglobal.com/stocks-slide-as-fed-minutes-point-to-more-2027-rate-hikes-while-cybersecurity-shares-surge-ant-bug-crwd-eprx-hstxf-modd-nvda-okta-panw-spcx-tsla-vix-zs/",
+   "Eurasia Business News, séance du 30 décembre : eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
+   "FinanceInTime, Wall Street et compte rendu de la Fed : financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived",
+   "Qanvo, après la clôture du 30 décembre : qanvo.app/briefings/2026-12-30/after-close",
+   "Babypips, récapitulatif du 30 décembre : babypips.com/news/daily-financial-forex-market-recap-2026-12-30",
+   "finanzen.net (dpa-AFX), actions européennes du 30 décembre : finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-eurostoxx-legt-kurz-vor-jahresende-zu-16138504",
+   "ad-hoc-news, clôture de l'Euro Stoxx 50 : ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-am-mittwoch-0-23-prozent-fester/70712292",
+   "Saxo, Asia Market Quick Take du 31 décembre : home.saxo/en-sg/content/articles/macro/asia-market-quick-take-31-december-2026-31122026",
+   "Bloomberg (swissinfo), marchés asiatiques du 31 décembre : swissinfo.ch/eng/asian-stocks-decline,-brent-rallies-on-iran-report:-markets-wrap/92616744",
+   "Eastern Herald, Brent du 31 décembre : easternherald.com/market/brent-crude-oil-price-december-31-2026-houthi-riyadh-annual-gain/",
+   "FXStreet, PMI chinois de décembre : fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "S&P 500 · mercredi",
+   "figure": "−0,84 %",
+   "title": "La Fed durcit le ton",
+   "subtitle": "Troisième baisse de suite à Wall Street."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Fin d'année",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Tokyo · Séoul",
+        "dir": "flat",
+        "value": "Fermés"
+       },
+       {
+        "label": "Futures US",
+        "dir": "flat",
+        "value": "Stables"
+       },
+       {
+        "label": "Brent",
+        "dir": "up",
+        "value": "Rebond"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Marchés clairsemés avant le jour de l'An"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de mercredi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 331",
+        "change": "−0,84 %",
+        "dir": "down",
+        "highlight": true
+       },
+       {
+        "label": "Euro Stoxx 50",
+        "level": "6 311",
+        "change": "+0,23 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "1,060",
+        "change": "−0,3 %",
+        "dir": "down"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,06 %",
+        "change": "stable",
+        "dir": "flat"
+       },
+       {
+        "label": "Brent",
+        "level": "87,03 $",
+        "change": "−2,6 %",
+        "dir": "down"
+       },
+       {
+        "label": "VIX",
+        "level": "16,82",
+        "change": "+8,2 %",
+        "dir": "up"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Wall Street recule",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−0,84 %",
+      "dir": "down",
+      "subtitle": "Troisième baisse de suite"
+     },
+     {
+      "type": "range",
+      "dir": "down",
+      "points": [
+       {
+        "label": "Lundi",
+        "value": 7418.97,
+        "display": "7 419",
+        "role": "before"
+       },
+       {
+        "label": "Mardi",
+        "value": 7393.4,
+        "display": "7 393",
+        "role": "before"
+       },
+       {
+        "label": "Mercredi",
+        "value": 7331.44,
+        "display": "7 331",
+        "role": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "L'Europe tient",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Euro Stoxx 50",
+        "pct": 0.23,
+        "display": "+0,23 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -0.83,
+        "display": "−0,83 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": -0.84,
+        "display": "−0,84 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "86 % des valeurs du S&P 500 en baisse"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi Wall Street recule",
+    "title": "La Fed prévient",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Probabilité",
+        "label": "Hausse en janvier",
+        "value": "85 %",
+        "tone": "down"
+       },
+       {
+        "small": "Taux médian",
+        "label": "Prévu fin 2027",
+        "value": "4,6 %"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Compte rendu",
+      "text": "D'autres hausses à venir"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole baisse",
+    "title": "Stocks en hausse",
+    "title_size": 100,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "−2,6 %",
+      "dir": "down",
+      "subtitle": "Brent, à 87,03 $"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "Ce matin",
+      "text": "Rebond sur l'Iran"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Taux porteurs",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Fed plus ferme",
+       "Taux US à 5,06 %",
+       "Capital protégé mieux payé"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Aujourd'hui",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "14 h 30",
+        "label": "Chômage US"
+       },
+       {
+        "time": "Ven.",
+        "label": "Marchés fermés"
+       },
+       {
+        "time": "Lun.",
+        "label": "ISM manufacturier"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "Bloomberg, Saxo, dpa-AFX, AP"
+  }
+ },
+ "post": {
+  "hook": "La Fed durcit le ton : son compte rendu annonce d'autres hausses de taux, et Wall Street recule pour la troisième séance de suite. Le pétrole chute, puis rebondit sur l'Iran.",
+  "jour_cloture": "mercredi",
+  "rendez_vous_court": "14 h 30 : inscriptions au chômage américaines. Tokyo, Séoul et Francfort fermés. Vendredi : marchés fermés, loi américaine sur les puces en vigueur. Lundi : ISM manufacturier.",
+  "hashtags": "#bourse #marchésfinanciers #fed #finance #macro"
+ }
+}
