@@ -1,0 +1,416 @@
+{
+ "date": "2027-01-01",
+ "carnet": {
+  "date_label": "Jan 1, 2027",
+  "six": [
+   {
+    "label": "S&P 500",
+    "niveau": "7 265,61",
+    "variation": "−0,90 % (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "−65,83 points (AP, Nasdaq.com, StockTitan). Quatrième baisse de suite et quatrième mois de baisse d'affilée, une première depuis 2011 (AP via StockTitan). Dow −0,88 % à 49 520,78, Nasdaq −0,96 % à 24 493,17, Russell 2000 −0,9 %. Sur l'année 2026 : S&P 500 +6,1 %, Dow +3,0 %, Nasdaq +5,4 % (AP). Seule l'énergie a fini en hausse parmi les 11 secteurs. Wall Street est fermée aujourd'hui et rouvre lundi 4 janvier."
+   },
+   {
+    "label": "Euro Stoxx 50",
+    "niveau": "6 311,32 (clôture de mercredi)",
+    "variation": "+0,23 % (mer.)",
+    "plus_gros": "non",
+    "commentaire": "Aucune clôture trouvée pour jeudi 31 : Francfort et Milan étaient fermés, d'autres places en séance écourtée (finanzen.at, Trading Economics). Dernière clôture connue : mercredi 30, 6 311,32 (dpa-AFX, Saxo, Trading Economics ; finanzen.at affiche 6 300,81). Environ +9 % sur 2026, Stoxx 600 environ +12 %, énergie +41 % (Trading Economics, finanzen.at)."
+   },
+   {
+    "label": "EUR/USD",
+    "niveau": "environ 1,058 (non confirmé)",
+    "variation": "en baisse (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "Pas de clôture trouvée. Cours de référence BCE 1,0585 (−0,11 %, ndfxbonus) ; plus bas de 1,0574 jeudi matin, au plus bas depuis mars 2025 (FX Leaders). L'euro perd environ 10 % sur 2026 (Seoul Economic Daily). Dollar index vers 107,4 (Seoul Economic Daily, ndfxbonus). Absent des slides."
+   },
+   {
+    "label": "Taux US 10 ans",
+    "niveau": "5,20 %",
+    "variation": "+14 pb (jeu.)",
+    "plus_gros": "non",
+    "commentaire": "5,20 % selon Seoul Economic Daily (d'après Bloomberg), News USA Today et Yahoo Finance ; 5,21 % selon la mesure du Trésor (StockTitan). Plus haut niveau de fin d'année depuis 1999. Taux 2 ans 4,98 % (+14 pb), 30 ans 5,58 %. Marché obligataire fermé à 20 h (heure de Paris)."
+   },
+   {
+    "label": "Brent",
+    "niveau": "90,33 $",
+    "variation": "+7,1 % (jeu.)",
+    "plus_gros": "oui",
+    "commentaire": "Contrat de mars, +6,01 $ depuis 84,32 $ (Global Oil Shock, StockTitan). Plus gros mouvement des six chiffres. Certaines sources affichent +3,79 %, calculé contre le contrat de février échu (87,03 $). WTI +5,9 % à 80,87 $. Sur 2026, le Brent gagne environ 48 %, sa plus forte hausse annuelle depuis 2021 (Seoul Economic Daily, CNBC via StockTitan). ICE fermé aujourd'hui."
+   },
+   {
+    "label": "VIX",
+    "niveau": "17,69 (non confirmé)",
+    "variation": "+5,2 % (jeu.), non confirmé",
+    "plus_gros": "non",
+    "commentaire": "Une seule source (cotation Yahoo Finance : 17,69, +0,87 point). Absent des slides."
+   }
+  ],
+  "titres": [
+   {
+    "titre": "Le Brent bondit de 7,1 % à 90,33 $ : Donald Trump envisage de reprendre des frappes contre l'Iran.",
+    "contexte": "Selon le New York Times et Axios, le commandement américain au Moyen-Orient a recommandé des frappes dans le détroit d'Ormuz. Le pétrole finit 2026 sur environ +48 %, sa plus forte hausse annuelle depuis 2021.",
+    "effet": "Pour un client sur un autocall adossé à des pétrolières, le sous-jacent s'éloigne de sa barrière. Un pétrole plus cher nourrit l'inflation et les taux. La volatilité du pétrole maintient des coupons élevés sur l'énergie.",
+    "source": "Global Oil Shock, Seoul Economic Daily, StockTitan"
+   },
+   {
+    "titre": "Le taux américain à 10 ans bondit de 14 pb à 5,20 %, son plus haut niveau de fin d'année depuis 1999.",
+    "contexte": "Pétrole et droits de douane relancent la crainte d'inflation, après un compte rendu de la Fed qui annonce d'autres hausses. Les marchés jouent à près de 90 % une hausse le 27 janvier (CME). L'euro finit l'année au plus bas depuis mars 2025.",
+    "effet": "Des taux longs au-dessus de 5 % rendent plus attractifs le capital protégé et les reverse convertibles en dollars, avec un risque de change pour un client en euros.",
+    "source": "Seoul Economic Daily, News USA Today, StockTitan"
+   },
+   {
+    "titre": "Droit de douane de 15 % sur le cuivre raffiné importé aux États-Unis, en vigueur aujourd'hui ; le cuivre Comex gagne 10 %.",
+    "contexte": "Le droit passera à 30 % le 1er janvier 2028 (Al Jazeera). Le cuivre de mars finit à 6,031 $ la livre et Freeport-McMoRan gagne 12,5 %. La Maison-Blanche relève aussi à 35 % le droit sur les voitures fabriquées au Canada.",
+    "effet": "Un panier minier « worst-of » gagne en volatilité : coupons plus élevés à l'émission, mais des écarts rapides entre sous-jacents. Pour les produits sur l'automobile, le risque tarifaire remonte.",
+    "source": "Al Jazeera, News USA Today, Nasdaq.com"
+   }
+  ],
+  "geopolitique": "Donald Trump envisage de reprendre des frappes de grande ampleur contre l'Iran, sans avoir encore décidé (Axios). Le ministre iranien Abbas Araghchi prévient qu'une attaque ruinerait les efforts de paix. Environ 22 navires ont été touchés à Ormuz en décembre (JMIC, AFP). Le Qatar et Oman poussent à la désescalade. La coalition saoudienne dit avoir intercepté un missile houthi visant Riyad.",
+  "rendez_vous": "Aujourd'hui, jour de l'An : Wall Street, les Bourses européennes, ICE et les places asiatiques sont fermées. Entrée en vigueur du droit de douane sur le cuivre. Lundi 4 janvier : réouverture des marchés. Semaine prochaine : ISM manufacturier américain (lundi 4 ou mardi 5 selon les sources), inflation de la zone euro mercredi 6, emploi américain vendredi 8. Prochaine réunion de la Fed les 26 et 27 janvier.",
+  "heure_impact": "Pas de séance aujourd'hui. Le risque du long week-end vient d'Iran : une frappe américaine se lirait lundi sur le pétrole, les taux et les actions. Vendredi 8 à 14 h 30 (heure de Paris), l'emploi américain de décembre, premier grand test avant la Fed du 27 janvier.",
+  "pitch": [
+   {
+    "etape": "The market this morning (15 s)",
+    "en": "Happy New Year. Markets are closed today in the US, Europe and Asia, after a nervous last session of 2026 driven by oil and Iran.",
+    "fr": "Bonne année. Les marchés sont fermés aujourd'hui aux États-Unis, en Europe et en Asie, après une dernière séance 2026 nerveuse, dominée par le pétrole et l'Iran."
+   },
+   {
+    "etape": "The two key moves (30 s)",
+    "en": "On Thursday Brent jumped 7.1 % to 90.33 dollars, and the US 10-year yield rose 14 basis points to 5.20 %, its highest year-end level since 1999. The S&P 500 lost 0.9 % to 7,266 but still gained 6.1 % in 2026.",
+    "fr": "Jeudi, le Brent a bondi de 7,1 % à 90,33 dollars, et le taux américain à 10 ans a pris 14 points de base à 5,20 %, son plus haut niveau de fin d'année depuis 1999. Le S&P 500 a perdu 0,9 % à 7 266 points, mais gagne 6,1 % sur 2026."
+   },
+   {
+    "etape": "Why (20 s)",
+    "en": "Washington is weighing new strikes on Iran, and a 15 % tariff on refined copper starts today. Both revive inflation fears, with markets pricing a Fed hike in January.",
+    "fr": "Washington envisage de nouvelles frappes contre l'Iran, et un droit de douane de 15 % sur le cuivre raffiné entre en vigueur aujourd'hui. Les deux relancent la crainte d'inflation, et les marchés jouent une hausse de la Fed en janvier."
+   },
+   {
+    "etape": "What it changes (15 s)",
+    "en": "With the 10-year above 5 %, capital-protected notes pay more, but euro clients carry currency risk. Energy and mining baskets offer higher coupons, with wider swings.",
+    "fr": "Avec un 10 ans au-dessus de 5 %, les produits à capital protégé rapportent davantage, mais les clients en euros portent un risque de change. Les paniers énergie et mines offrent des coupons plus élevés, avec des écarts plus forts."
+   },
+   {
+    "etape": "What we watch today (10 s)",
+    "en": "Iran headlines over the long weekend, Monday's reopening, then the US jobs report on Friday.",
+    "fr": "Les nouvelles d'Iran pendant le long week-end, la réouverture de lundi, puis l'emploi américain vendredi."
+   }
+  ],
+  "a_verifier": "Euro Stoxx 50 : aucune clôture trouvée pour jeudi 31 (Francfort et Milan fermés) ; le tableau reprend la clôture de mercredi, 6 311,32 (finanzen.at affiche 6 300,81). EUR/USD : pas de clôture ; cours BCE 1,0585, plus bas 1,0574 ; absent des slides. VIX : 17,69 (+5,2 %) sur une seule source ; absent des slides. Brent : +7,1 % sur le contrat de mars (84,32 $ la veille) ; certaines sources donnent +3,79 % contre le contrat de février échu. Taux 10 ans : 5,20 % (Bloomberg, Yahoo) ou 5,21 % (Trésor). Date de l'ISM manufacturier : lundi 4 (compte rendu d'hier) ou mardi 5 (calendrier ndfxbonus) ; absent des slides. Inflation de la zone euro mercredi 6 : une seule source (calendrier ndfxbonus) ; absente des slides. Loi sur les puces : entrée en vigueur prévue aujourd'hui, non confirmée ce matin. Nombre de navires touchés près d'Ormuz : 22 en décembre selon le JMIC et l'AFP ; d'autres annonces iraniennes (sept à neuf pétroliers sur des mines) non vérifiées.",
+  "sources": [
+   "Yahoo Finance (AP), indices américains du 31 décembre : finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+   "Nasdaq.com, clôture du 31 décembre : ndaq.com/market-close-thursday-december-31-2026/",
+   "StockTitan, séance du 31 décembre : stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "Motley Fool, séance du 31 décembre : fool.com/coverage/stock-market-today/2026/12/31/",
+   "Global Oil Shock, Brent du 31 décembre : globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+   "Seoul Economic Daily, bilan du 31 décembre : en.sedaily.com/world/2027/01/01/war-and-tariffs-flare-again-erasing-year-end-rally-trump",
+   "News USA Today, cuivre et taux : news-usa.today/trumps-copper-tariff-iran-strike-fears-spark-nye-massacre/",
+   "Al Jazeera, droit de douane sur le cuivre : aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+   "FX Leaders, EUR/USD du 31 décembre : fxleaders.com/news/2026/12/31/eur-usd-price-forecast-euro-breaks-1-0600/",
+   "ndfxbonus, point du 1er janvier et calendrier : ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/",
+   "finanzen.at, bilan boursier 2026 : finanzen.at/nachrichten/devisen/ki-boom-und-oelschock-praegten-boersenjahr-2026-1036856768",
+   "Trading Economics, actions européennes du 30 et 31 décembre : tradingeconomics.com/euro-area/stock-market/news/613554"
+  ]
+ },
+ "slides": {
+  "cover": {
+   "kicker": "Brent · jeudi",
+   "figure": "+7,1 %",
+   "title": "L'Iran rallume le pétrole",
+   "subtitle": "Wall Street finit 2026 en baisse."
+  },
+  "pages": [
+   {
+    "kicker": "Ce matin",
+    "title": "Jour de l'An",
+    "title_size": 112,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "rows",
+      "rows": [
+       {
+        "label": "Wall Street",
+        "dir": "flat",
+        "value": "Fermée"
+       },
+       {
+        "label": "Europe",
+        "dir": "flat",
+        "value": "Fermée"
+       },
+       {
+        "label": "Asie",
+        "dir": "flat",
+        "value": "Fermée"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Réouverture lundi 4 janvier"
+     }
+    ]
+   },
+   {
+    "kicker": "Clôtures de jeudi",
+    "title": "Les 6 chiffres",
+    "gap": 52,
+    "blocks": [
+     {
+      "type": "table6",
+      "rows": [
+       {
+        "label": "S&P 500",
+        "level": "7 266",
+        "change": "−0,90 %",
+        "dir": "down"
+       },
+       {
+        "label": "Euro Stoxx 50*",
+        "level": "6 311",
+        "change": "+0,23 %",
+        "dir": "up"
+       },
+       {
+        "label": "EUR/USD",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       },
+       {
+        "label": "Taux US 10 ans",
+        "level": "5,20 %",
+        "change": "+14 pb",
+        "dir": "up"
+       },
+       {
+        "label": "Brent",
+        "level": "90,33 $",
+        "change": "+7,1 %",
+        "dir": "up",
+        "highlight": true
+       },
+       {
+        "label": "VIX",
+        "level": "n. c.",
+        "change": "n. c.",
+        "dir": "flat"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "* Clôture de mercredi · n. c. : non confirmé"
+     }
+    ]
+   },
+   {
+    "kicker": "Le mouvement du jour",
+    "title": "Le pétrole flambe",
+    "title_size": 100,
+    "gap": 48,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+7,1 %",
+      "dir": "up",
+      "subtitle": "Brent, contrat de mars"
+     },
+     {
+      "type": "range",
+      "dir": "up",
+      "unit": "$",
+      "points": [
+       {
+        "label": "Mercredi",
+        "value": 84.32,
+        "display": "84,32 $",
+        "role": "before"
+       },
+       {
+        "label": "Jeudi",
+        "value": 90.33,
+        "display": "90,33 $",
+        "role": "main"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Environ +48 % sur l'année 2026"
+     }
+    ]
+   },
+   {
+    "kicker": "Les actions",
+    "title": "Fin d'année rouge",
+    "title_size": 100,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "bars",
+      "bars": [
+       {
+        "label": "Dow",
+        "pct": -0.88,
+        "display": "−0,88 %"
+       },
+       {
+        "label": "S&P 500",
+        "pct": -0.9,
+        "display": "−0,90 %"
+       },
+       {
+        "label": "Nasdaq",
+        "pct": -0.96,
+        "display": "−0,96 %"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Sur 2026 : S&P 500 +6,1 %"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi le pétrole monte",
+    "title": "Menace sur l'Iran",
+    "title_size": 100,
+    "gap": 72,
+    "block_gap": 72,
+    "blocks": [
+     {
+      "type": "nodes",
+      "nodes": [
+       {
+        "label": "États-Unis"
+       },
+       {
+        "label": "Ormuz",
+        "sub": "Détroit",
+        "highlight": true
+       },
+       {
+        "label": "Iran"
+       }
+      ],
+      "line": "Trump envisage de nouvelles frappes"
+     },
+     {
+      "type": "box",
+      "style": "alert",
+      "label": "En décembre",
+      "text": "Environ 22 navires touchés"
+     }
+    ]
+   },
+   {
+    "kicker": "Pourquoi les taux montent",
+    "title": "Taux au sommet",
+    "title_size": 104,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "metrics",
+      "metrics": [
+       {
+        "small": "Taux US 10 ans",
+        "label": "Jeudi",
+        "value": "5,20 %",
+        "tone": "down"
+       },
+       {
+        "small": "Variation",
+        "label": "En une séance",
+        "value": "+14 pb",
+        "tone": "down"
+       }
+      ]
+     },
+     {
+      "type": "box",
+      "style": "dark",
+      "label": "Record",
+      "text": "Plus haut de fin d'année depuis 1999"
+     }
+    ]
+   },
+   {
+    "kicker": "Le cuivre",
+    "title": "Taxe à 15 %",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "figure",
+      "value": "+10 %",
+      "dir": "up",
+      "subtitle": "Cuivre Comex, jeudi"
+     },
+     {
+      "type": "box",
+      "style": "blue",
+      "label": "Dès aujourd'hui",
+      "text": "15 % sur le cuivre raffiné importé aux États-Unis"
+     }
+    ]
+   },
+   {
+    "kicker": "Ce que ça change",
+    "title": "Taux porteurs",
+    "title_size": 112,
+    "gap": 64,
+    "blocks": [
+     {
+      "type": "steps",
+      "steps": [
+       "Taux US à 5,20 %",
+       "Capital protégé mieux payé",
+       "Attention au change"
+      ]
+     }
+    ]
+   },
+   {
+    "kicker": "Prochains jours",
+    "title": "À surveiller",
+    "title_size": 104,
+    "gap": 72,
+    "blocks": [
+     {
+      "type": "agenda",
+      "rows": [
+       {
+        "time": "Auj.",
+        "label": "Marchés fermés"
+       },
+       {
+        "time": "Lun.",
+        "label": "Réouverture"
+       },
+       {
+        "time": "Ven.",
+        "label": "Emploi US, 14 h 30"
+       }
+      ]
+     },
+     {
+      "type": "note",
+      "text": "Heures de Paris · Iran tout le week-end"
+     }
+    ]
+   }
+  ],
+  "outro": {
+   "sources": "AP, Bloomberg, StockTitan, Al Jazeera"
+  }
+ },
+ "post": {
+  "hook": "Dernière séance 2026 nerveuse : le Brent bondit de 7,1 % sur la menace de frappes contre l'Iran, le taux américain à 10 ans atteint 5,20 % et Wall Street recule. Aujourd'hui, les marchés sont fermés.",
+  "jour_cloture": "jeudi",
+  "rendez_vous_court": "Aujourd'hui : marchés fermés, droit de douane de 15 % sur le cuivre en vigueur. Lundi 4 : réouverture. Vendredi 8 à 14 h 30 : emploi américain.",
+  "hashtags": "#bourse #marchésfinanciers #pétrole #finance #macro"
+ }
+}
